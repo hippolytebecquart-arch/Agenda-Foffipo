@@ -1,71 +1,27 @@
 {
-  "updatedAt": "2026-11-28T14:18:00.987052+00:00",
+  "updatedAt": "2026-11-28T22:50:27.847643+00:00",
   "events": [
     {
-      "title": "Chorale Flash avec Yolande Bashing",
-      "date": "sam. 28 novembre 2026 · 15 h 30",
-      "place": "LE GRAND MIX",
-      "town": "Tourcoing",
+      "title": "L’Escale des Aidants propose un « Café Alzheimer »",
+      "date": "dim. 29 novembre 2026 · 00 h 00",
+      "place": "Maison de quartier Delesalle",
+      "town": "Villeneuve-d'Ascq",
       "kind": "culture",
-      "url": "https://openagenda.com/legrandmix/events/67693921_chorale-flash-avec-yolande-bashing",
+      "url": "https://openagenda.com/ville-de-villeneuve-dascq/events/19349344_lescale-des-aidants-propose-un-cafe-alzheimer",
       "source": "Métropole Européenne de Lille",
-      "age": "Âge indiqué : 16–99 ans",
-      "description": "Envie de chanter au Grand Mix avec Yolande Bashing ? Rejoignez la Chorale Flash"
-    },
-    {
-      "title": "Poussez la porte d'une belle demeure, le bureau Paul Cavrois",
-      "date": "sam. 28 novembre 2026 · 15 h 30",
-      "place": "ROUBAIX Usine Cavrois-Mahieu",
-      "town": "Roubaix",
-      "kind": "baby",
-      "url": "https://openagenda.com/hello-lille-destination/events/76676454_poussez-la-porte-dune-belle-usine-le-bureau-cavrois",
-      "source": "Wattrelos Tourisme",
-      "age": "Âge indiqué : 0–99 ans",
-      "description": "Visite d'une ancienne usine reconvertie en lieu culturel et habitation d'exception."
-    },
-    {
-      "title": "Annette la chipette et les écrans",
-      "date": "sam. 28 novembre 2026 · 15 h 30",
-      "place": "Tourcoing/Médiathèque Aimé Césaire",
-      "town": "Tourcoing",
-      "kind": "culture",
-      "url": "https://openagenda.com/reseau-des-idees-mediatheques-de-tourcoing/events/19027401_annette-chipette-et-les-ecrans",
-      "source": "Le réseau des bibliothèques et médiathèques de la MEL",
-      "age": "Âge indiqué : 6–10 ans",
-      "description": "Spectacle abordant l’arrivée et la place des écrans dans la vie d’un enfant."
-    },
-    {
-      "title": "Murmuration Level 2",
-      "date": "sam. 28 novembre 2026 · 16 h 00",
-      "place": "Le Colisée",
-      "town": "Roubaix",
-      "kind": "culture",
-      "url": "https://openagenda.com/le-colisee-theatre-de-roubaix/events/95067892_murmuration-level-2-9018193",
-      "source": "Le Colisée Théâtre de Roubaix",
       "age": "Âge conseillé à vérifier",
-      "description": "Après son triomphe au Colisée en 2025, le chorégraphe phénomène Sadeck Berrabah repousse les limites de son art avec une version 2.0 de son spectacle hypnotique."
+      "description": "Organisé le samedi 29 novembre à la Maison de Quartier Delesalle, 38 rue du Dr Roux, l'Escale des Aidants propose un \"Café Alzheimer\"."
     },
     {
-      "title": "Atelier de cuisine poétique !",
-      "date": "sam. 28 novembre 2026 · 16 h 00",
-      "place": "Médiathèque Jean-Lévy - Lille",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/bml/events/92001305_atelier-de-cuisine-poetique",
-      "source": "Le réseau des bibliothèques et médiathèques de la MEL",
-      "age": "Âge indiqué : 4–99 ans",
-      "description": "Venez créer des sablés à votre image !"
-    },
-    {
-      "title": "Transcrire - clôture",
-      "date": "sam. 28 novembre 2026 · 16 h 30",
-      "place": "Médiathèque de Lille-Sud",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/ville-de-lille/events/93217800_transcrire-cloture",
-      "source": "Ville de Lille",
-      "age": "Âge indiqué : 15–99 ans",
-      "description": "Lecture-performance et rencontre avec Sephora Vallotton"
+      "title": "Des cours de yoga le dimanche matin à la salle de la Chrysalide",
+      "date": "dim. 29 novembre 2026 · 10 h 00",
+      "place": "La Chrysalide",
+      "town": "Villeneuve-d'Ascq",
+      "kind": "sport",
+      "url": "https://openagenda.com/ville-de-villeneuve-dascq/events/22961712_des-cours-de-yoga-le-dimanche-matin-a-la-salle-de-la-chrysalide",
+      "source": "Métropole Européenne de Lille",
+      "age": "Âge conseillé à vérifier",
+      "description": "Sarah Tavano propose des cours de yoga vinyasa le dimanche de 10h à 11h à la salle de la Chrysalide, 35 rue de la Liberté (Annappes)."
     },
     {
       "title": "Création d'un carnet",
@@ -79,6 +35,50 @@
       "description": "Atelier créatif"
     },
     {
+      "title": "Les Dimanches en Famille",
+      "date": "dim. 29 novembre 2026 · 16 h 00",
+      "place": "Le Bistrot de St So",
+      "town": "Lille",
+      "kind": "culture",
+      "url": "https://openagenda.com/bistrot-de-st-so/events/78270868_les-dimanches-en-famille-8076291",
+      "source": "Ville de Lille",
+      "age": "Âge conseillé à vérifier",
+      "description": "Concert de VOBAN"
+    },
+    {
+      "title": "Le comte de Bouderbala 4",
+      "date": "dim. 29 novembre 2026 · 18 h 00",
+      "place": "Casino Barrière de Lille",
+      "town": "Lille",
+      "kind": "baby",
+      "url": "https://openagenda.com/theatre-barriere-de-lille/events/818637_le-comte-de-bouderbala-4-1753508",
+      "source": "Ville de Lille",
+      "age": "Âge indiqué : 0–99 ans",
+      "description": "15 ans de carrière et + de 2,5 millions de spectateurs en salle, le Comte de Bouderbala revient plus affûté que jamais avec un quatrième opus !"
+    },
+    {
+      "title": "Marguerite",
+      "date": "dim. 29 novembre 2026 · 18 h 30",
+      "place": "L'Aéronef",
+      "town": "Lille",
+      "kind": "culture",
+      "url": "https://openagenda.com/ville-de-lille/events/88635925_marguerite-5995313",
+      "source": "Ville de Lille",
+      "age": "Âge conseillé à vérifier",
+      "description": "Retrouvez Marguerite, la révélation de la Star Academy en pleine ascension. Portée par son tube de platine \"Les filles, les meufs\" et ses nouveaux singles, elle repart en tournée dans toute la France."
+    },
+    {
+      "title": "Souad Massi",
+      "date": "dim. 29 novembre 2026 · 19 h 00",
+      "place": "Théâtre Sébastopol",
+      "town": "Lille",
+      "kind": "culture",
+      "url": "https://openagenda.com/ville-de-lille/events/68983740_souad-massi-5247034",
+      "source": "Ville de Lille",
+      "age": "Âge conseillé à vérifier",
+      "description": "Retrouvez Souad Massi pour la présentation de son album incandescent, « Zagate ». Entre folk, rock et poésie, l’artiste franco-algérienne allie la douceur de sa voix à des textes engagés et frontaux."
+    },
+    {
       "title": "Le bus de proximité : un nouveau rendez-vous pour les Roubaisiens",
       "date": "lun. 30 novembre 2026 · 09 h 00",
       "place": "Rue Ingres",
@@ -88,6 +88,50 @@
       "source": "Ville de Roubaix",
       "age": "Âge conseillé à vérifier",
       "description": "Le bus de proximité lance ses permanences citoyennes à Roubaix. Premier rendez-vous au marché Sud pour échanger autour de la citoyenneté et de l'accès au droit."
+    },
+    {
+      "title": "Circular Fashion Week",
+      "date": "lun. 30 novembre 2026 · 09 h 30",
+      "place": "Métropole Lilloise",
+      "town": "Lille",
+      "kind": "culture",
+      "url": "https://openagenda.com/ville-de-lille/events/55496365_circular-fashion-week",
+      "source": "Ville de Lille",
+      "age": "Âge conseillé à vérifier",
+      "description": "Circular Fashion Week : du 30 novembre au 06 décembre, la semaine de la mode durable « made in Lille » réinvestit la Métropole lilloise"
+    },
+    {
+      "title": "Festival Trouble Fête : 2 films sur l'inclassable SUN RA",
+      "date": "lun. 30 novembre 2026 · 19 h 30",
+      "place": "Auditorium du Palais des Beaux-Arts",
+      "town": "Lille",
+      "kind": "culture",
+      "url": "https://openagenda.com/ville-de-lille/events/68705869_festival-trouble-fete-2-films-sur-linclassable-sun-ra",
+      "source": "Ville de Lille",
+      "age": "Âge indiqué : 16–99 ans",
+      "description": "Heure Exquise est heureuse de s'associer à la 2e édition du festival TROUBLE FETE - Les nouvelles rencontres des pratiques brutes organisé par En Marges ! et vous propose une soirée spéciale SUN RA."
+    },
+    {
+      "title": "Chantal Ladesou",
+      "date": "lun. 30 novembre 2026 · 20 h 00",
+      "place": "Théâtre Sébastopol",
+      "town": "Lille",
+      "kind": "culture",
+      "url": "https://openagenda.com/la-culture-en-continu/events/43388849_chantal-ladesou-7525890",
+      "source": "Ville de Lille",
+      "age": "Âge conseillé à vérifier",
+      "description": "Retrouvez Chantal Ladesou au Théâtre Sébastopol !"
+    },
+    {
+      "title": "Découverte de la nature avec Petit ours",
+      "date": "mar. 1 décembre 2026 · 13 h 00",
+      "place": "Médiathèque André Malraux",
+      "town": "Tourcoing",
+      "kind": "baby",
+      "url": "https://openagenda.com/reseau-des-idees-mediatheques-de-tourcoing/events/77649437_decouverte-de-la-nature-avec-petit-ours",
+      "source": "Le réseau des bibliothèques et médiathèques de la MEL",
+      "age": "Âge indiqué : 2–99 ans",
+      "description": "En décembre, Petit Ours t'entraîne dans 4 environnements naturels : forêt, savane, jungle et banquise en compagnie du Père Noël !"
     },
     {
       "title": "1ʳᵉ rencontre des acteurs de la réhabilitation",
@@ -107,9 +151,20 @@
       "town": "Lille",
       "kind": "culture",
       "url": "https://openagenda.com/hospice-comtesse/events/48632728_entre-ombre-et-lumiere-1412831",
-      "source": "Vieux-Lille",
+      "source": "Ville de Lille",
       "age": "Âge indiqué : 16–99 ans",
       "description": "Stages adulte - session d'automne"
+    },
+    {
+      "title": "L'esquisseuse",
+      "date": "mar. 1 décembre 2026 · 19 h 00",
+      "place": "Théâtre Le Grand Bleu",
+      "town": "Lille",
+      "kind": "culture",
+      "url": "https://openagenda.com/bois-blancs/events/8030447_lesquisseuse-7936488",
+      "source": "Ville de Lille",
+      "age": "Âge indiqué : 7–99 ans",
+      "description": "Un monde apparaît dans une simple valise, celui de la fabrication de la dentelle au début au début du siècle dernier."
     },
     {
       "title": "Voix de Traverse - Restitution",
@@ -118,9 +173,31 @@
       "town": "Lille",
       "kind": "culture",
       "url": "https://openagenda.com/conservatoiredelille/events/27445333_voix-de-traverse-restitution",
-      "source": "Vieux-Lille",
+      "source": "Ville de Lille",
       "age": "Âge conseillé à vérifier",
       "description": "De l'image à l'écrit, de l'écrit à la voix"
+    },
+    {
+      "title": "Panique au Théâtre - Une Comédie d'ADEACT",
+      "date": "mar. 1 décembre 2026 · 20 h 00",
+      "place": "Comédie de Lille",
+      "town": "Lille",
+      "kind": "culture",
+      "url": "https://openagenda.com/ville-de-lille/events/18850899_panique-au-theatre-une-comedie-dadeact",
+      "source": "Ville de Lille",
+      "age": "Âge indiqué : 14–99 ans",
+      "description": "Reprise de la comédie \"The Play that goes Wrong\" de The Mistchief Theatre Company -2012"
+    },
+    {
+      "title": "Concert Peter Doherty (solo)",
+      "date": "mar. 1 décembre 2026 · 20 h 00",
+      "place": "Palais des beaux arts",
+      "town": "Lille",
+      "kind": "culture",
+      "url": "https://openagenda.com/vdl-palais-des-beaux-arts/events/76453498_concert-peter-doherty-solo",
+      "source": "Ville de Lille",
+      "age": "Âge indiqué : 7–99 ans",
+      "description": "concert coorganisé par L'Aeronef et le Palais des Beaux-Arts"
     },
     {
       "title": "Ligue d'Improvisation de Marcq-en-Barœul",
