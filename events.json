@@ -1,16 +1,49 @@
 {
-  "updatedAt": "2026-11-29T23:11:55.133436+00:00",
+  "updatedAt": "2026-11-30T17:03:39.581554+00:00",
   "events": [
     {
-      "title": "Le bus de proximité : un nouveau rendez-vous pour les Roubaisiens",
-      "date": "lun. 30 novembre 2026 · 09 h 00",
-      "place": "Rue Ingres",
-      "town": "Roubaix",
+      "title": "Ville contre la peine de mort : une rencontre pour sensibiliser",
+      "date": "lun. 30 novembre 2026 · 18 h 30",
+      "place": "Maison des droits de l'homme Nelson Mandela",
+      "town": "Villeneuve-d'Ascq",
       "kind": "culture",
-      "url": "https://openagenda.com/roubaix/events/48424925_le-bus-de-proximite-un-nouveau-rendez-vous-pour-les-roubaisiens",
-      "source": "Office de Tourisme de Roubaix",
+      "url": "https://openagenda.com/ville-de-villeneuve-dascq/events/79013161_ville-contre-la-peine-de-mort-une-rencontre-pour-sensibiliser",
+      "source": "Métropole Européenne de Lille",
       "age": "Âge conseillé à vérifier",
-      "description": "Le bus de proximité lance ses permanences citoyennes à Roubaix. Premier rendez-vous au marché Sud pour échanger autour de la citoyenneté et de l'accès au droit."
+      "description": "Lundi 30 novembre, à 18h30, la Ville de Villeneuve d'Ascq réaffirme son engagement en faveur de l'abolition universelle de la peine capitale - à la Maison des Droits de l'Homme - Nelson-Mandela."
+    },
+    {
+      "title": "LUN19h | Treatise • Dispersion",
+      "date": "lun. 30 novembre 2026 · 19 h 00",
+      "place": "La malterie",
+      "town": "Lille",
+      "kind": "culture",
+      "url": "https://openagenda.com/la-culture-en-continu/events/24695551_lun19h-or-treatise-dispersion-170904",
+      "source": "Ville de Lille",
+      "age": "Âge conseillé à vérifier",
+      "description": "Muzzix présente Treatise : un rendez-vous mensuel à La Malterie pour explorer en solo et en trio la célèbre partition graphique de Cornelius Cardew."
+    },
+    {
+      "title": "Festival Trouble Fête : 2 films sur l'inclassable SUN RA",
+      "date": "lun. 30 novembre 2026 · 19 h 30",
+      "place": "Auditorium du Palais des Beaux-Arts",
+      "town": "Lille",
+      "kind": "culture",
+      "url": "https://openagenda.com/ville-de-lille/events/68705869_festival-trouble-fete-2-films-sur-linclassable-sun-ra",
+      "source": "Ville de Lille",
+      "age": "Âge indiqué : 16–99 ans",
+      "description": "Heure Exquise est heureuse de s'associer à la 2e édition du festival TROUBLE FETE - Les nouvelles rencontres des pratiques brutes organisé par En Marges ! et vous propose une soirée spéciale SUN RA."
+    },
+    {
+      "title": "Chantal Ladesou",
+      "date": "lun. 30 novembre 2026 · 20 h 00",
+      "place": "Théâtre Sébastopol",
+      "town": "Lille",
+      "kind": "culture",
+      "url": "https://openagenda.com/la-culture-en-continu/events/43388849_chantal-ladesou-7525890",
+      "source": "Ville de Lille",
+      "age": "Âge conseillé à vérifier",
+      "description": "Retrouvez Chantal Ladesou au Théâtre Sébastopol !"
     },
     {
       "title": "Découverte de la nature avec Petit ours",
@@ -22,17 +55,6 @@
       "source": "Le réseau des bibliothèques et médiathèques de la MEL",
       "age": "Âge indiqué : 2–99 ans",
       "description": "En décembre, Petit Ours t'entraîne dans 4 environnements naturels : forêt, savane, jungle et banquise en compagnie du Père Noël !"
-    },
-    {
-      "title": "1ʳᵉ rencontre des acteurs de la réhabilitation",
-      "date": "mar. 1 décembre 2026 · 16 h 00",
-      "place": "SALLE PIERRE DE ROUBAIX",
-      "town": "Roubaix",
-      "kind": "culture",
-      "url": "https://openagenda.com/roubaix/events/78509678_1-rencontre-des-acteurs-de-la-rehabilitation",
-      "source": "Ville de Roubaix",
-      "age": "Âge conseillé à vérifier",
-      "description": "Réseau d’acteurs de la réhabilitation | Rencontre n°2"
     },
     {
       "title": "Atelier autour de Corpo da Ballo Kids",
@@ -156,6 +178,17 @@
       "description": "Cérémonie d’hommage aux Morts"
     },
     {
+      "title": "Téléthon 2026",
+      "date": "sam. 5 décembre 2026 · 14 h 00",
+      "place": "Salle Courmont",
+      "town": "Lille",
+      "kind": "baby",
+      "url": "https://openagenda.com/lille-moulins/events/56914521_telethon-2026-un-week-end-de-fete-et-de-solidarite-a-lille-moulins-5161003",
+      "source": "Lille-Moulins",
+      "age": "Âge indiqué : 0–99 ans",
+      "description": "Un week-end de fête et de solidarité à Lille-Moulins et avec vous ?"
+    },
+    {
       "title": "De l’hôpital médiéval au musée d’art et d’histoire de Lille",
       "date": "sam. 5 décembre 2026 · 15 h 00",
       "place": "Musée de l'Hospice Comtesse",
@@ -165,6 +198,17 @@
       "source": "Vieux-Lille",
       "age": "Âge indiqué : 10–99 ans",
       "description": "Laissez-vous conter l’histoire singulière de ce musée chargé d’histoire(s)"
+    },
+    {
+      "title": "Fête de l'hiver",
+      "date": "dim. 6 décembre 2026 · 16 h 00",
+      "place": "Jardin écologique",
+      "town": "Lille",
+      "kind": "culture",
+      "url": "https://openagenda.com/ville-de-lille/events/9188973_fete-de-lhiver-4782611",
+      "source": "Vieux-Lille",
+      "age": "Âge indiqué : 5–99 ans",
+      "description": "✨ La Fête de l’hiver approche au Jardin écologique ! ✨"
     },
     {
       "title": "La Fresque du Numérique à Saint-André-lez-Lille",
@@ -264,6 +308,17 @@
       "source": "Vieux-Lille",
       "age": "Âge conseillé à vérifier",
       "description": "Match Impro Marcq / Conservatoire"
+    },
+    {
+      "title": "K-POP Forever !",
+      "date": "mar. 22 décembre 2026 · 19 h 30",
+      "place": "Zénith de Lille",
+      "town": "Lille",
+      "kind": "culture",
+      "url": "https://openagenda.com/ville-de-lille/events/73147277_k-pop-forever-6732950",
+      "source": "Unidivers Oui sortir, vos deux agendas !",
+      "age": "Âge indiqué : 7–99 ans",
+      "description": "K-Pop Forever : le phénomène mondial débarque en live sur scène !"
     },
     {
       "title": "Encre chimérique !",
