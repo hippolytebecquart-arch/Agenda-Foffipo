@@ -1,71 +1,71 @@
 {
-  "updatedAt": "2026-12-01T07:46:40.350806+00:00",
+  "updatedAt": "2026-12-02T14:28:58.027088+00:00",
   "events": [
     {
-      "title": "Découverte de la nature avec Petit ours",
-      "date": "mar. 1 décembre 2026 · 13 h 00",
-      "place": "Médiathèque André Malraux",
-      "town": "Tourcoing",
+      "title": "Lucie et le gardien des lettres de Noël",
+      "date": "mer. 2 décembre 2026 · 15 h 30",
+      "place": "Médiathèque Till L'Espiègle",
+      "town": "Villeneuve-d'Ascq",
       "kind": "baby",
-      "url": "https://openagenda.com/reseau-des-idees-mediatheques-de-tourcoing/events/77649437_decouverte-de-la-nature-avec-petit-ours",
+      "url": "https://openagenda.com/mediatheque-de-villeneuve-dascq/events/28786453_lucie-et-le-gardien-des-lettres-de-noel-9247045",
       "source": "Le réseau des bibliothèques et médiathèques de la MEL",
-      "age": "Âge indiqué : 2–99 ans",
-      "description": "En décembre, Petit Ours t'entraîne dans 4 environnements naturels : forêt, savane, jungle et banquise en compagnie du Père Noël !"
+      "age": "Âge indiqué : 3–8 ans",
+      "description": "Rendez-vous samedi 2 décembre à la médiathèque pour découvrir un spectacle de Noël !"
     },
     {
-      "title": "Atelier autour de Corpo da Ballo Kids",
-      "date": "mar. 1 décembre 2026 · 17 h 00",
-      "place": "La Condition Publique - Roubaix",
-      "town": "Roubaix",
-      "kind": "culture",
-      "url": "https://openagenda.com/la-condition-publique/events/79346414_atelier-autour-de-corpo-da-ballo-kids",
-      "source": "Wattrelos Tourisme",
-      "age": "Âge conseillé à vérifier",
-      "description": "Participez à un atelier avec Silvia Gribaudi pour intégrer le spectacle Corpo da Ballo Kids le mercredi 2 décembre !"
-    },
-    {
-      "title": "Entre ombre et lumière !",
-      "date": "mar. 1 décembre 2026 · 18 h 15",
-      "place": "Musée de l'Hospice Comtesse",
+      "title": "Qui fait quoi dans le logement ? Entre propriétaire bailleur et locataire",
+      "date": "mer. 2 décembre 2026 · 16 h 30",
+      "place": "La Maison de l'Habitat Durable",
       "town": "Lille",
       "kind": "culture",
-      "url": "https://openagenda.com/hospice-comtesse/events/48632728_entre-ombre-et-lumiere-1412831",
-      "source": "Vieux-Lille",
+      "url": "https://openagenda.com/mhd/events/82172553_qui-fait-quoi-dans-le-logement-entre-proprietaire-bailleur-et-locataire",
+      "source": "Ville de Lille",
+      "age": "Âge conseillé à vérifier",
+      "description": "Atelier"
+    },
+    {
+      "title": "Rencontre d'échecs à La Biche & Le Renard",
+      "date": "mer. 2 décembre 2026 · 19 h 00",
+      "place": "La Biche & Le Renard",
+      "town": "Lille",
+      "kind": "culture",
+      "url": "https://openagenda.com/ville-de-lille/events/74560513_rencontre-dechecs-a-la-biche-and-le-renard-8372125",
+      "source": "Ville de Lille",
+      "age": "Âge conseillé à vérifier",
+      "description": "Soirée d'échecs gratuite et conviviale dans un bar : on vient jouer, rencontrer d'autres passionnés et partager un verre, quel que soit son niveau."
+    },
+    {
+      "title": "Conférence QUEER CINEMA + Projection ROCK HUDSON'S HOME MOVIES",
+      "date": "mer. 2 décembre 2026 · 19 h 30",
+      "place": "Auditorium du Palais des Beaux-Arts",
+      "town": "Lille",
+      "kind": "culture",
+      "url": "https://openagenda.com/ville-de-lille/events/87960948_conference-queer-cinema-projection-rock-hudsons-home-movies",
+      "source": "Ville de Lille",
       "age": "Âge indiqué : 16–99 ans",
-      "description": "Stages adulte - session d'automne"
+      "description": "ETATS-UNIS : L'AMERIQUE MALADE - Heure Exquise ! invite le journaliste, historien du cinéma Didier Roth-Bettoni pour une conférence/projection autour des représentations queer dans le cinéma américain"
     },
     {
-      "title": "Voix de Traverse - Restitution",
-      "date": "mar. 1 décembre 2026 · 19 h 30",
-      "place": "Auditorium du Conservatoire de Lille",
+      "title": "Soirée Blindtest + DJ SET",
+      "date": "mer. 2 décembre 2026 · 20 h 00",
+      "place": "Le Bistrot de St So",
       "town": "Lille",
       "kind": "culture",
-      "url": "https://openagenda.com/conservatoiredelille/events/27445333_voix-de-traverse-restitution",
-      "source": "Vieux-Lille",
+      "url": "https://openagenda.com/bistrot-de-st-so/events/61631107_soiree-blindtest-dj-set-5847388",
+      "source": "Ville de Lille",
       "age": "Âge conseillé à vérifier",
-      "description": "De l'image à l'écrit, de l'écrit à la voix"
+      "description": "Avec CLAUDY et DJ SAIZ"
     },
     {
-      "title": "Ligue d'Improvisation de Marcq-en-Barœul",
-      "date": "mar. 1 décembre 2026 · 20 h 00",
-      "place": "Le Colisée",
-      "town": "Roubaix",
+      "title": "Bénabar",
+      "date": "mer. 2 décembre 2026 · 20 h 00",
+      "place": "Théâtre Sébastopol",
+      "town": "Lille",
       "kind": "culture",
-      "url": "https://openagenda.com/le-colisee-theatre-de-roubaix/events/45522974_ligue-dimprovisation-de-marcq-en-baroeul-1102338",
-      "source": "Le Colisée Théâtre de Roubaix",
+      "url": "https://openagenda.com/ville-de-lille/events/88256690_benabar-7894370",
+      "source": "Ville de Lille",
       "age": "Âge conseillé à vérifier",
-      "description": "Rendez-vous incontournable et festif du Colisée, la Ligue d’Impro de Marcq-en-Barœul célèbre sa 35ᵉ édition en affrontant une redoutable équipe internationale : les 5 Nations."
-    },
-    {
-      "title": "TÉLÉTHON 2026 du mercredi 02 décembre au samedi 05 décembre 2026.",
-      "date": "mer. 2 décembre 2026 · 10 h 30",
-      "place": "avenue",
-      "town": "Marcq-en-Barœul",
-      "kind": "culture",
-      "url": "https://openagenda.com/ville-de-marcq-en-baroeul/events/15542654_telethon-2026-du-mercredi-02-decembre-au-samedi-05-decembre-2026",
-      "source": "Ville de Marcq-en-Baroeul",
-      "age": "Âge conseillé à vérifier",
-      "description": "TÉLÉTHON 2026 du mercredi 02 décembre au samedi 05 décembre 2026."
+      "description": "Retrouvez Bénabar, la plume malicieuse de la chanson française, pour une tournée entre nostalgie et fête."
     },
     {
       "title": "Dolly Parton : l’Amérique réconciliée",
@@ -266,17 +266,6 @@
       "description": "Match Impro Marcq / Conservatoire"
     },
     {
-      "title": "K-POP Forever !",
-      "date": "mar. 22 décembre 2026 · 19 h 30",
-      "place": "Zénith de Lille",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/ville-de-lille/events/73147277_k-pop-forever-6732950",
-      "source": "Unidivers Oui sortir, vos deux agendas !",
-      "age": "Âge indiqué : 7–99 ans",
-      "description": "K-Pop Forever : le phénomène mondial débarque en live sur scène !"
-    },
-    {
       "title": "Encre chimérique !",
       "date": "mar. 12 janvier 2027 · 18 h 15",
       "place": "Musée de l'Hospice Comtesse",
@@ -299,6 +288,17 @@
       "description": "Club de lecture des 8-12 ans"
     },
     {
+      "title": "Concert de l'Orchestre Robert Lannoy",
+      "date": "mar. 19 janvier 2027 · 19 h 00",
+      "place": "Auditorium du Conservatoire de Lille",
+      "town": "Lille",
+      "kind": "culture",
+      "url": "https://openagenda.com/conservatoiredelille/events/62247593_concert-de-lorchestre-robert-lannoy",
+      "source": "Vieux-Lille",
+      "age": "Âge conseillé à vérifier",
+      "description": "Dirigé par Christian Bogaert"
+    },
+    {
       "title": "Jam Session",
       "date": "mer. 20 janvier 2027 · 20 h 30",
       "place": "La malterie",
@@ -319,6 +319,17 @@
       "source": "Fresques Lille Métropole",
       "age": "Âge conseillé à vérifier",
       "description": "Temps de rencontre pour ceux qui s'investissent ou veulent s'investir en faveur de l'environnement"
+    },
+    {
+      "title": "Nuit des conservatoires et des écoles de musique 2027",
+      "date": "ven. 29 janvier 2027 · 18 h 30",
+      "place": "Conservatoire de Lille",
+      "town": "Lille",
+      "kind": "culture",
+      "url": "https://openagenda.com/conservatoiredelille/events/1337554_nuit-des-conservatoires-et-des-ecoles-de-musique-2027",
+      "source": "Vieux-Lille",
+      "age": "Âge conseillé à vérifier",
+      "description": "Une nuit riche en beauté et créativité inscrite dans le cadre de l’évènement national !"
     },
     {
       "title": "Lire à Voix haute",
