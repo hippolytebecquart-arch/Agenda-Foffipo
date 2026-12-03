@@ -1,82 +1,16 @@
 {
-  "updatedAt": "2026-12-02T14:28:58.027088+00:00",
+  "updatedAt": "2026-12-03T18:53:33.709472+00:00",
   "events": [
     {
-      "title": "Lucie et le gardien des lettres de Noël",
-      "date": "mer. 2 décembre 2026 · 15 h 30",
-      "place": "Médiathèque Till L'Espiègle",
-      "town": "Villeneuve-d'Ascq",
-      "kind": "baby",
-      "url": "https://openagenda.com/mediatheque-de-villeneuve-dascq/events/28786453_lucie-et-le-gardien-des-lettres-de-noel-9247045",
-      "source": "Le réseau des bibliothèques et médiathèques de la MEL",
-      "age": "Âge indiqué : 3–8 ans",
-      "description": "Rendez-vous samedi 2 décembre à la médiathèque pour découvrir un spectacle de Noël !"
-    },
-    {
-      "title": "Qui fait quoi dans le logement ? Entre propriétaire bailleur et locataire",
-      "date": "mer. 2 décembre 2026 · 16 h 30",
-      "place": "La Maison de l'Habitat Durable",
+      "title": "Ermonela - L'âme en feu",
+      "date": "jeu. 3 décembre 2026 · 20 h 00",
+      "place": "Opéra de Lille",
       "town": "Lille",
       "kind": "culture",
-      "url": "https://openagenda.com/mhd/events/82172553_qui-fait-quoi-dans-le-logement-entre-proprietaire-bailleur-et-locataire",
+      "url": "https://openagenda.com/la-culture-en-continu/events/7286338_ermonela-lame-en-feu",
       "source": "Ville de Lille",
       "age": "Âge conseillé à vérifier",
-      "description": "Atelier"
-    },
-    {
-      "title": "Rencontre d'échecs à La Biche & Le Renard",
-      "date": "mer. 2 décembre 2026 · 19 h 00",
-      "place": "La Biche & Le Renard",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/ville-de-lille/events/74560513_rencontre-dechecs-a-la-biche-and-le-renard-8372125",
-      "source": "Ville de Lille",
-      "age": "Âge conseillé à vérifier",
-      "description": "Soirée d'échecs gratuite et conviviale dans un bar : on vient jouer, rencontrer d'autres passionnés et partager un verre, quel que soit son niveau."
-    },
-    {
-      "title": "Conférence QUEER CINEMA + Projection ROCK HUDSON'S HOME MOVIES",
-      "date": "mer. 2 décembre 2026 · 19 h 30",
-      "place": "Auditorium du Palais des Beaux-Arts",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/ville-de-lille/events/87960948_conference-queer-cinema-projection-rock-hudsons-home-movies",
-      "source": "Ville de Lille",
-      "age": "Âge indiqué : 16–99 ans",
-      "description": "ETATS-UNIS : L'AMERIQUE MALADE - Heure Exquise ! invite le journaliste, historien du cinéma Didier Roth-Bettoni pour une conférence/projection autour des représentations queer dans le cinéma américain"
-    },
-    {
-      "title": "Soirée Blindtest + DJ SET",
-      "date": "mer. 2 décembre 2026 · 20 h 00",
-      "place": "Le Bistrot de St So",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/bistrot-de-st-so/events/61631107_soiree-blindtest-dj-set-5847388",
-      "source": "Ville de Lille",
-      "age": "Âge conseillé à vérifier",
-      "description": "Avec CLAUDY et DJ SAIZ"
-    },
-    {
-      "title": "Bénabar",
-      "date": "mer. 2 décembre 2026 · 20 h 00",
-      "place": "Théâtre Sébastopol",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/ville-de-lille/events/88256690_benabar-7894370",
-      "source": "Ville de Lille",
-      "age": "Âge conseillé à vérifier",
-      "description": "Retrouvez Bénabar, la plume malicieuse de la chanson française, pour une tournée entre nostalgie et fête."
-    },
-    {
-      "title": "Dolly Parton : l’Amérique réconciliée",
-      "date": "jeu. 3 décembre 2026 · 18 h 30",
-      "place": "Médiathèque de Roubaix - La Grand-Plage",
-      "town": "Roubaix",
-      "kind": "culture",
-      "url": "https://openagenda.com/mediatheque-de-roubaix/events/73172898_dolly-parton-lamerique-reconciliee-7335534",
-      "source": "Médiathèque de Roubaix",
-      "age": "Âge conseillé à vérifier",
-      "description": "Projection"
+      "description": "Ermonela Jaho"
     },
     {
       "title": "Fête aux Huîtres",
@@ -123,6 +57,50 @@
       "description": "Atelier Théâtre Ouvert"
     },
     {
+      "title": "Cadeau littéraire : haïkus et livre-objet à personnaliser",
+      "date": "sam. 5 décembre 2026 · 10 h 00",
+      "place": "Ludomédiathèque Colette",
+      "town": "Tourcoing",
+      "kind": "culture",
+      "url": "https://openagenda.com/reseau-des-idees-mediatheques-de-tourcoing/events/79121050_cadeau-litteraire-haikus-et-livre-objet-a-personnaliser",
+      "source": "Le réseau des bibliothèques et médiathèques de la MEL",
+      "age": "Âge indiqué : 18–99 ans",
+      "description": "Créez un livre-objet unique avec vos haïkus et citations préférées, à offrir ou à garder."
+    },
+    {
+      "title": "Fabrique ta Chaussette de Noël.",
+      "date": "sam. 5 décembre 2026 · 10 h 30",
+      "place": "Lille/Médiathèque Saint Maurice Pellevoisin",
+      "town": "Lille",
+      "kind": "culture",
+      "url": "https://openagenda.com/bml/events/33548111_fabrique-ta-chaussette-de-noel",
+      "source": "Le réseau des bibliothèques et médiathèques de la MEL",
+      "age": "Âge indiqué : 6–99 ans",
+      "description": "et repartez avec un objet à accrocher chez vous"
+    },
+    {
+      "title": "Café lecture",
+      "date": "sam. 5 décembre 2026 · 10 h 30",
+      "place": "Médiathèque André Malraux",
+      "town": "Tourcoing",
+      "kind": "culture",
+      "url": "https://openagenda.com/reseau-des-idees-mediatheques-de-tourcoing/events/88295427_cafe-lecture-2605249",
+      "source": "Le réseau des bibliothèques et médiathèques de la MEL",
+      "age": "Âge indiqué : 16–99 ans",
+      "description": "Découvrez le nouveau rendez-vous de la médiathèque André Malraux et venez partager vos coups de cœur littéraires autour d'un café dans une ambiance conviviale."
+    },
+    {
+      "title": "Tell me an... historia, por favor !",
+      "date": "sam. 5 décembre 2026 · 10 h 30",
+      "place": "Médiathèque André Malraux",
+      "town": "Tourcoing",
+      "kind": "culture",
+      "url": "https://openagenda.com/reseau-des-idees-mediatheques-de-tourcoing/events/85438224_tell-me-an-historia-por-favor-7894990",
+      "source": "Le réseau des bibliothèques et médiathèques de la MEL",
+      "age": "Âge indiqué : 4–10 ans",
+      "description": "Des histoires en anglais et en espagnol pour inviter, les petits comme les grands, à écouter des histoires sur le thème de la nuit."
+    },
+    {
       "title": "Cérémonie d’hommage aux Morts",
       "date": "sam. 5 décembre 2026 · 11 h 00",
       "place": "Mémorial",
@@ -132,6 +110,17 @@
       "source": "Ville de Marcq-en-Baroeul",
       "age": "Âge conseillé à vérifier",
       "description": "Cérémonie d’hommage aux Morts"
+    },
+    {
+      "title": "L'antre des sens - Labo d'expériences et d'explosions poétiques",
+      "date": "sam. 5 décembre 2026 · 11 h 00",
+      "place": "Médiathèque Lille Wazemmes",
+      "town": "Lille",
+      "kind": "culture",
+      "url": "https://openagenda.com/bml/events/35617444_lantre-des-sens-labo-dexperiences-et-dexplosions-poetiques",
+      "source": "Le réseau des bibliothèques et médiathèques de la MEL",
+      "age": "Âge conseillé à vérifier",
+      "description": "Ce laboratoire de recherche poétique est une occasion unique et singulière de découvrir et faire surgir le poème qui dort en chacun.e."
     },
     {
       "title": "Téléthon 2026",
