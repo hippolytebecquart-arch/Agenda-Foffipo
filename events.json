@@ -1,27 +1,16 @@
 {
-  "updatedAt": "2026-12-03T18:53:33.709472+00:00",
+  "updatedAt": "2026-12-04T14:02:02.073580+00:00",
   "events": [
     {
-      "title": "Ermonela - L'âme en feu",
-      "date": "jeu. 3 décembre 2026 · 20 h 00",
-      "place": "Opéra de Lille",
+      "title": "Noël à Fives : une soirée festive et féerique au cœur du quartier",
+      "date": "ven. 4 décembre 2026 · 16 h 30",
+      "place": "Fives",
       "town": "Lille",
       "kind": "culture",
-      "url": "https://openagenda.com/la-culture-en-continu/events/7286338_ermonela-lame-en-feu",
+      "url": "https://openagenda.com/fives/events/53292288_noel-a-fives-une-soiree-festive-et-feerique-au-coeur-du-quartier",
       "source": "Ville de Lille",
       "age": "Âge conseillé à vérifier",
-      "description": "Ermonela Jaho"
-    },
-    {
-      "title": "Fête aux Huîtres",
-      "date": "ven. 4 décembre 2026 · 12 h 00",
-      "place": "Hippodrome",
-      "town": "Marcq-en-Barœul",
-      "kind": "culture",
-      "url": "https://openagenda.com/ville-de-marcq-en-baroeul/events/59202388_fete-aux-huitres",
-      "source": "Ville de Marcq-en-Baroeul",
-      "age": "Âge conseillé à vérifier",
-      "description": "Fête aux Huîtres"
+      "description": "Ce vendredi 4 décembre, Fives revêt ses habits de fête ! Petits et grands sont invités à partager une soirée conviviale, entre animations, gourmandises et surprises."
     },
     {
       "title": "Carte blanche aux étudiants de l'ESAAT",
@@ -35,6 +24,61 @@
       "description": "Exposition dans le cadre de la Nuit des arts"
     },
     {
+      "title": "Graphomania | Quand l'écriture déborde du geste",
+      "date": "ven. 4 décembre 2026 · 18 h 00",
+      "place": "Bureau d'Art et de Recherche | Qsp galerie",
+      "town": "Roubaix",
+      "kind": "culture",
+      "url": "https://openagenda.com/bureau-dart-et-de-recherche/events/19906439_graphomania",
+      "source": "Office de Tourisme de Roubaix",
+      "age": "Âge conseillé à vérifier",
+      "description": "Graphomania, exposition collective, vous invite à suivre le geste, origine et débordement : il produit le signe, la lettre, tout en les ruinant ; construit des repères tout en les effaçant à l'œuvre."
+    },
+    {
+      "title": "Exposition Small is beautiful #17",
+      "date": "ven. 4 décembre 2026 · 18 h 00",
+      "place": "Le Non-Lieu",
+      "town": "Roubaix",
+      "kind": "culture",
+      "url": "https://openagenda.com/roubaix/events/60586312_exposition-small-is-beautiful-17",
+      "source": "Office de Tourisme de Roubaix",
+      "age": "Âge conseillé à vérifier",
+      "description": "40 artistes au format SMALL dans une ancienne usine textile : exposition, rencontres artistiques et performances"
+    },
+    {
+      "title": "Washing machine, le bruit des vagues",
+      "date": "ven. 4 décembre 2026 · 18 h 00",
+      "place": "Théâtre du Nord",
+      "town": "Lille",
+      "kind": "culture",
+      "url": "https://openagenda.com/la-culture-en-continu/events/68972572_washing-machine-le-bruit-des-vagues",
+      "source": "Ville de Lille",
+      "age": "Âge indiqué : 15–99 ans",
+      "description": "Esquisse des élèves en mise en scène de l’École du Nord"
+    },
+    {
+      "title": "Les bars de Wazemmes font leurs planches",
+      "date": "ven. 4 décembre 2026 · 18 h 00",
+      "place": "Halles de Wazemmes",
+      "town": "Lille",
+      "kind": "culture",
+      "url": "https://openagenda.com/wazemmes/events/26231908_les-bars-de-wazemmes-font-leurs-planches",
+      "source": "Ville de Lille",
+      "age": "Âge conseillé à vérifier",
+      "description": "Concours et dégustations !"
+    },
+    {
+      "title": "trait et couleur",
+      "date": "ven. 4 décembre 2026 · 18 h 30",
+      "place": "Le Métropolitain",
+      "town": "Roubaix",
+      "kind": "culture",
+      "url": "https://openagenda.com/bureau-dart-et-de-recherche/events/58575662_trait-et-couleur",
+      "source": "Office de Tourisme de Roubaix",
+      "age": "Âge conseillé à vérifier",
+      "description": "Le BAR, en partenariat avec Hervé Waguet et le Métropolitain proposent dans le cadre de la 31° Nuit des Arts de découvrir l’univers picturale de Jérôme Deneck."
+    },
+    {
       "title": "Carte blanche à Monsieur Mozart",
       "date": "ven. 4 décembre 2026 · 18 h 30",
       "place": "Auditorium du Conservatoire de Lille",
@@ -44,6 +88,149 @@
       "source": "Vieux-Lille",
       "age": "Âge conseillé à vérifier",
       "description": "Une aventure musicale avec les cornistes des classes de Lille - Bienvenue chez Mozart"
+    },
+    {
+      "title": "De virtuel à vertueux",
+      "date": "ven. 4 décembre 2026 · 18 h 30",
+      "place": "Maison Folie Moulins",
+      "town": "Lille",
+      "kind": "culture",
+      "url": "https://openagenda.com/maisons-folie/events/71742533_de-virtuel-a-vertueux",
+      "source": "Ville de Lille",
+      "age": "Âge conseillé à vérifier",
+      "description": "Parents, adolescents, et si nous prenions un temps pour échanger autour des usages numériques en famille ? L’UDAF du Nord vous invite à un ciné-débat autour du documentaire « De virtuel à vertueux »."
+    },
+    {
+      "title": "Concert Mystère #3",
+      "date": "ven. 4 décembre 2026 · 19 h 00",
+      "place": "Orchestre National de Lille",
+      "town": "Lille",
+      "kind": "culture",
+      "url": "https://openagenda.com/ville-de-lille/events/17814823_concert-mystere-3",
+      "source": "Ville de Lille",
+      "age": "Âge conseillé à vérifier",
+      "description": "Une expérience totalement inédite à l'occasion de nos 50 ans !"
+    },
+    {
+      "title": "Lymph Blood Story 9424 - Compagnie Yonsk",
+      "date": "ven. 4 décembre 2026 · 19 h 30",
+      "place": "maison Folie Wazemmes",
+      "town": "Lille",
+      "kind": "culture",
+      "url": "https://openagenda.com/maisons-folie/events/36668131_lymph-blood-story-9424-compagnie-yonsk",
+      "source": "Ville de Lille",
+      "age": "Âge indiqué : 14–99 ans",
+      "description": "Lymph Blood Story 9424 est un solo danse, théâtre et photographie, présenté sous la forme d'un freak show autofictionnel, à la lisière entre fascination et pitié, entre désir et dégoût."
+    },
+    {
+      "title": "Mapping Session - Skate & photo dans le cadre de l'exposition République",
+      "date": "ven. 4 décembre 2026 · 19 h 30",
+      "place": "Halle de Glisse",
+      "town": "Lille",
+      "kind": "culture",
+      "url": "https://openagenda.com/la-culture-en-continu/events/24846840_mapping-session-skate-and-photo-dans-le-cadre-de-lexposition-republique-9177296",
+      "source": "Ville de Lille",
+      "age": "Âge conseillé à vérifier",
+      "description": "L’Institut propose une soirée immersive à la Halle de Glisse : les photos de Bérangère Fromont y seront projetées au rythme des démos des skateur(-euse)s et trottiriders de Lille Sessions Libres."
+    },
+    {
+      "title": "Mapping Session - Skate & photo dans le cadre de l'exposition République",
+      "date": "ven. 4 décembre 2026 · 19 h 30",
+      "place": "Halle de Glisse",
+      "town": "Lille",
+      "kind": "culture",
+      "url": "https://openagenda.com/ville-de-lille/events/33870724_mapping-session-skate-and-photo-dans-le-cadre-de-lexposition-republique",
+      "source": "Ville de Lille",
+      "age": "Âge conseillé à vérifier",
+      "description": "L’Institut propose une soirée immersive à la Halle de Glisse : les photos de Bérangère Fromont y seront projetées au rythme des démos des skateur(-euse)s et trottiriders de Lille Sessions Libres."
+    },
+    {
+      "title": "Pierre de Maere et Mado en concert",
+      "date": "ven. 4 décembre 2026 · 20 h 00",
+      "place": "L'Aéronef",
+      "town": "Lille",
+      "kind": "culture",
+      "url": "https://openagenda.com/la-culture-en-continu/events/1552998_pierre-de-maere-et-mado-en-concert",
+      "source": "Ville de Lille",
+      "age": "Âge conseillé à vérifier",
+      "description": "Pop au programme !"
+    },
+    {
+      "title": "Kad Merad et Michèle Laroque dans l'Age Bête",
+      "date": "ven. 4 décembre 2026 · 20 h 00",
+      "place": "Zénith de Lille",
+      "town": "Lille",
+      "kind": "culture",
+      "url": "https://openagenda.com/la-culture-en-continu/events/51845637_kad-merad-et-michele-laroque-dans-lage-bete",
+      "source": "Ville de Lille",
+      "age": "Âge conseillé à vérifier",
+      "description": "Retrouvez l'Age Bête sur la scène du Zénith de Lille le 4 Décembre"
+    },
+    {
+      "title": "Concert : Nuttea",
+      "date": "ven. 4 décembre 2026 · 20 h 00",
+      "place": "FLOW - Centre Eurorégional des Cultures Urbaines",
+      "town": "Lille",
+      "kind": "culture",
+      "url": "https://openagenda.com/flow/events/83054920_concert-nuttea",
+      "source": "Ville de Lille",
+      "age": "Âge conseillé à vérifier",
+      "description": "Retrouver Nuttea en concert au Flow le 4 décembre dans la lignée d’un week-end 100% old-school avec la Scred Connexion le 5 décembre !"
+    },
+    {
+      "title": "Mathilde",
+      "date": "ven. 4 décembre 2026 · 20 h 00",
+      "place": "Le Splendid",
+      "town": "Lille",
+      "kind": "culture",
+      "url": "https://openagenda.com/ville-de-lille/events/52698264_mathilde-4611437",
+      "source": "Ville de Lille",
+      "age": "Âge conseillé à vérifier",
+      "description": "Au Splendid à Lille"
+    },
+    {
+      "title": "L'exil au cinéma : \"Une petite Venise, une grande histoire\"",
+      "date": "ven. 4 décembre 2026 · 20 h 00",
+      "place": "Cinéma L'Univers",
+      "town": "Lille",
+      "kind": "culture",
+      "url": "https://openagenda.com/ville-de-lille/events/70365555_lexil-au-cinema-une-petite-venise-une-grande-histoire",
+      "source": "Ville de Lille",
+      "age": "Âge indiqué : 20–99 ans",
+      "description": "Dans le cadre du prix de la littérature de l’exil « Des racines et des mots », projection du film italien Io sono Li (La Petite Venise) d’Andrea Segre, en version originale sous-titrée."
+    },
+    {
+      "title": "Jamais | Cie l’Heure Avant l’Aube",
+      "date": "ven. 4 décembre 2026 · 20 h 00",
+      "place": "le Prato - Pôle National Cirque - Lille",
+      "town": "Lille",
+      "kind": "culture",
+      "url": "https://openagenda.com/la-culture-en-continu/events/97356596_jamais-or-cie-lheure-avant-laube",
+      "source": "Ville de Lille",
+      "age": "Âge indiqué : 12–99 ans",
+      "description": "Peter Pan comme vous ne l’avez « Jamais Jamais » vu."
+    },
+    {
+      "title": "Le Bourgeois gentilhomme",
+      "date": "ven. 4 décembre 2026 · 20 h 00",
+      "place": "Le Colisée",
+      "town": "Roubaix",
+      "kind": "culture",
+      "url": "https://openagenda.com/le-colisee-theatre-de-roubaix/events/89811401_le-bourgeois-gentilhomme-7526302",
+      "source": "Le Colisée Théâtre de Roubaix",
+      "age": "Âge conseillé à vérifier",
+      "description": "Qu'est-ce qui pousse un homme à tout sacrifier pour le paraître ?"
+    },
+    {
+      "title": "Everest STAB : à l'assaut de l'Everest pour le Téléthon !",
+      "date": "sam. 5 décembre 2026 · 07 h 00",
+      "place": "Stab Vélodrome",
+      "town": "Roubaix",
+      "kind": "culture",
+      "url": "https://openagenda.com/roubaix/events/73396449_everest-stab-a-lassaut-de-leverest-pour-le-telethon",
+      "source": "Ville de Roubaix",
+      "age": "Âge conseillé à vérifier",
+      "description": "Le 5 décembre, Nicolas relève un défi inédit au STAB Vélodrome : gravir virtuellement l'Everest à vélo, soit 8 848 mètres de dénivelé, au profit du Téléthon !"
     },
     {
       "title": "Initiation au jeu masqué",
@@ -255,6 +442,17 @@
       "description": "Match Impro Marcq / Conservatoire"
     },
     {
+      "title": "K-POP Forever !",
+      "date": "mar. 22 décembre 2026 · 19 h 30",
+      "place": "Zénith de Lille",
+      "town": "Lille",
+      "kind": "culture",
+      "url": "https://openagenda.com/ville-de-lille/events/73147277_k-pop-forever-6732950",
+      "source": "Unidivers Oui sortir, vos deux agendas !",
+      "age": "Âge indiqué : 7–99 ans",
+      "description": "K-Pop Forever : le phénomène mondial débarque en live sur scène !"
+    },
+    {
       "title": "Encre chimérique !",
       "date": "mar. 12 janvier 2027 · 18 h 15",
       "place": "Musée de l'Hospice Comtesse",
@@ -330,6 +528,17 @@
       "source": "Vieux-Lille",
       "age": "Âge conseillé à vérifier",
       "description": "Atelier Théâtre Ouvert"
+    },
+    {
+      "title": "Lille Art Up! 2027",
+      "date": "jeu. 11 février 2027 · 12 h 00",
+      "place": "Lille Grand Palais",
+      "town": "Lille",
+      "kind": "baby",
+      "url": "https://openagenda.com/ville-de-lille/events/11187135_lille-art-up-2027",
+      "source": "Lille Grand Palais",
+      "age": "Âge indiqué : 0–99 ans",
+      "description": "De retour pour sa 19e édition, la foire explore les frontières de la création contemporaine avec sa thématique « Beyond Borders – Au-delà des frontières »."
     },
     {
       "title": "Rencard du climat (lieu à confirmer)",
