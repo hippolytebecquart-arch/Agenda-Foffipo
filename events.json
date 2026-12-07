@@ -1,28 +1,6 @@
 {
-  "updatedAt": "2026-12-06T23:26:12.696415+00:00",
+  "updatedAt": "2026-12-07T17:10:55.081593+00:00",
   "events": [
-    {
-      "title": "Don du sang",
-      "date": "lun. 7 décembre 2026 · 10 h 30",
-      "place": "Salle des Fêtes du Centre",
-      "town": "Wattrelos",
-      "kind": "culture",
-      "url": "https://openagenda.com/ville-de-wattrelos/events/37662050_don-du-sang-1446442",
-      "source": "Métropole Européenne de Lille",
-      "age": "Âge conseillé à vérifier",
-      "description": "Prenez rendez-vous !"
-    },
-    {
-      "title": "Vivre en copropriété à l'ère du numérique : opportunité ou source de contentieux ?",
-      "date": "lun. 7 décembre 2026 · 17 h 30",
-      "place": "En ligne",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/mhd/events/48133853_vivre-en-copropriete-a-lere-du-numerique-opportunite-ou-source-de-contentieux",
-      "source": "Ville de Lille",
-      "age": "Âge conseillé à vérifier",
-      "description": "Webinaire"
-    },
     {
       "title": "Trophées de l’engagement 2026",
       "date": "lun. 7 décembre 2026 · 18 h 30",
@@ -173,7 +151,7 @@
       "town": "Lille",
       "kind": "baby",
       "url": "https://openagenda.com/nature-lille/events/53728564_la-laine-une-grande-aventure",
-      "source": "Ville de Lille",
+      "source": "Nature à Lille",
       "age": "Âge indiqué : 3–99 ans",
       "description": "Les moutons"
     },
@@ -343,6 +321,17 @@
       "description": "Un atelier à expérimenter en famille !"
     },
     {
+      "title": "Décoration d'hiver",
+      "date": "mer. 16 décembre 2026 · 10 h 30",
+      "place": "Ferme Pédagogique Marcel Dhénin",
+      "town": "Lille",
+      "kind": "culture",
+      "url": "https://openagenda.com/nature-lille/events/92431435_decoration-dhiver",
+      "source": "Nature à Lille",
+      "age": "Âge indiqué : 5–99 ans",
+      "description": "Créativité"
+    },
+    {
       "title": "Concert de Simon DIRICQ et des classes de saxophone des Conservatoires de Lille et Lens",
       "date": "mer. 16 décembre 2026 · 19 h 00",
       "place": "Auditorium du Conservatoire de Lille",
@@ -398,15 +387,15 @@
       "description": "Match Impro Marcq / Conservatoire"
     },
     {
-      "title": "K-POP Forever !",
-      "date": "mar. 22 décembre 2026 · 19 h 30",
-      "place": "Zénith de Lille",
+      "title": "Biscuits d'hiver",
+      "date": "jeu. 31 décembre 2026 · 14 h 30",
+      "place": "Ferme Pédagogique Marcel Dhénin",
       "town": "Lille",
       "kind": "culture",
-      "url": "https://openagenda.com/ville-de-lille/events/73147277_k-pop-forever-6732950",
-      "source": "Unidivers Oui sortir, vos deux agendas !",
-      "age": "Âge indiqué : 7–99 ans",
-      "description": "K-Pop Forever : le phénomène mondial débarque en live sur scène !"
+      "url": "https://openagenda.com/nature-lille/events/12462925_biscuits-dhiver-8709811",
+      "source": "Nature à Lille",
+      "age": "Âge indiqué : 5–99 ans",
+      "description": "Bien se nourrir"
     },
     {
       "title": "Encre chimérique !",
@@ -418,6 +407,17 @@
       "source": "Vieux-Lille",
       "age": "Âge indiqué : 16–99 ans",
       "description": "Stage Adultes - session d'automne"
+    },
+    {
+      "title": "Melting Sax and Friends !",
+      "date": "jeu. 14 janvier 2027 · 19 h 00",
+      "place": "Auditorium du Conservatoire de Lille",
+      "town": "Lille",
+      "kind": "culture",
+      "url": "https://openagenda.com/conservatoiredelille/events/83685421_melting-sax-and-friends",
+      "source": "Vieux-Lille",
+      "age": "Âge conseillé à vérifier",
+      "description": "La danse sous toutes ses formes !"
     },
     {
       "title": "Gang des dévoreurs",
@@ -442,6 +442,17 @@
       "description": "Dirigé par Christian Bogaert"
     },
     {
+      "title": "Concert des chœurs Voc'à Lille et Atout Chœur",
+      "date": "mer. 20 janvier 2027 · 19 h 00",
+      "place": "Auditorium du Conservatoire de Lille",
+      "town": "Lille",
+      "kind": "culture",
+      "url": "https://openagenda.com/conservatoiredelille/events/49113420_concert-des-choeurs-voca-lille-et-atout-choeur",
+      "source": "Vieux-Lille",
+      "age": "Âge conseillé à vérifier",
+      "description": "Concert de chœurs"
+    },
+    {
       "title": "Jam Session",
       "date": "mer. 20 janvier 2027 · 20 h 30",
       "place": "La malterie",
@@ -453,6 +464,17 @@
       "description": "Les jam sessions du Conservatoire sont de retour à la malterie !"
     },
     {
+      "title": "Concert du chœur de la CHAM Diderot",
+      "date": "jeu. 21 janvier 2027 · 18 h 00",
+      "place": "Auditorium du Conservatoire de Lille",
+      "town": "Lille",
+      "kind": "culture",
+      "url": "https://openagenda.com/conservatoiredelille/events/26886984_concert-du-choeur-de-la-cham-diderot",
+      "source": "Vieux-Lille",
+      "age": "Âge conseillé à vérifier",
+      "description": "Chœurs d'enfants et adolescents"
+    },
+    {
       "title": "Les Rencards du climat au Bus Magique !",
       "date": "jeu. 21 janvier 2027 · 19 h 00",
       "place": "Le Bus Magique, Lille",
@@ -462,6 +484,28 @@
       "source": "Fresques Lille Métropole",
       "age": "Âge conseillé à vérifier",
       "description": "Temps de rencontre pour ceux qui s'investissent ou veulent s'investir en faveur de l'environnement"
+    },
+    {
+      "title": "Concert du chœur de la CHAM Lalo",
+      "date": "jeu. 21 janvier 2027 · 19 h 15",
+      "place": "Auditorium du Conservatoire de Lille",
+      "town": "Lille",
+      "kind": "culture",
+      "url": "https://openagenda.com/conservatoiredelille/events/22701599_concert-du-choeur-de-la-cham-lalo",
+      "source": "Vieux-Lille",
+      "age": "Âge conseillé à vérifier",
+      "description": "Chœurs d'enfants et adolescents"
+    },
+    {
+      "title": "Concert de chœur Aperto",
+      "date": "ven. 22 janvier 2027 · 19 h 30",
+      "place": "Auditorium du Conservatoire de Lille",
+      "town": "Lille",
+      "kind": "culture",
+      "url": "https://openagenda.com/conservatoiredelille/events/92054989_concert-de-choeur-aperto",
+      "source": "Vieux-Lille",
+      "age": "Âge conseillé à vérifier",
+      "description": "Chœur d'adultes"
     },
     {
       "title": "Nuit des conservatoires et des écoles de musique 2027",
@@ -484,6 +528,17 @@
       "source": "Vieux-Lille",
       "age": "Âge conseillé à vérifier",
       "description": "Atelier Théâtre Ouvert"
+    },
+    {
+      "title": "Lille Art Up! 2027",
+      "date": "jeu. 11 février 2027 · 12 h 00",
+      "place": "Lille Grand Palais",
+      "town": "Lille",
+      "kind": "baby",
+      "url": "https://openagenda.com/ville-de-lille/events/11187135_lille-art-up-2027",
+      "source": "Lille Grand Palais",
+      "age": "Âge indiqué : 0–99 ans",
+      "description": "De retour pour sa 19e édition, la foire explore les frontières de la création contemporaine avec sa thématique « Beyond Borders – Au-delà des frontières »."
     },
     {
       "title": "Rencard du climat (lieu à confirmer)",
