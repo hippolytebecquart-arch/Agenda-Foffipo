@@ -1,39 +1,6 @@
 {
-  "updatedAt": "2026-12-07T17:10:55.081593+00:00",
+  "updatedAt": "2026-12-08T05:42:50.077180+00:00",
   "events": [
-    {
-      "title": "Trophées de l’engagement 2026",
-      "date": "lun. 7 décembre 2026 · 18 h 30",
-      "place": "Hôtel de Ville",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/ville-de-lille/events/79165849_trophees-de-lengagement-2026",
-      "source": "Ville de Lille",
-      "age": "Âge conseillé à vérifier",
-      "description": "La cérémonie des Trophées de l'engagement revient !"
-    },
-    {
-      "title": "LUN19h | LUNprovisé - Home Movies + Jam",
-      "date": "lun. 7 décembre 2026 · 19 h 00",
-      "place": "La malterie",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/la-culture-en-continu/events/14040560_lun19h-or-lunprovise-home-movies-jam-1719498",
-      "source": "Ville de Lille",
-      "age": "Âge conseillé à vérifier",
-      "description": "Présenté par le collectif Muzzix à la malterie"
-    },
-    {
-      "title": "Kid Kapichi et Demob Happy en concert",
-      "date": "lun. 7 décembre 2026 · 20 h 00",
-      "place": "L'Aéronef",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/la-culture-en-continu/events/28940135_kid-kapichi-et-demob-happy-en-concert",
-      "source": "Ville de Lille",
-      "age": "Âge conseillé à vérifier",
-      "description": "Kid Kapichi, joyaux de la couronne punk british, de passage à Lille."
-    },
     {
       "title": "Matinée sportive à la Maison Lill'Âges",
       "date": "mar. 8 décembre 2026 · 10 h 00",
@@ -151,7 +118,7 @@
       "town": "Lille",
       "kind": "baby",
       "url": "https://openagenda.com/nature-lille/events/53728564_la-laine-une-grande-aventure",
-      "source": "Nature à Lille",
+      "source": "Ville de Lille",
       "age": "Âge indiqué : 3–99 ans",
       "description": "Les moutons"
     },
@@ -321,17 +288,6 @@
       "description": "Un atelier à expérimenter en famille !"
     },
     {
-      "title": "Décoration d'hiver",
-      "date": "mer. 16 décembre 2026 · 10 h 30",
-      "place": "Ferme Pédagogique Marcel Dhénin",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/nature-lille/events/92431435_decoration-dhiver",
-      "source": "Nature à Lille",
-      "age": "Âge indiqué : 5–99 ans",
-      "description": "Créativité"
-    },
-    {
       "title": "Concert de Simon DIRICQ et des classes de saxophone des Conservatoires de Lille et Lens",
       "date": "mer. 16 décembre 2026 · 19 h 00",
       "place": "Auditorium du Conservatoire de Lille",
@@ -387,15 +343,15 @@
       "description": "Match Impro Marcq / Conservatoire"
     },
     {
-      "title": "Biscuits d'hiver",
-      "date": "jeu. 31 décembre 2026 · 14 h 30",
-      "place": "Ferme Pédagogique Marcel Dhénin",
+      "title": "K-POP Forever !",
+      "date": "mar. 22 décembre 2026 · 19 h 30",
+      "place": "Zénith de Lille",
       "town": "Lille",
       "kind": "culture",
-      "url": "https://openagenda.com/nature-lille/events/12462925_biscuits-dhiver-8709811",
-      "source": "Nature à Lille",
-      "age": "Âge indiqué : 5–99 ans",
-      "description": "Bien se nourrir"
+      "url": "https://openagenda.com/ville-de-lille/events/73147277_k-pop-forever-6732950",
+      "source": "Unidivers Oui sortir, vos deux agendas !",
+      "age": "Âge indiqué : 7–99 ans",
+      "description": "K-Pop Forever : le phénomène mondial débarque en live sur scène !"
     },
     {
       "title": "Encre chimérique !",
@@ -528,17 +484,6 @@
       "source": "Vieux-Lille",
       "age": "Âge conseillé à vérifier",
       "description": "Atelier Théâtre Ouvert"
-    },
-    {
-      "title": "Lille Art Up! 2027",
-      "date": "jeu. 11 février 2027 · 12 h 00",
-      "place": "Lille Grand Palais",
-      "town": "Lille",
-      "kind": "baby",
-      "url": "https://openagenda.com/ville-de-lille/events/11187135_lille-art-up-2027",
-      "source": "Lille Grand Palais",
-      "age": "Âge indiqué : 0–99 ans",
-      "description": "De retour pour sa 19e édition, la foire explore les frontières de la création contemporaine avec sa thématique « Beyond Borders – Au-delà des frontières »."
     },
     {
       "title": "Rencard du climat (lieu à confirmer)",
