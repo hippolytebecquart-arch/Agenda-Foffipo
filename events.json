@@ -1,83 +1,6 @@
 {
-  "updatedAt": "2026-12-09T02:42:52.239522+00:00",
+  "updatedAt": "2026-12-09T19:04:10.703677+00:00",
   "events": [
-    {
-      "title": "Christmas In Europe",
-      "date": "mer. 9 décembre 2026 · 14 h 00",
-      "place": "Cathédrale Notre Dame de la Treille",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/la-culture-en-continu/events/54756508_christmas-in-europe",
-      "source": "Ville de Lille",
-      "age": "Âge conseillé à vérifier",
-      "description": "Le Ch’ti Consortium Erasmus+, regroupant des établissements scolaires catholiques, vous donne rendez-vous à la Cathédrale de Lille pour un forum autour des traditions européennes autour de Noël."
-    },
-    {
-      "title": "La laine : une grande aventure",
-      "date": "mer. 9 décembre 2026 · 14 h 30",
-      "place": "Ferme Pédagogique Marcel Dhénin",
-      "town": "Lille",
-      "kind": "baby",
-      "url": "https://openagenda.com/nature-lille/events/53728564_la-laine-une-grande-aventure",
-      "source": "Ville de Lille",
-      "age": "Âge indiqué : 3–99 ans",
-      "description": "Les moutons"
-    },
-    {
-      "title": "Mercredi tout est permis",
-      "date": "mer. 9 décembre 2026 · 15 h 00",
-      "place": "LaM",
-      "town": "Villeneuve-d'Ascq",
-      "kind": "culture",
-      "url": "https://openagenda.com/musee-lam/events/196485_mercredi-tout-est-permis-6252561",
-      "source": "Office de Tourisme de la Métropole Européenne de Lille",
-      "age": "Âge conseillé à vérifier",
-      "description": "Une fois par mois, le musée se transforme en terrain de jeu."
-    },
-    {
-      "title": "Forum des libertés - \"Pour un audiovisuel public de qualité\"",
-      "date": "mer. 9 décembre 2026 · 18 h 00",
-      "place": "Sciences Po",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/ville-de-lille/events/74097414_forum-des-libertes-ligue-des-droits-humains-ldh-1003628",
-      "source": "Ville de Lille",
-      "age": "Âge indiqué : 14–99 ans",
-      "description": "Pour un droit effectif à l'information"
-    },
-    {
-      "title": "Projection LOS ANGELES PLAYS ITSELF de Thom Andersen",
-      "date": "mer. 9 décembre 2026 · 19 h 30",
-      "place": "Auditorium du Palais des Beaux-Arts",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/ville-de-lille/events/26595355_projection-los-angeles-plays-itself-de-thom-andersen",
-      "source": "Ville de Lille",
-      "age": "Âge indiqué : 16–99 ans",
-      "description": "CYCLE ETATS-UNIS : L'AMERIQUE MALADE - Thom Andersen, figure majeure du cinéma documentaire contemporain, conçoit une œuvre critique sur la machine à fantasme hollywoodienne."
-    },
-    {
-      "title": "Concert noise, drone, experiment : Sly & The Family Drone |UK|",
-      "date": "mer. 9 décembre 2026 · 20 h 00",
-      "place": "High Voltage",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/ville-de-lille/events/46299666_concert-noise-drone-experiment-sly-and-the-family-drone-orukor",
-      "source": "Ville de Lille",
-      "age": "Âge indiqué : 18–80 ans",
-      "description": "Un concert unique et intense qui deviendra légendaire !"
-    },
-    {
-      "title": "Disiz",
-      "date": "mer. 9 décembre 2026 · 20 h 00",
-      "place": "Zénith de Lille",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/ville-de-lille/events/21055909_disiz-3734545",
-      "source": "Ville de Lille",
-      "age": "Âge conseillé à vérifier",
-      "description": "Retrouvez Disiz pour un spectacle d'une ampleur nouvelle, accompagné pour la première fois de six musiciens."
-    },
     {
       "title": "Brunch solidaire",
       "date": "jeu. 10 décembre 2026 · 09 h 00",
@@ -88,6 +11,17 @@
       "source": "Ville de Lille",
       "age": "Âge conseillé à vérifier",
       "description": "Une nouvelle édition de notre Brunch Solidaire !"
+    },
+    {
+      "title": "V.I.B. Very Important Baby",
+      "date": "jeu. 10 décembre 2026 · 10 h 00",
+      "place": "Médiathèque André Malraux",
+      "town": "Tourcoing",
+      "kind": "baby",
+      "url": "https://openagenda.com/reseau-des-idees-mediatheques-de-tourcoing/events/28144055_vib-very-important-baby-3525693",
+      "source": "Le réseau des bibliothèques et médiathèques de la MEL",
+      "age": "Âge indiqué : 0–3 ans",
+      "description": "Des jeux, des livres, une musique douce et une bibliothécaire aux petits soins auprès des plus jeunes et de leurs parents. Tous les jeudis, de 10h à 11h30."
     },
     {
       "title": "Forum des libertés - tables rondes et concert",
@@ -167,6 +101,39 @@
       "description": "Saïdo Lehlouh / Collectif FAIR-E"
     },
     {
+      "title": "Café langue français langue étrangère (FLE)",
+      "date": "ven. 11 décembre 2026 · 14 h 30",
+      "place": "Ludomédiathèque Colette",
+      "town": "Tourcoing",
+      "kind": "culture",
+      "url": "https://openagenda.com/reseau-des-idees-mediatheques-de-tourcoing/events/41842569_cafe-langue-francais-langue-etrangere-fle-8283995",
+      "source": "Le réseau des bibliothèques et médiathèques de la MEL",
+      "age": "Âge indiqué : 18–99 ans",
+      "description": "Vous apprenez le français ? Le français n'est pas votre langue maternelle et vous souhaitez mieux le maîtriser ? Venez discuter et échanger avec d'autres personnes autour d'un café."
+    },
+    {
+      "title": "À nous de jouer !",
+      "date": "ven. 11 décembre 2026 · 15 h 30",
+      "place": "Tourcoing/Médiathèque Aimé Césaire",
+      "town": "Tourcoing",
+      "kind": "culture",
+      "url": "https://openagenda.com/reseau-des-idees-mediatheques-de-tourcoing/events/51200248_a-nous-de-jouer-1338670",
+      "source": "Le réseau des bibliothèques et médiathèques de la MEL",
+      "age": "Âge indiqué : 18–99 ans",
+      "description": "Envie de jouer et partager un bon moment ? La médiathèque Aimé Césaire vous accueille un vendredi après-midi par mois. Au programme : jeux classiques et nouveautés à découvrir."
+    },
+    {
+      "title": "Rencontre avec Dominique Quelen, lauréat du grand prix de la SDGL 2026",
+      "date": "ven. 11 décembre 2026 · 18 h 30",
+      "place": "Médiathèque Vieux-Lille",
+      "town": "Lille",
+      "kind": "culture",
+      "url": "https://openagenda.com/bml/events/76130855_rencontre-avec-dominique-quelen-laureat-du-grand-prix-de-la-sdgl-2026",
+      "source": "Le réseau des bibliothèques et médiathèques de la MEL",
+      "age": "Âge indiqué : 18–16 ans",
+      "description": "Venez discuter avec lui de son rapport à l'écriture, au mot, mais aussi à la lecture, au cinéma ou encore à la musique."
+    },
+    {
       "title": "Le musée s'ouvre à la poésie",
       "date": "sam. 12 décembre 2026 · 10 h 00",
       "place": "Musée de l'Hospice Comtesse",
@@ -176,6 +143,17 @@
       "source": "Vieux-Lille",
       "age": "Âge indiqué : 9–99 ans",
       "description": "En écho au Lille Poésie Festival 2026 et en partenariat avec la bibliothèque du Vieux-lille"
+    },
+    {
+      "title": "Atelier broderies sonores",
+      "date": "sam. 12 décembre 2026 · 10 h 00",
+      "place": "Médiathèque Till L'Espiègle",
+      "town": "Villeneuve-d'Ascq",
+      "kind": "culture",
+      "url": "https://openagenda.com/mediatheque-de-villeneuve-dascq/events/47049741_atelier-broderies-sonores",
+      "source": "Le réseau des bibliothèques et médiathèques de la MEL",
+      "age": "Âge indiqué : 8–99 ans",
+      "description": "Rendez-vous samedi 12 décembre à 10h à la médiathèque pour un atelier numérique et créatif !"
     },
     {
       "title": "Chambre à Part",
@@ -198,6 +176,17 @@
       "source": "Vieux-Lille",
       "age": "Âge indiqué : 7–99 ans",
       "description": "Un atelier à expérimenter en famille !"
+    },
+    {
+      "title": "4211 km",
+      "date": "mar. 15 décembre 2026 · 20 h 00",
+      "place": "Le Colisée",
+      "town": "Roubaix",
+      "kind": "culture",
+      "url": "https://openagenda.com/le-colisee-theatre-de-roubaix/events/65541427_4211-km-6835778",
+      "source": "Le Colisée Théâtre de Roubaix",
+      "age": "Âge conseillé à vérifier",
+      "description": "4 211 km, c’est la distance entre Paris et Téhéran, parcourue par Mina et Fereydoun pour se réfugier en France."
     },
     {
       "title": "Concert de Simon DIRICQ et des classes de saxophone des Conservatoires de Lille et Lens",
@@ -231,6 +220,17 @@
       "source": "Fresques Lille Métropole",
       "age": "Âge conseillé à vérifier",
       "description": "Temps de rencontre pour ceux qui s'investissent ou veulent s'investir en faveur de l'environnement"
+    },
+    {
+      "title": "Same But Different",
+      "date": "jeu. 17 décembre 2026 · 20 h 00",
+      "place": "Le Colisée",
+      "town": "Roubaix",
+      "kind": "culture",
+      "url": "https://openagenda.com/le-colisee-theatre-de-roubaix/events/79339056_same-but-different",
+      "source": "Le Colisée Théâtre de Roubaix",
+      "age": "Âge conseillé à vérifier",
+      "description": "Fauve Hautot, figure iconique de la danse, et Romain Guillermic, champion du monde d’électro, forment un duo explosif à la tête de la compagnie Same But Different."
     },
     {
       "title": "Concert de Noël",
@@ -288,6 +288,17 @@
       "description": "La danse sous toutes ses formes !"
     },
     {
+      "title": "Age of Content",
+      "date": "ven. 15 janvier 2027 · 20 h 00",
+      "place": "Le Colisée",
+      "town": "Roubaix",
+      "kind": "culture",
+      "url": "https://openagenda.com/le-colisee-theatre-de-roubaix/events/83705996_age-of-content-6491444",
+      "source": "Le Colisée Théâtre de Roubaix",
+      "age": "Âge conseillé à vérifier",
+      "description": "À la tête du Ballet national de Marseille, le célèbre collectif (LA)HORDE bouscule les codes en mêlant danse contemporaine, culture pop et identité numérique."
+    },
+    {
       "title": "Gang des dévoreurs",
       "date": "sam. 16 janvier 2027 · 15 h 00",
       "place": "Médiathèque La Corderie",
@@ -299,6 +310,17 @@
       "description": "Club de lecture des 8-12 ans"
     },
     {
+      "title": "Chambre à Part",
+      "date": "dim. 17 janvier 2027 · 11 h 00",
+      "place": "Auditorium du Conservatoire de Lille",
+      "town": "Lille",
+      "kind": "culture",
+      "url": "https://openagenda.com/conservatoiredelille/events/98076172_chambre-a-part-4158409",
+      "source": "Vieux-Lille",
+      "age": "Âge conseillé à vérifier",
+      "description": "Mythes et visions"
+    },
+    {
       "title": "Concert de l'Orchestre Robert Lannoy",
       "date": "mar. 19 janvier 2027 · 19 h 00",
       "place": "Auditorium du Conservatoire de Lille",
@@ -308,6 +330,17 @@
       "source": "Vieux-Lille",
       "age": "Âge conseillé à vérifier",
       "description": "Dirigé par Christian Bogaert"
+    },
+    {
+      "title": "Gravity & Other Myths",
+      "date": "mar. 19 janvier 2027 · 20 h 00",
+      "place": "Le Colisée",
+      "town": "Roubaix",
+      "kind": "culture",
+      "url": "https://openagenda.com/le-colisee-theatre-de-roubaix/events/27291049_gravity-and-other-myths-1091143",
+      "source": "Le Colisée Théâtre de Roubaix",
+      "age": "Âge conseillé à vérifier",
+      "description": "Après son passage remarqué avec A Simple Space en 2024, la compagnie australienne de cirque contemporain Gravity & Other Myths revient au Colisée."
     },
     {
       "title": "Concert des chœurs Voc'à Lille et Atout Chœur",
@@ -376,6 +409,39 @@
       "description": "Chœur d'adultes"
     },
     {
+      "title": "Natasha St-Pier",
+      "date": "sam. 23 janvier 2027 · 20 h 00",
+      "place": "Le Colisée",
+      "town": "Roubaix",
+      "kind": "culture",
+      "url": "https://openagenda.com/le-colisee-theatre-de-roubaix/events/175539_natasha-st-pier-5250670",
+      "source": "Le Colisée Théâtre de Roubaix",
+      "age": "Âge conseillé à vérifier",
+      "description": "Figure incontournable de la chanson francophone, Natasha St-Pier revient avec Mon Histoire d'amour c'est vous, un concert intimiste où sa voix se met au service d'une émotion à fleur de peau."
+    },
+    {
+      "title": "Simone Veil, Les Combats d'une effrontée",
+      "date": "mar. 26 janvier 2027 · 20 h 00",
+      "place": "Le Colisée",
+      "town": "Roubaix",
+      "kind": "culture",
+      "url": "https://openagenda.com/le-colisee-theatre-de-roubaix/events/33307798_simone-veil-les-combats-dune-effrontee-8132434",
+      "source": "Le Colisée Théâtre de Roubaix",
+      "age": "Âge conseillé à vérifier",
+      "description": "L'immense Cristiana Reali incarne avec une humanité bouleversante Simone Veil, icône intemporelle de la lutte pour les droits des femmes, dans un dialogue intergénérationnel poignant."
+    },
+    {
+      "title": "Le Manuel de la jeune mariée 1957",
+      "date": "mer. 27 janvier 2027 · 20 h 00",
+      "place": "Le Colisée",
+      "town": "Roubaix",
+      "kind": "culture",
+      "url": "https://openagenda.com/le-colisee-theatre-de-roubaix/events/94200579_le-manuel-de-la-jeune-mariee-1957-978152",
+      "source": "Le Colisée Théâtre de Roubaix",
+      "age": "Âge conseillé à vérifier",
+      "description": "Que nous apprennent les anciennes règles de bienséance sur la liberté ? Dans ce spectacle musical, Virginie Lemoine rend un hommage aussi drôle que touchant aux femmes des générations précédentes."
+    },
+    {
       "title": "Nuit des conservatoires et des écoles de musique 2027",
       "date": "ven. 29 janvier 2027 · 18 h 30",
       "place": "Conservatoire de Lille",
@@ -387,6 +453,39 @@
       "description": "Une nuit riche en beauté et créativité inscrite dans le cadre de l’évènement national !"
     },
     {
+      "title": "Casse-Noisette",
+      "date": "ven. 29 janvier 2027 · 20 h 00",
+      "place": "Le Colisée",
+      "town": "Roubaix",
+      "kind": "culture",
+      "url": "https://openagenda.com/le-colisee-theatre-de-roubaix/events/46600356_casse-noisette-5729368",
+      "source": "Le Colisée Théâtre de Roubaix",
+      "age": "Âge conseillé à vérifier",
+      "description": "Le Brussels Junior Ballet revisite Casse-Noisette avec modernité, transformant ce conte intemporel en un véritable rite de passage à l’âge adulte."
+    },
+    {
+      "title": "Potiche",
+      "date": "mer. 3 février 2027 · 20 h 00",
+      "place": "Le Colisée",
+      "town": "Roubaix",
+      "kind": "culture",
+      "url": "https://openagenda.com/le-colisee-theatre-de-roubaix/events/45285780_potiche-8046473",
+      "source": "Le Colisée Théâtre de Roubaix",
+      "age": "Âge conseillé à vérifier",
+      "description": "Ce grand classique du théâtre de boulevard, popularisé au cinéma par François Ozon, fait son retour sur les planches avec un esprit résolument contemporain."
+    },
+    {
+      "title": "Inconstance",
+      "date": "ven. 5 février 2027 · 20 h 00",
+      "place": "Le Colisée",
+      "town": "Roubaix",
+      "kind": "culture",
+      "url": "https://openagenda.com/le-colisee-theatre-de-roubaix/events/32308659_inconstance-9783329",
+      "source": "Le Colisée Théâtre de Roubaix",
+      "age": "Âge conseillé à vérifier",
+      "description": "Après des succès comme Pot-Pourri, Constance revient avec un seule-en-scène où son humour incisif et trash côtoie une vulnérabilité inédite et bouleversante."
+    },
+    {
       "title": "Lire à Voix haute",
       "date": "sam. 6 février 2027 · 14 h 30",
       "place": "médiathèque Lille-Moulins",
@@ -396,6 +495,83 @@
       "source": "Vieux-Lille",
       "age": "Âge conseillé à vérifier",
       "description": "Atelier Théâtre Ouvert"
+    },
+    {
+      "title": "La Jalousie",
+      "date": "dim. 7 février 2027 · 18 h 00",
+      "place": "Le Colisée",
+      "town": "Roubaix",
+      "kind": "culture",
+      "url": "https://openagenda.com/le-colisee-theatre-de-roubaix/events/68119632_la-jalousie-8250654",
+      "source": "Le Colisée Théâtre de Roubaix",
+      "age": "Âge conseillé à vérifier",
+      "description": "Un mari volage rentre chez lui en échafaudant des excuses pour justifier son retard, mais découvre avec stupeur que son épouse n'est pas là."
+    },
+    {
+      "title": "Dans l'univers de Thomas Faure",
+      "date": "mar. 9 février 2027 · 19 h 30",
+      "place": "Auditorium du Conservatoire de Lille",
+      "town": "Lille",
+      "kind": "culture",
+      "url": "https://openagenda.com/conservatoiredelille/events/5283398_dans-lunivers-de-thomas-faure",
+      "source": "Vieux-Lille",
+      "age": "Âge conseillé à vérifier",
+      "description": "Trio Thomas Faure & Big Band du Conservatoire"
+    },
+    {
+      "title": "In The Brain",
+      "date": "mar. 9 février 2027 · 20 h 00",
+      "place": "Le Colisée",
+      "town": "Roubaix",
+      "kind": "culture",
+      "url": "https://openagenda.com/le-colisee-theatre-de-roubaix/events/5725761_in-the-brain-1638480",
+      "source": "Le Colisée Théâtre de Roubaix",
+      "age": "Âge conseillé à vérifier",
+      "description": "Le célèbre chorégraphe Hofesh Shechter confie cette création fiévreuse aux jeunes talents de 18 à 25 ans de son programme de développement professionnel, Shechter II."
+    },
+    {
+      "title": "200 Voix pour Goldman",
+      "date": "jeu. 11 février 2027 · 20 h 00",
+      "place": "Le Colisée",
+      "town": "Roubaix",
+      "kind": "culture",
+      "url": "https://openagenda.com/le-colisee-theatre-de-roubaix/events/43477817_200-voix-pour-goldman",
+      "source": "Le Colisée Théâtre de Roubaix",
+      "age": "Âge conseillé à vérifier",
+      "description": "Plongez dans l’univers musical de Jean-Jacques Goldman ! Ses plus grandes chansons sont revisitées avec puissance par Florent Gallo et un chœur de 200 choristes amateurs."
+    },
+    {
+      "title": "Toute la tendresse de mon cœur",
+      "date": "sam. 13 février 2027 · 19 h 00",
+      "place": "Auditorium du Conservatoire de Lille",
+      "town": "Lille",
+      "kind": "culture",
+      "url": "https://openagenda.com/conservatoiredelille/events/66737365_toute-la-tendresse-de-mon-coeur-8417115",
+      "source": "Vieux-Lille",
+      "age": "Âge conseillé à vérifier",
+      "description": "Un concert de clavecin avec Jeanne Jourquin et Ariane Issartel"
+    },
+    {
+      "title": "Le Cercle des Poètes disparus",
+      "date": "sam. 13 février 2027 · 20 h 00",
+      "place": "Le Colisée",
+      "town": "Roubaix",
+      "kind": "culture",
+      "url": "https://openagenda.com/le-colisee-theatre-de-roubaix/events/19006354_le-cercle-des-poetes-disparus-1621110",
+      "source": "Le Colisée Théâtre de Roubaix",
+      "age": "Âge conseillé à vérifier",
+      "description": "Après de multiples représentations à guichets fermés, cette pièce magistrale, récompensée par le Molière 2024 de la mise en scène (Olivier Solivérès), fait son grand retour au Colisée !"
+    },
+    {
+      "title": "Le Procès d'une vie",
+      "date": "lun. 15 février 2027 · 20 h 00",
+      "place": "Le Colisée",
+      "town": "Roubaix",
+      "kind": "culture",
+      "url": "https://openagenda.com/le-colisee-theatre-de-roubaix/events/87658215_le-proces-dune-vie-1166932",
+      "source": "Le Colisée Théâtre de Roubaix",
+      "age": "Âge conseillé à vérifier",
+      "description": "En 1972, le retentissant procès de Bobigny s'apprête à ébranler la France. Une jeune femme comparaît pour avoir avorté. À ses côtés, mères et complices font face à la justice."
     },
     {
       "title": "Rencard du climat (lieu à confirmer)",
@@ -418,6 +594,17 @@
       "source": "Vieux-Lille",
       "age": "Âge conseillé à vérifier",
       "description": "Les jam sessions du Conservatoire sont de retour à la malterie !"
+    },
+    {
+      "title": "MALMUS",
+      "date": "jeu. 18 février 2027 · 20 h 00",
+      "place": "Le Colisée",
+      "town": "Roubaix",
+      "kind": "culture",
+      "url": "https://openagenda.com/le-colisee-theatre-de-roubaix/events/89298105_malmus-902578",
+      "source": "Le Colisée Théâtre de Roubaix",
+      "age": "Âge conseillé à vérifier",
+      "description": "Brahim Bouchelaghem signe une nouvelle création puissante et sensible. La pièce explore la frontière entre vécu et illusion, interrogeant ce à quoi l'on se raccroche quand les repères vacillent."
     },
     {
       "title": "Gang des dévoreurs",
