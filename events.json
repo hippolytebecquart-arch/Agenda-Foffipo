@@ -1,105 +1,6 @@
 {
-  "updatedAt": "2026-12-08T05:42:50.077180+00:00",
+  "updatedAt": "2026-12-09T02:42:52.239522+00:00",
   "events": [
-    {
-      "title": "Matinée sportive à la Maison Lill'Âges",
-      "date": "mar. 8 décembre 2026 · 10 h 00",
-      "place": "Maison Lill'Âges",
-      "town": "Lille",
-      "kind": "sport",
-      "url": "https://openagenda.com/ville-de-lille/events/76652762_matinee-sportive-a-la-maison-lillages",
-      "source": "Ville de Lille",
-      "age": "Âge indiqué : 55–100 ans",
-      "description": "Venez découvrir de nouvelles pratiques"
-    },
-    {
-      "title": "Musique de chambre avec les musiciens de l’ONL #3",
-      "date": "mar. 8 décembre 2026 · 12 h 30",
-      "place": "Orchestre National de Lille",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/ville-de-lille/events/68112405_musique-de-chambre-avec-les-musiciens-de-lonl-3-6552538",
-      "source": "Ville de Lille",
-      "age": "Âge conseillé à vérifier",
-      "description": "Un concert sur la pause déj' !"
-    },
-    {
-      "title": "ANNULE / Un syndic / Un copropriétaire : Retour d'expérience sur la rénovation globale d'une copropriété",
-      "date": "mar. 8 décembre 2026 · 12 h 30",
-      "place": "En ligne",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/mhd/events/65473285_un-syndic-un-coproprietaire-retour-dexperience-sur-la-renovation-globale-dune-copropriete",
-      "source": "Ville de Lille",
-      "age": "Âge conseillé à vérifier",
-      "description": "Webinaire"
-    },
-    {
-      "title": "Cosmix",
-      "date": "mar. 8 décembre 2026 · 13 h 00",
-      "place": "Opéra de Lille",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/la-culture-en-continu/events/78124109_cosmix-8703243",
-      "source": "Ville de Lille",
-      "age": "Âge conseillé à vérifier",
-      "description": "Mystraw, Coline Dangre"
-    },
-    {
-      "title": "Projection \"Un Film, rue Jules Guesde\"",
-      "date": "mar. 8 décembre 2026 · 18 h 00",
-      "place": "Salle Philippe Noiret",
-      "town": "Lille",
-      "kind": "baby",
-      "url": "https://openagenda.com/ville-de-lille/events/13236483_projection-un-film-rue-jules-guesde",
-      "source": "Ville de Lille",
-      "age": "Âge indiqué : 0–99 ans",
-      "description": "Un regard sensible sur la rue Jules Guesde"
-    },
-    {
-      "title": "Forum des libertés - Table ronde « Être journaliste »",
-      "date": "mar. 8 décembre 2026 · 18 h 00",
-      "place": "École Supérieure de Journalisme - ESJ",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/ville-de-lille/events/89266554_forum-des-libertes-ligue-des-droits-humains-ldh-1186571",
-      "source": "Ville de Lille",
-      "age": "Âge indiqué : 14–99 ans",
-      "description": "Pour un droit effectif à l'information"
-    },
-    {
-      "title": "La Fresque du Numérique à Saint-André-lez-Lille",
-      "date": "mar. 8 décembre 2026 · 18 h 15",
-      "place": "Tiers-Lieu \"So Watt\"",
-      "town": "Saint-André-lez-Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/fresque-du-numerique-lille-metropole/events/99412259_la-fresque-du-numerique-a-saint-andre-lez-lille-4317029",
-      "source": "Fresques Lille Métropole",
-      "age": "Âge conseillé à vérifier",
-      "description": "En 3h, l'atelier Fresque du Numérique permet de comprendre l'essentiel des enjeux environnementaux liés à l'IA et aux technologies numériques, afin de pouvoir passer à l'action."
-    },
-    {
-      "title": "Quartiers en Résonance : l'ultime édition !",
-      "date": "mar. 8 décembre 2026 · 19 h 00",
-      "place": "ARA - Autour des Rythmes Actuels",
-      "town": "Roubaix",
-      "kind": "culture",
-      "url": "https://openagenda.com/ara-autour-des-rythmes-actuels/events/85831687_quartiers-en-resonance-lultime-edition",
-      "source": "Wattrelos Tourisme",
-      "age": "Âge conseillé à vérifier",
-      "description": "Découvrez l'ultime cartographie participative et sensible d'un quartier de Roubaix !"
-    },
-    {
-      "title": "The Dire Straits Experience",
-      "date": "mar. 8 décembre 2026 · 20 h 00",
-      "place": "Zénith de Lille",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/la-culture-en-continu/events/91408929_the-dire-strait-experience",
-      "source": "Ville de Lille",
-      "age": "Âge conseillé à vérifier",
-      "description": "The Dire Straits Experience revient en France en décembre 2026 à l’occasion de leur tournée \"The Long Highway Tour \"!"
-    },
     {
       "title": "Christmas In Europe",
       "date": "mer. 9 décembre 2026 · 14 h 00",
@@ -121,6 +22,17 @@
       "source": "Ville de Lille",
       "age": "Âge indiqué : 3–99 ans",
       "description": "Les moutons"
+    },
+    {
+      "title": "Mercredi tout est permis",
+      "date": "mer. 9 décembre 2026 · 15 h 00",
+      "place": "LaM",
+      "town": "Villeneuve-d'Ascq",
+      "kind": "culture",
+      "url": "https://openagenda.com/musee-lam/events/196485_mercredi-tout-est-permis-6252561",
+      "source": "Office de Tourisme de la Métropole Européenne de Lille",
+      "age": "Âge conseillé à vérifier",
+      "description": "Une fois par mois, le musée se transforme en terrain de jeu."
     },
     {
       "title": "Forum des libertés - \"Pour un audiovisuel public de qualité\"",
