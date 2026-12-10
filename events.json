@@ -1,104 +1,60 @@
 {
-  "updatedAt": "2026-12-09T19:04:10.703677+00:00",
+  "updatedAt": "2026-12-10T20:58:48.763936+00:00",
   "events": [
     {
-      "title": "Brunch solidaire",
-      "date": "jeu. 10 décembre 2026 · 09 h 00",
-      "place": "Maison Quartier Wazemmes",
+      "title": "Les pivoines • lille3000",
+      "date": "ven. 11 décembre 2026 · 00 h 00",
+      "place": "Place Louise de Bettignies",
       "town": "Lille",
       "kind": "culture",
-      "url": "https://openagenda.com/wazemmes/events/53662604_brunch-solidaire5eme-edition",
+      "url": "https://openagenda.com/la-culture-en-continu/events/84688178_les-pivoines-lille3000",
       "source": "Ville de Lille",
       "age": "Âge conseillé à vérifier",
-      "description": "Une nouvelle édition de notre Brunch Solidaire !"
+      "description": "À l’occasion des fêtes de fin d’année, lille3000 invite petits et grands à redécouvrir la place Louise de Bettignies à Lille parée de son habit de lumière."
     },
     {
-      "title": "V.I.B. Very Important Baby",
-      "date": "jeu. 10 décembre 2026 · 10 h 00",
-      "place": "Médiathèque André Malraux",
-      "town": "Tourcoing",
-      "kind": "baby",
-      "url": "https://openagenda.com/reseau-des-idees-mediatheques-de-tourcoing/events/28144055_vib-very-important-baby-3525693",
-      "source": "Le réseau des bibliothèques et médiathèques de la MEL",
-      "age": "Âge indiqué : 0–3 ans",
-      "description": "Des jeux, des livres, une musique douce et une bibliothécaire aux petits soins auprès des plus jeunes et de leurs parents. Tous les jeudis, de 10h à 11h30."
-    },
-    {
-      "title": "Forum des libertés - tables rondes et concert",
-      "date": "jeu. 10 décembre 2026 · 16 h 30",
-      "place": "Gare saint Sauveur",
+      "title": "Lille Poésie Festival",
+      "date": "ven. 11 décembre 2026 · 11 h 00",
+      "place": "Salle du Gymnase",
       "town": "Lille",
       "kind": "culture",
-      "url": "https://openagenda.com/ville-de-lille/events/29951133_forum-des-libertes-ligue-des-droits-humains-ldh",
+      "url": "https://openagenda.com/ville-de-lille/events/61564007_lille-poesie-festival-au-gymnase-de-lille-111213-decembre-2026",
       "source": "Ville de Lille",
-      "age": "Âge indiqué : 14–99 ans",
-      "description": "Pour un droit effectif à l'information"
+      "age": "Âge indiqué : 9–99 ans",
+      "description": "Trois jours de rencontres, lectures et découvertes réunissant plus de 300 éditeurs, revues et poètes, pour partager la richesse et la diversité de la création poétique !"
     },
     {
-      "title": "Nocturne gourmande de Noël de Wazemmes",
-      "date": "jeu. 10 décembre 2026 · 18 h 00",
-      "place": "Parvis des Halles de Wazemmes",
+      "title": "Visite midi regard",
+      "date": "ven. 11 décembre 2026 · 12 h 30",
+      "place": "Palais des Beaux-Arts de Lille",
       "town": "Lille",
       "kind": "culture",
-      "url": "https://openagenda.com/ville-de-lille/events/82678577_nocturne-gourmande-de-noel-de-wazemmes-2018196",
+      "url": "https://openagenda.com/vdl-palais-des-beaux-arts/events/20472485_visite-midi-regard-8825723",
       "source": "Ville de Lille",
-      "age": "Âge conseillé à vérifier",
-      "description": "Après une première édition réussie, l’association Waz’en bouche organise sa deuxième Nocturne gourmande de Noël."
+      "age": "Âge indiqué : 7–99 ans",
+      "description": "Une visite guidée par Barbara Eckle, directrice de l’Opéra de Lille et Miron Hakenbeck, dramaturge et directeur de la programmation"
     },
     {
-      "title": "DJ set : The Last Crowd",
-      "date": "jeu. 10 décembre 2026 · 18 h 00",
-      "place": "FLOW",
+      "title": "Distribution des colis de fin d'année et animation de Noël",
+      "date": "ven. 11 décembre 2026 · 14 h 00",
+      "place": "Salle Frida",
       "town": "Lille",
       "kind": "culture",
-      "url": "https://openagenda.com/flow/events/62814471_dj-set-the-last-crowd",
+      "url": "https://openagenda.com/bois-blancs/events/67842783_distribution-des-colis-de-fin-dannee-et-animation-de-noel",
       "source": "Ville de Lille",
       "age": "Âge conseillé à vérifier",
-      "description": "Venez passer une soirée 100% Rap, Bouyon, Shatta avec Tiicock et ses invités le 12 Décembre 2026 !"
+      "description": "Distribution traditionnelle des colis de fin d'année aux personnes éligibles, sur inscription"
     },
     {
-      "title": "Le labo du Name",
-      "date": "jeu. 10 décembre 2026 · 18 h 30",
-      "place": "Bazaar St-So",
+      "title": "Monographie | Cie Defracto",
+      "date": "ven. 11 décembre 2026 · 14 h 30",
+      "place": "le Prato - Pôle National Cirque - Lille",
       "town": "Lille",
       "kind": "culture",
-      "url": "https://openagenda.com/ville-de-lille/events/66987114_le-labo-du-name",
+      "url": "https://openagenda.com/la-culture-en-continu/events/18905648_monographie-or-cie-defracto",
       "source": "Ville de Lille",
-      "age": "Âge indiqué : 15–99 ans",
-      "description": "Un espace de dialogue et de réflexions collectives autour de la musique"
-    },
-    {
-      "title": "Ennemi (une conférence pour la paix)",
-      "date": "jeu. 10 décembre 2026 · 19 h 00",
-      "place": "Théâtre de la Verrière",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/la-culture-en-continu/events/69373668_ennemi-une-conference-pour-la-paix",
-      "source": "Ville de Lille",
-      "age": "Âge indiqué : 12–99 ans",
-      "description": "Ce duo de danse contemporaine est né d'une immersion longue dans les Balkans à la rencontre d'associations qui oeuvrent pour la possibilité de la réconciliation après un conflit ou une guerre."
-    },
-    {
-      "title": "La peau des autres ~ Cie Acrobatica Machina",
-      "date": "jeu. 10 décembre 2026 · 19 h 00",
-      "place": "Théâtre Le Grand Bleu",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/bois-blancs/events/84902553_la-peau-des-autres-cie-acrobatica-machina",
-      "source": "Ville de Lille",
-      "age": "Âge indiqué : 13–99 ans",
-      "description": "La maltraitance infantile traitée avec sobriété et une grande délicatesse."
-    },
-    {
-      "title": "Témoin",
-      "date": "jeu. 10 décembre 2026 · 20 h 00",
-      "place": "Opéra de Lille",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/la-culture-en-continu/events/12892148_temoin-3979064",
-      "source": "Ville de Lille",
-      "age": "Âge conseillé à vérifier",
-      "description": "Saïdo Lehlouh / Collectif FAIR-E"
+      "age": "Âge indiqué : 6–99 ans",
+      "description": "Un solo de jonglage explosif, aussi graphique que burlesque inspiré de l’univers du cartoon."
     },
     {
       "title": "Café langue français langue étrangère (FLE)",
@@ -132,6 +88,61 @@
       "source": "Le réseau des bibliothèques et médiathèques de la MEL",
       "age": "Âge indiqué : 18–16 ans",
       "description": "Venez discuter avec lui de son rapport à l'écriture, au mot, mais aussi à la lecture, au cinéma ou encore à la musique."
+    },
+    {
+      "title": "COMPLET // Les aventures extraordinaires du Baron de Münchhausen - Compagnie JOKER",
+      "date": "ven. 11 décembre 2026 · 19 h 00",
+      "place": "maison Folie Wazemmes",
+      "town": "Lille",
+      "kind": "culture",
+      "url": "https://openagenda.com/maisons-folie/events/59290939_les-aventures-extraordinaires-du-baron-de-munchhausen-compagnie-joker",
+      "source": "Ville de Lille",
+      "age": "Âge indiqué : 5–99 ans",
+      "description": "La compagnie Joker donne vie aux péripéties fabuleuses du célèbre Baron. Un spectacle divertissant à voir en famille."
+    },
+    {
+      "title": "À la carte !",
+      "date": "ven. 11 décembre 2026 · 20 h 00",
+      "place": "Orchestre National de Lille",
+      "town": "Lille",
+      "kind": "culture",
+      "url": "https://openagenda.com/ville-de-lille/events/66472079_a-la-carte-3709950",
+      "source": "Ville de Lille",
+      "age": "Âge conseillé à vérifier",
+      "description": "Composez vous-même, le programme !"
+    },
+    {
+      "title": "La Rvfleuze et Shippeur en concert",
+      "date": "ven. 11 décembre 2026 · 20 h 00",
+      "place": "L'Aéronef",
+      "town": "Lille",
+      "kind": "culture",
+      "url": "https://openagenda.com/la-culture-en-continu/events/2900436_la-rvfleuze-et-shippeur-en-concert",
+      "source": "Ville de Lille",
+      "age": "Âge conseillé à vérifier",
+      "description": "Rap au programme!"
+    },
+    {
+      "title": "Showcase de CJM'S & Battle all style",
+      "date": "ven. 11 décembre 2026 · 20 h 00",
+      "place": "FLOW - Centre Eurorégional des Cultures Urbaines",
+      "town": "Lille",
+      "kind": "baby",
+      "url": "https://openagenda.com/flow/events/89392532_showcase-de-cjms-and-battle-all-style",
+      "source": "Ville de Lille",
+      "age": "Âge indiqué : 0–99 ans",
+      "description": "Soirée 100% Hip-Hop, entre danse, Beatbox, Beatmaking, Loopstation et DJ !"
+    },
+    {
+      "title": "Kalika",
+      "date": "ven. 11 décembre 2026 · 20 h 00",
+      "place": "Le Splendid",
+      "town": "Lille",
+      "kind": "culture",
+      "url": "https://openagenda.com/ville-de-lille/events/38355058_kalika-5325826",
+      "source": "Ville de Lille",
+      "age": "Âge conseillé à vérifier",
+      "description": "Retrouvez Kakila, la princesse désenchantée de la trash pop, pour la présentation de son deuxième album \"Ma Claque\"."
     },
     {
       "title": "Le musée s'ouvre à la poésie",
@@ -275,6 +286,17 @@
       "source": "Vieux-Lille",
       "age": "Âge indiqué : 16–99 ans",
       "description": "Stage Adultes - session d'automne"
+    },
+    {
+      "title": "Cérémonie des vœux de Lille-Moulins",
+      "date": "mer. 13 janvier 2027 · 18 h 30",
+      "place": "FLOW",
+      "town": "Lille",
+      "kind": "culture",
+      "url": "https://openagenda.com/lille-moulins/events/49802209_ceremonie-des-voeux-130373",
+      "source": "Lille-Moulins",
+      "age": "Âge conseillé à vérifier",
+      "description": "Temps fort de ce début d’année, la traditionnelle cérémonie des vœux vous invite à se retrouver pour célébrer ensemble la nouvelle année."
     },
     {
       "title": "Melting Sax and Friends !",
@@ -442,6 +464,17 @@
       "description": "Que nous apprennent les anciennes règles de bienséance sur la liberté ? Dans ce spectacle musical, Virginie Lemoine rend un hommage aussi drôle que touchant aux femmes des générations précédentes."
     },
     {
+      "title": "Cérémonie des vœux du Vieux-Lille",
+      "date": "jeu. 28 janvier 2027 · 18 h 30",
+      "place": "Halle  aux Sucres",
+      "town": "Lille",
+      "kind": "culture",
+      "url": "https://openagenda.com/vieux-lille/events/43590101_ceremonie-des-voeux-du-vieux-lille",
+      "source": "Vieux-Lille",
+      "age": "Âge conseillé à vérifier",
+      "description": "Temps fort de ce début d’année, la traditionnelle cérémonie des vœux vous invite à se retrouver pour célébrer ensemble la nouvelle année."
+    },
+    {
       "title": "Nuit des conservatoires et des écoles de musique 2027",
       "date": "ven. 29 janvier 2027 · 18 h 30",
       "place": "Conservatoire de Lille",
@@ -605,6 +638,17 @@
       "source": "Le Colisée Théâtre de Roubaix",
       "age": "Âge conseillé à vérifier",
       "description": "Brahim Bouchelaghem signe une nouvelle création puissante et sensible. La pièce explore la frontière entre vécu et illusion, interrogeant ce à quoi l'on se raccroche quand les repères vacillent."
+    },
+    {
+      "title": "[COMPLET] MADRA SALACH",
+      "date": "ven. 19 février 2027 · 19 h 00",
+      "place": "Auditorium du Conservatoire de Lille",
+      "town": "Lille",
+      "kind": "culture",
+      "url": "https://openagenda.com/conservatoiredelille/events/40114174_complet-madra-salach",
+      "source": "Vieux-Lille",
+      "age": "Âge conseillé à vérifier",
+      "description": "Par l'Aéronef"
     },
     {
       "title": "Gang des dévoreurs",
