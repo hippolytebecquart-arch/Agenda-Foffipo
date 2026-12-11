@@ -1,148 +1,27 @@
 {
-  "updatedAt": "2026-12-10T20:58:48.763936+00:00",
+  "updatedAt": "2026-12-11T22:04:32.921377+00:00",
   "events": [
     {
-      "title": "Les pivoines • lille3000",
-      "date": "ven. 11 décembre 2026 · 00 h 00",
-      "place": "Place Louise de Bettignies",
-      "town": "Lille",
+      "title": "Permanences roubaisiennes - décembre 2026",
+      "date": "sam. 12 décembre 2026 · 09 h 00",
+      "place": "Hotel de ville de Roubaix",
+      "town": "Roubaix",
       "kind": "culture",
-      "url": "https://openagenda.com/la-culture-en-continu/events/84688178_les-pivoines-lille3000",
-      "source": "Ville de Lille",
+      "url": "https://openagenda.com/roubaix/events/51711938_permanences-roubaisiennes-decembre-2026",
+      "source": "Ville de Roubaix",
       "age": "Âge conseillé à vérifier",
-      "description": "À l’occasion des fêtes de fin d’année, lille3000 invite petits et grands à redécouvrir la place Louise de Bettignies à Lille parée de son habit de lumière."
+      "description": "Une question, une difficulté ou une demande concernant votre quotidien à Roubaix ? Venez échanger avec Monsieur le Maire, les élus et les services de la Ville lors des Permanences roubaisiennes."
     },
     {
-      "title": "Lille Poésie Festival",
-      "date": "ven. 11 décembre 2026 · 11 h 00",
-      "place": "Salle du Gymnase",
-      "town": "Lille",
+      "title": "Atelier - Réalisation d’une haie sèche",
+      "date": "sam. 12 décembre 2026 · 09 h 30",
+      "place": "Ferme du Héron",
+      "town": "Villeneuve-d'Ascq",
       "kind": "culture",
-      "url": "https://openagenda.com/ville-de-lille/events/61564007_lille-poesie-festival-au-gymnase-de-lille-111213-decembre-2026",
-      "source": "Ville de Lille",
-      "age": "Âge indiqué : 9–99 ans",
-      "description": "Trois jours de rencontres, lectures et découvertes réunissant plus de 300 éditeurs, revues et poètes, pour partager la richesse et la diversité de la création poétique !"
-    },
-    {
-      "title": "Visite midi regard",
-      "date": "ven. 11 décembre 2026 · 12 h 30",
-      "place": "Palais des Beaux-Arts de Lille",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/vdl-palais-des-beaux-arts/events/20472485_visite-midi-regard-8825723",
-      "source": "Ville de Lille",
-      "age": "Âge indiqué : 7–99 ans",
-      "description": "Une visite guidée par Barbara Eckle, directrice de l’Opéra de Lille et Miron Hakenbeck, dramaturge et directeur de la programmation"
-    },
-    {
-      "title": "Distribution des colis de fin d'année et animation de Noël",
-      "date": "ven. 11 décembre 2026 · 14 h 00",
-      "place": "Salle Frida",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/bois-blancs/events/67842783_distribution-des-colis-de-fin-dannee-et-animation-de-noel",
-      "source": "Ville de Lille",
+      "url": "https://openagenda.com/ateliers-du-developpement-durable/events/55547396_atelier-realisation-dune-haie-seche",
+      "source": "Métropole Européenne de Lille",
       "age": "Âge conseillé à vérifier",
-      "description": "Distribution traditionnelle des colis de fin d'année aux personnes éligibles, sur inscription"
-    },
-    {
-      "title": "Monographie | Cie Defracto",
-      "date": "ven. 11 décembre 2026 · 14 h 30",
-      "place": "le Prato - Pôle National Cirque - Lille",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/la-culture-en-continu/events/18905648_monographie-or-cie-defracto",
-      "source": "Ville de Lille",
-      "age": "Âge indiqué : 6–99 ans",
-      "description": "Un solo de jonglage explosif, aussi graphique que burlesque inspiré de l’univers du cartoon."
-    },
-    {
-      "title": "Café langue français langue étrangère (FLE)",
-      "date": "ven. 11 décembre 2026 · 14 h 30",
-      "place": "Ludomédiathèque Colette",
-      "town": "Tourcoing",
-      "kind": "culture",
-      "url": "https://openagenda.com/reseau-des-idees-mediatheques-de-tourcoing/events/41842569_cafe-langue-francais-langue-etrangere-fle-8283995",
-      "source": "Le réseau des bibliothèques et médiathèques de la MEL",
-      "age": "Âge indiqué : 18–99 ans",
-      "description": "Vous apprenez le français ? Le français n'est pas votre langue maternelle et vous souhaitez mieux le maîtriser ? Venez discuter et échanger avec d'autres personnes autour d'un café."
-    },
-    {
-      "title": "À nous de jouer !",
-      "date": "ven. 11 décembre 2026 · 15 h 30",
-      "place": "Tourcoing/Médiathèque Aimé Césaire",
-      "town": "Tourcoing",
-      "kind": "culture",
-      "url": "https://openagenda.com/reseau-des-idees-mediatheques-de-tourcoing/events/51200248_a-nous-de-jouer-1338670",
-      "source": "Le réseau des bibliothèques et médiathèques de la MEL",
-      "age": "Âge indiqué : 18–99 ans",
-      "description": "Envie de jouer et partager un bon moment ? La médiathèque Aimé Césaire vous accueille un vendredi après-midi par mois. Au programme : jeux classiques et nouveautés à découvrir."
-    },
-    {
-      "title": "Rencontre avec Dominique Quelen, lauréat du grand prix de la SDGL 2026",
-      "date": "ven. 11 décembre 2026 · 18 h 30",
-      "place": "Médiathèque Vieux-Lille",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/bml/events/76130855_rencontre-avec-dominique-quelen-laureat-du-grand-prix-de-la-sdgl-2026",
-      "source": "Le réseau des bibliothèques et médiathèques de la MEL",
-      "age": "Âge indiqué : 18–16 ans",
-      "description": "Venez discuter avec lui de son rapport à l'écriture, au mot, mais aussi à la lecture, au cinéma ou encore à la musique."
-    },
-    {
-      "title": "COMPLET // Les aventures extraordinaires du Baron de Münchhausen - Compagnie JOKER",
-      "date": "ven. 11 décembre 2026 · 19 h 00",
-      "place": "maison Folie Wazemmes",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/maisons-folie/events/59290939_les-aventures-extraordinaires-du-baron-de-munchhausen-compagnie-joker",
-      "source": "Ville de Lille",
-      "age": "Âge indiqué : 5–99 ans",
-      "description": "La compagnie Joker donne vie aux péripéties fabuleuses du célèbre Baron. Un spectacle divertissant à voir en famille."
-    },
-    {
-      "title": "À la carte !",
-      "date": "ven. 11 décembre 2026 · 20 h 00",
-      "place": "Orchestre National de Lille",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/ville-de-lille/events/66472079_a-la-carte-3709950",
-      "source": "Ville de Lille",
-      "age": "Âge conseillé à vérifier",
-      "description": "Composez vous-même, le programme !"
-    },
-    {
-      "title": "La Rvfleuze et Shippeur en concert",
-      "date": "ven. 11 décembre 2026 · 20 h 00",
-      "place": "L'Aéronef",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/la-culture-en-continu/events/2900436_la-rvfleuze-et-shippeur-en-concert",
-      "source": "Ville de Lille",
-      "age": "Âge conseillé à vérifier",
-      "description": "Rap au programme!"
-    },
-    {
-      "title": "Showcase de CJM'S & Battle all style",
-      "date": "ven. 11 décembre 2026 · 20 h 00",
-      "place": "FLOW - Centre Eurorégional des Cultures Urbaines",
-      "town": "Lille",
-      "kind": "baby",
-      "url": "https://openagenda.com/flow/events/89392532_showcase-de-cjms-and-battle-all-style",
-      "source": "Ville de Lille",
-      "age": "Âge indiqué : 0–99 ans",
-      "description": "Soirée 100% Hip-Hop, entre danse, Beatbox, Beatmaking, Loopstation et DJ !"
-    },
-    {
-      "title": "Kalika",
-      "date": "ven. 11 décembre 2026 · 20 h 00",
-      "place": "Le Splendid",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/ville-de-lille/events/38355058_kalika-5325826",
-      "source": "Ville de Lille",
-      "age": "Âge conseillé à vérifier",
-      "description": "Retrouvez Kakila, la princesse désenchantée de la trash pop, pour la présentation de son deuxième album \"Ma Claque\"."
+      "description": "Venez réaliser une haie sèche, le samedi 12 décembre, de 9h30 à 12h30 ou de 13h30 à 16h30, à la Ferme du Héron."
     },
     {
       "title": "Le musée s'ouvre à la poésie",
@@ -167,6 +46,50 @@
       "description": "Rendez-vous samedi 12 décembre à 10h à la médiathèque pour un atelier numérique et créatif !"
     },
     {
+      "title": "Championnats régionaux de Low Kick et Kick Light",
+      "date": "sam. 12 décembre 2026 · 11 h 00",
+      "place": "Salle Coligny 2",
+      "town": "Roubaix",
+      "kind": "culture",
+      "url": "https://openagenda.com/roubaix/events/57370183_championnats-regionaux-de-low-kick-et-kick-light",
+      "source": "Ville de Roubaix",
+      "age": "Âge conseillé à vérifier",
+      "description": "Les 12 et 13 décembre, Roubaix accueille les championnats régionaux de Low Kick et Kick Light. Deux jours de compétition pour encourager les athlètes des Hauts-de-France !"
+    },
+    {
+      "title": "Humanit’Art #1 : un marché créatif et solidaire à Roubaix",
+      "date": "sam. 12 décembre 2026 · 14 h 00",
+      "place": "Chez Mémé Gameuse",
+      "town": "Roubaix",
+      "kind": "culture",
+      "url": "https://openagenda.com/roubaix/events/40433745_humanitart-1-un-marche-creatif-et-solidaire-a-roubaix",
+      "source": "Wattrelos Tourisme",
+      "age": "Âge conseillé à vérifier",
+      "description": "Un marché solidaire réunissant artistes, créateurs et friperie, avec live painting, concerts et restauration, organisé par l’association Humaniterre & Musique."
+    },
+    {
+      "title": "Festisol",
+      "date": "sam. 12 décembre 2026 · 14 h 00",
+      "place": "Centre Socio-Éducatif",
+      "town": "Wattrelos",
+      "kind": "culture",
+      "url": "https://openagenda.com/ville-de-wattrelos/events/55241561_festisol-6084557",
+      "source": "Ville de Wattrelos",
+      "age": "Âge conseillé à vérifier",
+      "description": "le festival des solidarités"
+    },
+    {
+      "title": "Sa majesté l'ancienne CCI de Tourcoing",
+      "date": "sam. 12 décembre 2026 · 14 h 30",
+      "place": "Beffroi cci",
+      "town": "Tourcoing",
+      "kind": "culture",
+      "url": "https://openagenda.com/hello-lille-destination/events/72188608_lancienne-chambre-de-commerce-de-tourcoing",
+      "source": "Tourcoing Tourisme",
+      "age": "Âge conseillé à vérifier",
+      "description": "Symbole de la puissance économique de la ville grâce à son industrie textile florissante, l’ancienne chambre de commerce et d’industrie est bâtie dans un style purement néo-flamand."
+    },
+    {
       "title": "Chambre à Part",
       "date": "dim. 13 décembre 2026 · 11 h 00",
       "place": "Auditorium du Conservatoire de Lille",
@@ -187,6 +110,17 @@
       "source": "Vieux-Lille",
       "age": "Âge indiqué : 7–99 ans",
       "description": "Un atelier à expérimenter en famille !"
+    },
+    {
+      "title": "French Tech Day - French Tech Night",
+      "date": "mar. 15 décembre 2026 · 09 h 00",
+      "place": "CCI Grand Lille",
+      "town": "Lille",
+      "kind": "culture",
+      "url": "https://openagenda.com/economie-mel/events/34795159_french-tech-day-french-tech-night",
+      "source": "Agence d'attractivité Hello Lille",
+      "age": "Âge conseillé à vérifier",
+      "description": "Le 15 décembre 2026, la French Tech Lille réunit les acteurs de l’écosystème entrepreneurial et de l’innovation à l’occasion de deux événements : le French Tech Day et la French Tech Night."
     },
     {
       "title": "4211 km",
@@ -220,6 +154,17 @@
       "source": "Vieux-Lille",
       "age": "Âge conseillé à vérifier",
       "description": "Les jam sessions du Conservatoire sont de retour à la malterie !"
+    },
+    {
+      "title": "Conseil Municipal",
+      "date": "jeu. 17 décembre 2026 · 18 h 30",
+      "place": "Hôtel de Ville - Salle du Conseil Municipal",
+      "town": "Roubaix",
+      "kind": "culture",
+      "url": "https://openagenda.com/roubaix/events/32502142_conseil-municipal-4310842",
+      "source": "Ville de Roubaix",
+      "age": "Âge conseillé à vérifier",
+      "description": "Conseil municipal"
     },
     {
       "title": "Les Rencards du climat à Chaud Bouillon !",
@@ -264,17 +209,6 @@
       "source": "Vieux-Lille",
       "age": "Âge conseillé à vérifier",
       "description": "Match Impro Marcq / Conservatoire"
-    },
-    {
-      "title": "K-POP Forever !",
-      "date": "mar. 22 décembre 2026 · 19 h 30",
-      "place": "Zénith de Lille",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/ville-de-lille/events/73147277_k-pop-forever-6732950",
-      "source": "Unidivers Oui sortir, vos deux agendas !",
-      "age": "Âge indiqué : 7–99 ans",
-      "description": "K-Pop Forever : le phénomène mondial débarque en live sur scène !"
     },
     {
       "title": "Encre chimérique !",
