@@ -1,181 +1,16 @@
 {
-  "updatedAt": "2026-12-12T20:50:55.036736+00:00",
+  "updatedAt": "2026-12-13T20:01:10.054256+00:00",
   "events": [
     {
-      "title": "Tournoi des Flandres 2026",
-      "date": "dim. 13 décembre 2026 · 09 h 00",
-      "place": "Palais des Sports Saint-Sauveur",
-      "town": "Lille",
-      "kind": "sport",
-      "url": "https://openagenda.com/ville-de-lille/events/73318405_tournoi-des-flandres-2026-8748963",
-      "source": "Ville de Lille",
-      "age": "Âge conseillé à vérifier",
-      "description": "Le Palais des Sports Saint-Sauveur sera l'hôte du Tournoi des Flandres 2026 pour les pupilles/benjamin-e-s dans la discipline \"Combat\"."
-    },
-    {
-      "title": "La Bourse ou la vie : le Front populaire, histoire pour aujourd'hui",
-      "date": "dim. 13 décembre 2026 · 10 h 30",
-      "place": "Palais des Beaux-Arts - Auditorium",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/ville-dart-et-dhistoire-de-lille/events/54680943_la-bourse-ou-la-vie-le-front-populaire-histoire-pour-aujourdhui",
-      "source": "Ville de Lille",
-      "age": "Âge indiqué : 18–99 ans",
-      "description": "Découvrez l'histoire du Front populaire, qui entre en résonance avec l'actualité, lors de cette conférence proposée par l'Université populaire de Lille."
-    },
-    {
-      "title": "Pixel club : Animation électro-ludique",
-      "date": "dim. 13 décembre 2026 · 11 h 00",
-      "place": "La Condition Publique - Roubaix",
-      "town": "Roubaix",
-      "kind": "culture",
-      "url": "https://openagenda.com/la-condition-publique/events/18164290_pixel-club-animation-electro-ludique",
-      "source": "Office de Tourisme de Roubaix",
-      "age": "Âge conseillé à vérifier",
-      "description": "Chaque samedi après-midi c'est le rendez-vous de la création pour les petit.es et grand.es ."
-    },
-    {
-      "title": "Fauré en miroir",
-      "date": "dim. 13 décembre 2026 · 11 h 00",
-      "place": "Conservatoire de Lille",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/ville-dart-et-dhistoire-de-lille/events/60527715_faure-en-miroir",
-      "source": "Ville de Lille",
-      "age": "Âge indiqué : 13–99 ans",
-      "description": "De Schumann et Brahms à sa voix bien à lui : entendez Fauré s’inventer en deux quatuors."
-    },
-    {
-      "title": "Chambre à Part",
-      "date": "dim. 13 décembre 2026 · 11 h 00",
-      "place": "Auditorium du Conservatoire de Lille",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/conservatoiredelille/events/10034711_chambre-a-part-9925925",
-      "source": "Vieux-Lille",
-      "age": "Âge conseillé à vérifier",
-      "description": "Fauré en miroir"
-    },
-    {
-      "title": "Fais tes cadeaux !",
-      "date": "dim. 13 décembre 2026 · 14 h 00",
-      "place": "Maison Folie Moulins",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/maisons-folie/events/25288927_fais-tes-cadeaux-2516049",
-      "source": "Ville de Lille",
-      "age": "Âge conseillé à vérifier",
-      "description": "À l'approche des fêtes de fin d'année la maison Folie Moulins se transforme en fabrique de cadeaux unique ! Venez créer les objets que vous allez offrir, ou garder pour vous !"
-    },
-    {
-      "title": "Visite flash : la maison Folie Moulins",
-      "date": "dim. 13 décembre 2026 · 14 h 00",
-      "place": "Maison Folie Moulins",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/ville-dart-et-dhistoire-de-lille/events/65163634_visite-flash-la-maison-folie-moulins",
-      "source": "Wattrelos Tourisme",
-      "age": "Âge indiqué : 10–99 ans",
-      "description": "Vous la connaissez comme lieu de spectacles et d’expositions, sans savoir ce qu’elle cache ?"
-    },
-    {
-      "title": "Atelier - Cosmétique naturel \"Duo de baumes\"",
-      "date": "dim. 13 décembre 2026 · 14 h 00",
-      "place": "Château de Flers",
-      "town": "Villeneuve-d'Ascq",
-      "kind": "culture",
-      "url": "https://openagenda.com/ateliers-du-developpement-durable/events/44809669_atelier-cosmetique-naturel-duo-de-baumes",
-      "source": "Métropole Européenne de Lille",
-      "age": "Âge conseillé à vérifier",
-      "description": "Venez confectionner votre duo de baume, le dimanche 13 décembre au Château de Flers, de 14h à 16h."
-    },
-    {
-      "title": "Visite en langue des signes",
-      "date": "dim. 13 décembre 2026 · 14 h 00",
-      "place": "LaM",
-      "town": "Villeneuve-d'Ascq",
-      "kind": "culture",
-      "url": "https://openagenda.com/musee-lam/events/76559266_visite-en-langue-des-signes-8651736",
-      "source": "Wattrelos Tourisme",
-      "age": "Âge conseillé à vérifier",
-      "description": "Une visite guidée de l'exposition Singulières en LSF."
-    },
-    {
-      "title": "La boite à musique et la professeure Zinzin",
-      "date": "dim. 13 décembre 2026 · 15 h 00",
-      "place": "Maison Folie Moulins",
+      "title": "Le comité d'entraide sociale du quartier Saint-Sauveur fête ses 90 ans !",
+      "date": "lun. 14 décembre 2026 · 09 h 00",
+      "place": "Mairie de quartier Centre",
       "town": "Lille",
       "kind": "baby",
-      "url": "https://openagenda.com/ville-dart-et-dhistoire-de-lille/events/65877766_la-boite-a-musique-et-la-professeure-zinzin",
-      "source": "Ville de Lille",
-      "age": "Âge indiqué : 2–10 ans",
-      "description": "Participez à ce voyage farfelu mêlant danse, musique et théâtre."
-    },
-    {
-      "title": "Mon musée de poche",
-      "date": "dim. 13 décembre 2026 · 15 h 30",
-      "place": "Musée de l'Hospice Comtesse",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/hospice-comtesse/events/86405919_mon-musee-de-poche",
-      "source": "Ville de Lille",
-      "age": "Âge indiqué : 7–99 ans",
-      "description": "Un atelier à expérimenter en famille !"
-    },
-    {
-      "title": "Hip Hop Games",
-      "date": "dim. 13 décembre 2026 · 16 h 00",
-      "place": "Opéra de Lille",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/la-culture-en-continu/events/82441273_hip-hop-games-5092707",
-      "source": "Ville de Lille",
-      "age": "Âge conseillé à vérifier",
-      "description": "Finale internationale 100 % impro"
-    },
-    {
-      "title": "Sacrae Symphoniae - Noël à Venise",
-      "date": "dim. 13 décembre 2026 · 16 h 00",
-      "place": "Temple protestant de Roubaix",
-      "town": "Roubaix",
-      "kind": "culture",
-      "url": "https://openagenda.com/roubaix/events/32629989_sacrae-symphonae-noel-a-venise",
-      "source": "Métropole Européenne de Lille",
-      "age": "Âge conseillé à vérifier",
-      "description": "Musique polychorale par le Chœur de Chambre Cœli et Terra - La chapelle des Flandres"
-    },
-    {
-      "title": "Tableau sans parole",
-      "date": "dim. 13 décembre 2026 · 16 h 00",
-      "place": "Couvent des Dominicains",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/ville-dart-et-dhistoire-de-lille/events/31975099_tableau-sans-parole",
-      "source": "Ville de Lille",
-      "age": "Âge indiqué : 13–99 ans",
-      "description": "A l'orée du 20ème siècle, Debussy et Rachmaninov composent deux œuvres qui font surgir des images sans avoir besoin de mots."
-    },
-    {
-      "title": "Concert de la Sainte Cécile",
-      "date": "dim. 13 décembre 2026 · 16 h 00",
-      "place": "Salle des fêtes Pierre et Marie Curie Villeneuve d'Ascq",
-      "town": "Villeneuve-d'Ascq",
-      "kind": "culture",
-      "url": "https://openagenda.com/ville-de-villeneuve-dascq/events/10841457_concert-de-la-sainte-cecile-8905921",
-      "source": "Métropole Européenne de Lille",
-      "age": "Âge conseillé à vérifier",
-      "description": "L’Avenir musical d’Ascq vous donne rendez-vous le dimanche 13 décembre à 16h, salle Pierre et Marie Curie, pour son traditionnel concert de la Sainte Cécile sur le thème des musiques Disney."
-    },
-    {
-      "title": "Concert de Noël par le Chœur de l'Avesnois et le Chœur Ekla",
-      "date": "dim. 13 décembre 2026 · 16 h 00",
-      "place": "Eglise Saint Michel",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/ville-de-lille/events/20404248_concert-de-noel-par-le-choeur-de-lavesnois-and-le-choeur-ekla",
-      "source": "Ville de Lille",
-      "age": "Âge conseillé à vérifier",
-      "description": "Le Chœur de l’Avesnois et le Chœur Ekla unissent leurs voix pour vous offrir un programme de Noël autour d’œuvres du XXᵉ siècle et contemporaines"
+      "url": "https://openagenda.com/ville-dart-et-dhistoire-de-lille/events/65821440_le-comite-dentraide-sociale-du-quartier-saint-sauveur-fete-ses-90-ans-5981831",
+      "source": "Wattrelos Tourisme",
+      "age": "Âge indiqué : 0–99 ans",
+      "description": "Découvrez l'exposition consacrée à l'histoire du comité d'entraide sociale du quartier Saint-Sauveur et son engagement pour accompagner et aider les habitants depuis 90 ans."
     },
     {
       "title": "French Tech Day - French Tech Night",
@@ -187,6 +22,17 @@
       "source": "Agence d'attractivité Hello Lille",
       "age": "Âge conseillé à vérifier",
       "description": "Le 15 décembre 2026, la French Tech Lille réunit les acteurs de l’écosystème entrepreneurial et de l’innovation à l’occasion de deux événements : le French Tech Day et la French Tech Night."
+    },
+    {
+      "title": "Parlons-en... avec Mylène Bertaux, François Schuiten et Mark Alizart",
+      "date": "mar. 15 décembre 2026 · 18 h 30",
+      "place": "LaM",
+      "town": "Villeneuve-d'Ascq",
+      "kind": "culture",
+      "url": "https://openagenda.com/musee-lam/events/97319725_parlons-en-avec-la-revue-batard-8629113",
+      "source": "Wattrelos Tourisme",
+      "age": "Âge conseillé à vérifier",
+      "description": "Que ferait-on sans nos chiens ?"
     },
     {
       "title": "4211 km",
