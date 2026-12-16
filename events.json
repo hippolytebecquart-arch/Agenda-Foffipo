@@ -1,83 +1,6 @@
 {
-  "updatedAt": "2026-12-16T01:20:13.049622+00:00",
+  "updatedAt": "2026-12-16T16:04:00.216777+00:00",
   "events": [
-    {
-      "title": "Décoration d'hiver",
-      "date": "mer. 16 décembre 2026 · 10 h 30",
-      "place": "Ferme Pédagogique Marcel Dhénin",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/nature-lille/events/92431435_decoration-dhiver",
-      "source": "Ville de Lille",
-      "age": "Âge indiqué : 5–99 ans",
-      "description": "Créativité"
-    },
-    {
-      "title": "bazar d'hiver",
-      "date": "mer. 16 décembre 2026 · 14 h 00",
-      "place": "FLOW - Centre Eurorégional des Cultures Urbaines",
-      "town": "Lille",
-      "kind": "baby",
-      "url": "https://openagenda.com/flow/events/86232627_bazar-dhiver-9940929",
-      "source": "Ville de Lille",
-      "age": "Âge indiqué : 0–99 ans",
-      "description": "Rejoignez nous au marché de Noël du Flow organisé par Eror !"
-    },
-    {
-      "title": "Histoire d'en découdre",
-      "date": "mer. 16 décembre 2026 · 14 h 00",
-      "place": "Médiathèque de Lille-Sud",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/bml/events/31215971_histoire-den-decoudre-4611197",
-      "source": "Ville de Lille",
-      "age": "Âge indiqué : 4–99 ans",
-      "description": "Venez en famille pour apprendre à faire des livres en tissu, bonne humeur garantie !"
-    },
-    {
-      "title": "Je réussis mon projet solaire photovoltaïque",
-      "date": "mer. 16 décembre 2026 · 14 h 00",
-      "place": "La Maison de l'Habitat Durable",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/mhd/events/57193122_je-reussis-mon-projet-solaire-photovoltaique-4919630",
-      "source": "Ville de Lille",
-      "age": "Âge conseillé à vérifier",
-      "description": "Atelier"
-    },
-    {
-      "title": "UMAMI ~ Collectif A/R",
-      "date": "mer. 16 décembre 2026 · 15 h 00",
-      "place": "Théâtre Le Grand Bleu",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/bois-blancs/events/35285225_umami-collectif-ar",
-      "source": "Ville de Lille",
-      "age": "Âge indiqué : 5–99 ans",
-      "description": "Un spectacle à déguster avec les yeux, les oreilles et les papilles !"
-    },
-    {
-      "title": "Un bonhomme de neige en carte pour les fêtes !",
-      "date": "mer. 16 décembre 2026 · 16 h 00",
-      "place": "médiathèque Lille-Moulins",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/bml/events/34301058_un-bonhomme-de-neige-en-carte-pour-les-fetes",
-      "source": "Ville de Lille",
-      "age": "Âge indiqué : 4–6 ans",
-      "description": "Venez créer votre décoration"
-    },
-    {
-      "title": "MARCHÉ DES P'TITS CRÉATEURS #3",
-      "date": "mer. 16 décembre 2026 · 16 h 30",
-      "place": "Maison Quartier Wazemmes",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/wazemmes/events/77539483_marche-des-ptits-createurs-3",
-      "source": "Ville de Lille",
-      "age": "Âge conseillé à vérifier",
-      "description": "Les enfants de la Maison de Quartier de Wazemmes ont le plaisir de vous inviter à la 3e édition de leur Marché des P'tits Créateurs !"
-    },
     {
       "title": "Concert de Simon DIRICQ et des classes de saxophone des Conservatoires de Lille et Lens",
       "date": "mer. 16 décembre 2026 · 19 h 00",
@@ -112,13 +35,24 @@
       "description": "Les jam sessions du Conservatoire sont de retour à la malterie !"
     },
     {
+      "title": "V.I.B. Very Important Baby",
+      "date": "jeu. 17 décembre 2026 · 10 h 00",
+      "place": "Médiathèque André Malraux",
+      "town": "Tourcoing",
+      "kind": "baby",
+      "url": "https://openagenda.com/reseau-des-idees-mediatheques-de-tourcoing/events/89723059_vib-very-important-baby-9156879",
+      "source": "Le réseau des bibliothèques et médiathèques de la MEL",
+      "age": "Âge indiqué : 0–3 ans",
+      "description": "Des jeux, des livres, une musique douce et une bibliothécaire aux petits soins auprès des plus jeunes et de leurs parents. Tous les jeudis, de 10h à 11h30."
+    },
+    {
       "title": "L'InnoShow revient chez EuraMaterials",
       "date": "jeu. 17 décembre 2026 · 15 h 00",
       "place": "EURAMATERIALS - Tourcoing",
       "town": "Tourcoing",
       "kind": "culture",
       "url": "https://openagenda.com/economie-mel/events/2591390_linnoshow-revient-chez-euramaterials",
-      "source": "Agence d'attractivité Hello Lille",
+      "source": "Économie",
       "age": "Âge conseillé à vérifier",
       "description": "Le 17 décembre 2026, de 15h à 19h, EuraMaterials organise à Tourcoing la deuxième édition de l’InnoShow, un événement dédié à l’innovation, aux startups et aux matériaux de demain."
     },
@@ -145,6 +79,17 @@
       "description": "Temps de rencontre pour ceux qui s'investissent ou veulent s'investir en faveur de l'environnement"
     },
     {
+      "title": "Soirée Projections",
+      "date": "jeu. 17 décembre 2026 · 19 h 30",
+      "place": "le fresnoy",
+      "town": "Tourcoing",
+      "kind": "culture",
+      "url": "https://openagenda.com/muba-eugene-leroy-tourcoing/events/95679477_soiree-projections",
+      "source": "Tourcoing Tourisme",
+      "age": "Âge indiqué : 15–99 ans",
+      "description": "Hors les murs - Au Fresnoy"
+    },
+    {
       "title": "Same But Different",
       "date": "jeu. 17 décembre 2026 · 20 h 00",
       "place": "Le Colisée",
@@ -154,6 +99,28 @@
       "source": "Le Colisée Théâtre de Roubaix",
       "age": "Âge conseillé à vérifier",
       "description": "Fauve Hautot, figure iconique de la danse, et Romain Guillermic, champion du monde d’électro, forment un duo explosif à la tête de la compagnie Same But Different."
+    },
+    {
+      "title": "Les P´tits Kili",
+      "date": "ven. 18 décembre 2026 · 10 h 00",
+      "place": "Tourcoing/Médiathèque Aimé Césaire",
+      "town": "Tourcoing",
+      "kind": "baby",
+      "url": "https://openagenda.com/reseau-des-idees-mediatheques-de-tourcoing/events/27040075_les-ptits-kili-3809178",
+      "source": "Le réseau des bibliothèques et médiathèques de la MEL",
+      "age": "Âge indiqué : 0–3 ans",
+      "description": "Une heure du conte pour les tout-petits. Des mots, des images, des couleurs… La découverte des livres et de la littérature dès le plus jeune âge."
+    },
+    {
+      "title": "Fête des mots",
+      "date": "ven. 18 décembre 2026 · 17 h 00",
+      "place": "Palais des beaux arts",
+      "town": "Lille",
+      "kind": "culture",
+      "url": "https://openagenda.com/vdl-palais-des-beaux-arts/events/79748529_fete-des-mots",
+      "source": "Wattrelos Tourisme",
+      "age": "Âge indiqué : 15–99 ans",
+      "description": "Une visite suivie d'un atelier d'écriture."
     },
     {
       "title": "Concert de Noël",
@@ -176,6 +143,17 @@
       "source": "Vieux-Lille",
       "age": "Âge conseillé à vérifier",
       "description": "Match Impro Marcq / Conservatoire"
+    },
+    {
+      "title": "Le cinéma doc'",
+      "date": "mar. 22 décembre 2026 · 15 h 00",
+      "place": "La Corderie",
+      "town": "Marcq-en-Barœul",
+      "kind": "culture",
+      "url": "https://openagenda.com/reseau-des-bibliotheques-et-mediatheques-de-la-mel/events/65397225_le-cinema-doc-4778213",
+      "source": "La Corderie",
+      "age": "Âge indiqué : 8–99 ans",
+      "description": "Entre patience et émerveillement, une aventure humaine et sauvage aux confins du visible."
     },
     {
       "title": "K-POP Forever !",
@@ -352,6 +330,17 @@
       "source": "Vieux-Lille",
       "age": "Âge conseillé à vérifier",
       "description": "Chœur d'adultes"
+    },
+    {
+      "title": "Cérémonie des vœux de Lille-Centre",
+      "date": "sam. 23 janvier 2027 · 10 h 30",
+      "place": "Palais des Sports Saint-Sauveur",
+      "town": "Lille",
+      "kind": "sport",
+      "url": "https://openagenda.com/lille-centre/events/62928407_ceremonie-des-voeux-de-lille-centre",
+      "source": "Lille-Centre",
+      "age": "Âge conseillé à vérifier",
+      "description": "Temps fort de ce début d’année, la traditionnelle cérémonie des vœux vous invite à se retrouver pour célébrer ensemble la nouvelle année."
     },
     {
       "title": "Projets de création",
@@ -583,6 +572,17 @@
       "source": "Vieux-Lille",
       "age": "Âge conseillé à vérifier",
       "description": "Par l'Aéronef"
+    },
+    {
+      "title": "Junior Ballet",
+      "date": "ven. 19 février 2027 · 20 h 30",
+      "place": "Le Grand Sud",
+      "town": "Lille",
+      "kind": "culture",
+      "url": "https://openagenda.com/conservatoiredelille/events/68803378_junior-ballet-419494",
+      "source": "Vieux-Lille",
+      "age": "Âge conseillé à vérifier",
+      "description": "Junior Ballet, #14"
     },
     {
       "title": "Chambre à part",
