@@ -1,39 +1,6 @@
 {
-  "updatedAt": "2026-12-16T16:04:00.216777+00:00",
+  "updatedAt": "2026-12-16T23:27:42.502607+00:00",
   "events": [
-    {
-      "title": "Concert de Simon DIRICQ et des classes de saxophone des Conservatoires de Lille et Lens",
-      "date": "mer. 16 décembre 2026 · 19 h 00",
-      "place": "Auditorium du Conservatoire de Lille",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/conservatoiredelille/events/2200673_concert-des-classes-de-saxophones-des-conservatoires-de-lille-et-lens",
-      "source": "Ville de Lille",
-      "age": "Âge conseillé à vérifier",
-      "description": "Avec Simon Diricq"
-    },
-    {
-      "title": "Mahabharata, une histoire de la violence",
-      "date": "mer. 16 décembre 2026 · 19 h 30",
-      "place": "Théâtre du Nord",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/la-culture-en-continu/events/74109437_mahabharata-une-histoire-de-la-violence-9548693",
-      "source": "Ville de Lille",
-      "age": "Âge indiqué : 15–99 ans",
-      "description": "Plongez dans l'un des plus grands textes de notre humanité"
-    },
-    {
-      "title": "Jam Session",
-      "date": "mer. 16 décembre 2026 · 20 h 30",
-      "place": "La malterie",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/conservatoiredelille/events/5312949_jam-session-2692558",
-      "source": "Vieux-Lille",
-      "age": "Âge conseillé à vérifier",
-      "description": "Les jam sessions du Conservatoire sont de retour à la malterie !"
-    },
     {
       "title": "V.I.B. Very Important Baby",
       "date": "jeu. 17 décembre 2026 · 10 h 00",
@@ -46,15 +13,37 @@
       "description": "Des jeux, des livres, une musique douce et une bibliothécaire aux petits soins auprès des plus jeunes et de leurs parents. Tous les jeudis, de 10h à 11h30."
     },
     {
+      "title": "Été serein, facture maîtrisée",
+      "date": "jeu. 17 décembre 2026 · 14 h 00",
+      "place": "Maison Lill'Âges",
+      "town": "Lille",
+      "kind": "culture",
+      "url": "https://openagenda.com/ville-de-lille/events/60362167_ete-serein-facture-maitrisee",
+      "source": "Ville de Lille",
+      "age": "Âge conseillé à vérifier",
+      "description": "Restez au frais tout en maîtrisant vos dépenses"
+    },
+    {
       "title": "L'InnoShow revient chez EuraMaterials",
       "date": "jeu. 17 décembre 2026 · 15 h 00",
       "place": "EURAMATERIALS - Tourcoing",
       "town": "Tourcoing",
       "kind": "culture",
       "url": "https://openagenda.com/economie-mel/events/2591390_linnoshow-revient-chez-euramaterials",
-      "source": "Économie",
+      "source": "Agence d'attractivité Hello Lille",
       "age": "Âge conseillé à vérifier",
       "description": "Le 17 décembre 2026, de 15h à 19h, EuraMaterials organise à Tourcoing la deuxième édition de l’InnoShow, un événement dédié à l’innovation, aux startups et aux matériaux de demain."
+    },
+    {
+      "title": "Copropriété : ce qui change aujourd'hui, ce qui se prépare pour demain",
+      "date": "jeu. 17 décembre 2026 · 17 h 30",
+      "place": "En ligne",
+      "town": "Lille",
+      "kind": "culture",
+      "url": "https://openagenda.com/mhd/events/1802414_copropriete-ce-qui-change-aujourdhui-ce-qui-se-prepare-pour-demain",
+      "source": "Ville de Lille",
+      "age": "Âge conseillé à vérifier",
+      "description": "Webinaire"
     },
     {
       "title": "Conseil Municipal",
@@ -330,17 +319,6 @@
       "source": "Vieux-Lille",
       "age": "Âge conseillé à vérifier",
       "description": "Chœur d'adultes"
-    },
-    {
-      "title": "Cérémonie des vœux de Lille-Centre",
-      "date": "sam. 23 janvier 2027 · 10 h 30",
-      "place": "Palais des Sports Saint-Sauveur",
-      "town": "Lille",
-      "kind": "sport",
-      "url": "https://openagenda.com/lille-centre/events/62928407_ceremonie-des-voeux-de-lille-centre",
-      "source": "Lille-Centre",
-      "age": "Âge conseillé à vérifier",
-      "description": "Temps fort de ce début d’année, la traditionnelle cérémonie des vœux vous invite à se retrouver pour célébrer ensemble la nouvelle année."
     },
     {
       "title": "Projets de création",
