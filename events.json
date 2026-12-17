@@ -1,82 +1,27 @@
 {
-  "updatedAt": "2026-12-17T11:45:23.816190+00:00",
+  "updatedAt": "2026-12-17T21:18:28.832234+00:00",
   "events": [
     {
-      "title": "Été serein, facture maîtrisée",
-      "date": "jeu. 17 décembre 2026 · 14 h 00",
-      "place": "Maison Lill'Âges",
-      "town": "Lille",
+      "title": "Animations de Noël, Marché Annappes - Vendredi 18 décembre",
+      "date": "ven. 18 décembre 2026 · 00 h 00",
+      "place": "Marché d'Annappes",
+      "town": "Villeneuve-d'Ascq",
       "kind": "culture",
-      "url": "https://openagenda.com/ville-de-lille/events/60362167_ete-serein-facture-maitrisee",
-      "source": "Ville de Lille",
+      "url": "https://openagenda.com/ville-de-villeneuve-dascq/events/84658467_animations-de-noel-marche-annappes-vendredi-18-decembre",
+      "source": "Métropole Européenne de Lille",
       "age": "Âge conseillé à vérifier",
-      "description": "Restez au frais tout en maîtrisant vos dépenses"
+      "description": "Le vendredi 18 décembre sur le Marché d'Annappes venez profiter de la distribution de coquilles et de friandises !"
     },
     {
-      "title": "L'InnoShow revient chez EuraMaterials",
-      "date": "jeu. 17 décembre 2026 · 15 h 00",
-      "place": "EURAMATERIALS - Tourcoing",
-      "town": "Tourcoing",
+      "title": "Animations de Noël, Marché Ascq - Vendredi 18 décembre",
+      "date": "ven. 18 décembre 2026 · 09 h 00",
+      "place": "Marché d'Ascq",
+      "town": "Villeneuve-d'Ascq",
       "kind": "culture",
-      "url": "https://openagenda.com/economie-mel/events/2591390_linnoshow-revient-chez-euramaterials",
-      "source": "Économie",
+      "url": "https://openagenda.com/ville-de-villeneuve-dascq/events/31313941_animations-de-noel-marche-ascq-vendredi-18-decembre",
+      "source": "Métropole Européenne de Lille",
       "age": "Âge conseillé à vérifier",
-      "description": "Le 17 décembre 2026, de 15h à 19h, EuraMaterials organise à Tourcoing la deuxième édition de l’InnoShow, un événement dédié à l’innovation, aux startups et aux matériaux de demain."
-    },
-    {
-      "title": "Copropriété : ce qui change aujourd'hui, ce qui se prépare pour demain",
-      "date": "jeu. 17 décembre 2026 · 17 h 30",
-      "place": "En ligne",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/mhd/events/1802414_copropriete-ce-qui-change-aujourdhui-ce-qui-se-prepare-pour-demain",
-      "source": "Ville de Lille",
-      "age": "Âge conseillé à vérifier",
-      "description": "Webinaire"
-    },
-    {
-      "title": "Conseil Municipal",
-      "date": "jeu. 17 décembre 2026 · 18 h 30",
-      "place": "Hôtel de Ville - Salle du Conseil Municipal",
-      "town": "Roubaix",
-      "kind": "culture",
-      "url": "https://openagenda.com/roubaix/events/32502142_conseil-municipal-4310842",
-      "source": "Ville de Roubaix",
-      "age": "Âge conseillé à vérifier",
-      "description": "Conseil municipal"
-    },
-    {
-      "title": "Les Rencards du climat à Chaud Bouillon !",
-      "date": "jeu. 17 décembre 2026 · 19 h 00",
-      "place": "Chaud Bouillon",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/les-rencards-du-climat-metropole-lilloise/events/65489913_rencard-du-climat",
-      "source": "Fresques Lille Métropole",
-      "age": "Âge conseillé à vérifier",
-      "description": "Temps de rencontre pour ceux qui s'investissent ou veulent s'investir en faveur de l'environnement"
-    },
-    {
-      "title": "Soirée Projections",
-      "date": "jeu. 17 décembre 2026 · 19 h 30",
-      "place": "le fresnoy",
-      "town": "Tourcoing",
-      "kind": "culture",
-      "url": "https://openagenda.com/muba-eugene-leroy-tourcoing/events/95679477_soiree-projections",
-      "source": "Tourcoing Tourisme",
-      "age": "Âge indiqué : 15–99 ans",
-      "description": "Hors les murs - Au Fresnoy"
-    },
-    {
-      "title": "Same But Different",
-      "date": "jeu. 17 décembre 2026 · 20 h 00",
-      "place": "Le Colisée",
-      "town": "Roubaix",
-      "kind": "culture",
-      "url": "https://openagenda.com/le-colisee-theatre-de-roubaix/events/79339056_same-but-different",
-      "source": "Le Colisée Théâtre de Roubaix",
-      "age": "Âge conseillé à vérifier",
-      "description": "Fauve Hautot, figure iconique de la danse, et Romain Guillermic, champion du monde d’électro, forment un duo explosif à la tête de la compagnie Same But Different."
+      "description": "Le vendredi 18 décembre sur le Marché d'Ascq venez profiter des animations de Noël !"
     },
     {
       "title": "Les P´tits Kili",
@@ -90,6 +35,17 @@
       "description": "Une heure du conte pour les tout-petits. Des mots, des images, des couleurs… La découverte des livres et de la littérature dès le plus jeune âge."
     },
     {
+      "title": "Noël solidaire des animaux",
+      "date": "ven. 18 décembre 2026 · 11 h 00",
+      "place": "Place Rihour",
+      "town": "Lille",
+      "kind": "culture",
+      "url": "https://openagenda.com/ville-de-lille/events/79106727_noel-solidaire-des-animaux",
+      "source": "Ville de Lille",
+      "age": "Âge conseillé à vérifier",
+      "description": "Deux associations de protection animale, engagées sur le terrain, comptent sur vous pour nourrir et soigner les chats libres et errants."
+    },
+    {
       "title": "Fête des mots",
       "date": "ven. 18 décembre 2026 · 17 h 00",
       "place": "Palais des beaux arts",
@@ -99,6 +55,94 @@
       "source": "Wattrelos Tourisme",
       "age": "Âge indiqué : 15–99 ans",
       "description": "Une visite suivie d'un atelier d'écriture."
+    },
+    {
+      "title": "Turner ou le voyage à l'anglaise et les artistes du Grand Tour",
+      "date": "ven. 18 décembre 2026 · 17 h 00",
+      "place": "Médiathèque Jean-Lévy - Lille",
+      "town": "Lille",
+      "kind": "culture",
+      "url": "https://openagenda.com/bml/events/34358484_turner-ou-le-voyage-a-langlaise-et-les-artistes-du-grand-tour",
+      "source": "Ville de Lille",
+      "age": "Âge indiqué : 15–99 ans",
+      "description": "Une visite guidée et un atelier d'écriture au programme !"
+    },
+    {
+      "title": "Spectacle pour les familles",
+      "date": "ven. 18 décembre 2026 · 17 h 30",
+      "place": "Salle Frida",
+      "town": "Lille",
+      "kind": "culture",
+      "url": "https://openagenda.com/bois-blancs/events/8411946_spectacle-pour-les-familles",
+      "source": "Ville de Lille",
+      "age": "Âge conseillé à vérifier",
+      "description": "Spectacle à destination des familles des Bois-Blancs"
+    },
+    {
+      "title": "Cool Chic Club",
+      "date": "ven. 18 décembre 2026 · 19 h 00",
+      "place": "La Barraca Zem",
+      "town": "Lille",
+      "kind": "culture",
+      "url": "https://openagenda.com/ville-de-lille/events/64294179_cool-chic-club-9670853",
+      "source": "Ville de Lille",
+      "age": "Âge conseillé à vérifier",
+      "description": "Vous aimez l'impro ? Vous aimez le karaoké ? Vous allez adorer le Cool Chic Club !"
+    },
+    {
+      "title": "Neptune + M.O.S.T + TOC",
+      "date": "ven. 18 décembre 2026 · 20 h 00",
+      "place": "La malterie",
+      "town": "Lille",
+      "kind": "culture",
+      "url": "https://openagenda.com/ville-de-lille/events/27768732_neptune-most-toc",
+      "source": "Ville de Lille",
+      "age": "Âge conseillé à vérifier",
+      "description": "Mohamed Dali présente : Neptune + M.O.S.T + TOC à la malterie"
+    },
+    {
+      "title": "Neptune + M.O.S.T + TOC",
+      "date": "ven. 18 décembre 2026 · 20 h 00",
+      "place": "La malterie",
+      "town": "Lille",
+      "kind": "culture",
+      "url": "https://openagenda.com/la-culture-en-continu/events/96320786_neptune-most-toc-3121579",
+      "source": "Ville de Lille",
+      "age": "Âge conseillé à vérifier",
+      "description": "Mohamed Dali présente : Neptune + M.O.S.T + TOC à la malterie"
+    },
+    {
+      "title": "Philippine Delaire",
+      "date": "ven. 18 décembre 2026 · 20 h 00",
+      "place": "Théâtre Sébastopol",
+      "town": "Lille",
+      "kind": "culture",
+      "url": "https://openagenda.com/tu-metonnes-productions/events/45094777_philippine-delaire-5087446",
+      "source": "Ville de Lille",
+      "age": "Âge conseillé à vérifier",
+      "description": "Philippine Delaire en spectacle au Théâtre Sébastopol de Lille le 18 décembre 2026"
+    },
+    {
+      "title": "La Terre est bleue comme une orange",
+      "date": "ven. 18 décembre 2026 · 20 h 30",
+      "place": "L'Hybride",
+      "town": "Lille",
+      "kind": "culture",
+      "url": "https://openagenda.com/la-culture-en-continu/events/87575149_la-terre-est-bleue-comme-une-orange",
+      "source": "Ville de Lille",
+      "age": "Âge indiqué : 11–99 ans",
+      "description": "Un programme de 8 courts métrages pour explorer notre planète !"
+    },
+    {
+      "title": "Le Jardin d'Automne 2026",
+      "date": "ven. 18 décembre 2026 · 22 h 00",
+      "place": "Le Grand Sud",
+      "town": "Lille",
+      "kind": "culture",
+      "url": "https://openagenda.com/ville-de-lille/events/14656519_le-jardin-dautomne-2026",
+      "source": "Ville de Lille",
+      "age": "Âge indiqué : 18–99 ans",
+      "description": "DEUX STYLES, DEUX NUITS, UNE ÉNERGIE"
     },
     {
       "title": "Concert de Noël",
@@ -263,18 +307,7 @@
       "url": "https://openagenda.com/conservatoiredelille/events/26886984_concert-du-choeur-de-la-cham-diderot",
       "source": "Vieux-Lille",
       "age": "Âge conseillé à vérifier",
-      "description": "Chœurs d'enfants et adolescents"
-    },
-    {
-      "title": "Les Rencards du climat au Bus Magique !",
-      "date": "jeu. 21 janvier 2027 · 19 h 00",
-      "place": "Le Bus Magique, Lille",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/les-rencards-du-climat-metropole-lilloise/events/17197301_rencard-du-climat-2852306",
-      "source": "Fresques Lille Métropole",
-      "age": "Âge conseillé à vérifier",
-      "description": "Temps de rencontre pour ceux qui s'investissent ou veulent s'investir en faveur de l'environnement"
+      "description": "Chœurs d'enfants"
     },
     {
       "title": "Concert du chœur de la CHAM Lalo",
@@ -310,15 +343,15 @@
       "description": "Chœur d'adultes"
     },
     {
-      "title": "Cérémonie des vœux de Lille-Centre",
-      "date": "sam. 23 janvier 2027 · 10 h 30",
-      "place": "Palais des Sports Saint-Sauveur",
+      "title": "Jouer nos émotions",
+      "date": "sam. 23 janvier 2027 · 10 h 00",
+      "place": "Ateliers Théâtre",
       "town": "Lille",
-      "kind": "sport",
-      "url": "https://openagenda.com/lille-centre/events/62928407_ceremonie-des-voeux-de-lille-centre",
-      "source": "Lille-Centre",
+      "kind": "culture",
+      "url": "https://openagenda.com/conservatoiredelille/events/32681401_jouer-nos-emotions",
+      "source": "Vieux-Lille",
       "age": "Âge conseillé à vérifier",
-      "description": "Temps fort de ce début d’année, la traditionnelle cérémonie des vœux vous invite à se retrouver pour célébrer ensemble la nouvelle année."
+      "description": "Atelier Théâtre"
     },
     {
       "title": "Projets de création",
@@ -508,17 +541,6 @@
       "description": "En 1972, le retentissant procès de Bobigny s'apprête à ébranler la France. Une jeune femme comparaît pour avoir avorté. À ses côtés, mères et complices font face à la justice."
     },
     {
-      "title": "Rencard du climat (lieu à confirmer)",
-      "date": "mar. 16 février 2027 · 19 h 00",
-      "place": "Arkose",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/les-rencards-du-climat-metropole-lilloise/events/73973473_rencard-du-climat-lieu-a-confirmer-9768527",
-      "source": "Fresques Lille Métropole",
-      "age": "Âge conseillé à vérifier",
-      "description": "Temps de rencontre pour ceux qui s'investissent ou veulent s'investir en faveur de l'environnement"
-    },
-    {
       "title": "Jam Session",
       "date": "mer. 17 février 2027 · 20 h 30",
       "place": "La malterie",
@@ -640,17 +662,6 @@
       "description": "Les jam sessions du Conservatoire sont de retour à la malterie !"
     },
     {
-      "title": "Rencard du climat (lieu à confirmer)",
-      "date": "jeu. 15 avril 2027 · 19 h 00",
-      "place": "Les Sarrazins",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/les-rencards-du-climat-metropole-lilloise/events/38388095_rencard-du-climat-9780248",
-      "source": "Fresques Lille Métropole",
-      "age": "Âge conseillé à vérifier",
-      "description": "Temps de rencontre pour ceux qui s'investissent ou veulent s'investir en faveur de l'environnement"
-    },
-    {
       "title": "Jam Session",
       "date": "mer. 12 mai 2027 · 20 h 30",
       "place": "La malterie",
@@ -660,28 +671,6 @@
       "source": "Vieux-Lille",
       "age": "Âge conseillé à vérifier",
       "description": "Les jam sessions du Conservatoire sont de retour à la malterie !"
-    },
-    {
-      "title": "Rencard du climat +  Vélorution (lieu à confirmer)",
-      "date": "ven. 28 mai 2027 · 19 h 00",
-      "place": "Vélorution, grand Place Lille",
-      "town": "Tourcoing",
-      "kind": "culture",
-      "url": "https://openagenda.com/les-rencards-du-climat-metropole-lilloise/events/12074087_rencard-du-climat-velorution-lieu-a-confirmer",
-      "source": "Fresques Lille Métropole",
-      "age": "Âge conseillé à vérifier",
-      "description": "Temps de rencontre pour ceux qui s'investissent ou veulent s'investir en faveur de l'environnement durant la vélorution du mois de \"mai à vélo\""
-    },
-    {
-      "title": "Les Rencards du climat aux Petites Cantines !",
-      "date": "mar. 8 juin 2027 · 19 h 00",
-      "place": "Les petites cantines",
-      "town": "Croix",
-      "kind": "culture",
-      "url": "https://openagenda.com/les-rencards-du-climat-metropole-lilloise/events/2331352_rencard-du-climat-1233335",
-      "source": "Fresques Lille Métropole",
-      "age": "Âge conseillé à vérifier",
-      "description": "Temps de rencontre pour ceux qui s'investissent ou veulent s'investir en faveur de l'environnement"
     }
   ]
 }
