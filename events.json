@@ -1,17 +1,6 @@
 {
-  "updatedAt": "2026-12-16T23:27:42.502607+00:00",
+  "updatedAt": "2026-12-17T11:45:23.816190+00:00",
   "events": [
-    {
-      "title": "V.I.B. Very Important Baby",
-      "date": "jeu. 17 décembre 2026 · 10 h 00",
-      "place": "Médiathèque André Malraux",
-      "town": "Tourcoing",
-      "kind": "baby",
-      "url": "https://openagenda.com/reseau-des-idees-mediatheques-de-tourcoing/events/89723059_vib-very-important-baby-9156879",
-      "source": "Le réseau des bibliothèques et médiathèques de la MEL",
-      "age": "Âge indiqué : 0–3 ans",
-      "description": "Des jeux, des livres, une musique douce et une bibliothécaire aux petits soins auprès des plus jeunes et de leurs parents. Tous les jeudis, de 10h à 11h30."
-    },
     {
       "title": "Été serein, facture maîtrisée",
       "date": "jeu. 17 décembre 2026 · 14 h 00",
@@ -30,7 +19,7 @@
       "town": "Tourcoing",
       "kind": "culture",
       "url": "https://openagenda.com/economie-mel/events/2591390_linnoshow-revient-chez-euramaterials",
-      "source": "Agence d'attractivité Hello Lille",
+      "source": "Économie",
       "age": "Âge conseillé à vérifier",
       "description": "Le 17 décembre 2026, de 15h à 19h, EuraMaterials organise à Tourcoing la deuxième édition de l’InnoShow, un événement dédié à l’innovation, aux startups et aux matériaux de demain."
     },
@@ -319,6 +308,17 @@
       "source": "Vieux-Lille",
       "age": "Âge conseillé à vérifier",
       "description": "Chœur d'adultes"
+    },
+    {
+      "title": "Cérémonie des vœux de Lille-Centre",
+      "date": "sam. 23 janvier 2027 · 10 h 30",
+      "place": "Palais des Sports Saint-Sauveur",
+      "town": "Lille",
+      "kind": "sport",
+      "url": "https://openagenda.com/lille-centre/events/62928407_ceremonie-des-voeux-de-lille-centre",
+      "source": "Lille-Centre",
+      "age": "Âge conseillé à vérifier",
+      "description": "Temps fort de ce début d’année, la traditionnelle cérémonie des vœux vous invite à se retrouver pour célébrer ensemble la nouvelle année."
     },
     {
       "title": "Projets de création",
