@@ -1,115 +1,16 @@
 {
-  "updatedAt": "2026-12-18T11:26:39.831711+00:00",
+  "updatedAt": "2026-12-18T21:13:51.980875+00:00",
   "events": [
     {
-      "title": "Fête des mots",
-      "date": "ven. 18 décembre 2026 · 17 h 00",
-      "place": "Palais des beaux arts",
-      "town": "Lille",
+      "title": "Animations de Noël, Marché Flers Bourg - Samedi 19 décembre",
+      "date": "sam. 19 décembre 2026 · 09 h 00",
+      "place": "Marché de Flers-Bourg",
+      "town": "Villeneuve-d'Ascq",
       "kind": "culture",
-      "url": "https://openagenda.com/vdl-palais-des-beaux-arts/events/79748529_fete-des-mots",
-      "source": "Wattrelos Tourisme",
-      "age": "Âge indiqué : 15–99 ans",
-      "description": "Une visite suivie d'un atelier d'écriture."
-    },
-    {
-      "title": "Turner ou le voyage à l'anglaise et les artistes du Grand Tour",
-      "date": "ven. 18 décembre 2026 · 17 h 00",
-      "place": "Médiathèque Jean-Lévy - Lille",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/bml/events/34358484_turner-ou-le-voyage-a-langlaise-et-les-artistes-du-grand-tour",
-      "source": "Bibliothèque municipale de Lille",
-      "age": "Âge indiqué : 15–99 ans",
-      "description": "Une visite guidée et un atelier d'écriture au programme !"
-    },
-    {
-      "title": "Spectacle pour les familles",
-      "date": "ven. 18 décembre 2026 · 17 h 30",
-      "place": "Salle Frida",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/bois-blancs/events/8411946_spectacle-pour-les-familles",
-      "source": "Ville de Lille",
+      "url": "https://openagenda.com/ville-de-villeneuve-dascq/events/29347426_animations-de-noel-marche-flers-bourg-samedi-19-decembre",
+      "source": "Métropole Européenne de Lille",
       "age": "Âge conseillé à vérifier",
-      "description": "Spectacle à destination des familles des Bois-Blancs"
-    },
-    {
-      "title": "Cool Chic Club",
-      "date": "ven. 18 décembre 2026 · 19 h 00",
-      "place": "La Barraca Zem",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/ville-de-lille/events/64294179_cool-chic-club-9670853",
-      "source": "Ville de Lille",
-      "age": "Âge conseillé à vérifier",
-      "description": "Vous aimez l'impro ? Vous aimez le karaoké ? Vous allez adorer le Cool Chic Club !"
-    },
-    {
-      "title": "Neptune + M.O.S.T + TOC",
-      "date": "ven. 18 décembre 2026 · 20 h 00",
-      "place": "La malterie",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/ville-de-lille/events/27768732_neptune-most-toc",
-      "source": "Ville de Lille",
-      "age": "Âge conseillé à vérifier",
-      "description": "Mohamed Dali présente : Neptune + M.O.S.T + TOC à la malterie"
-    },
-    {
-      "title": "Neptune + M.O.S.T + TOC",
-      "date": "ven. 18 décembre 2026 · 20 h 00",
-      "place": "La malterie",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/la-culture-en-continu/events/96320786_neptune-most-toc-3121579",
-      "source": "Ville de Lille",
-      "age": "Âge conseillé à vérifier",
-      "description": "Mohamed Dali présente : Neptune + M.O.S.T + TOC à la malterie"
-    },
-    {
-      "title": "Philippine Delaire",
-      "date": "ven. 18 décembre 2026 · 20 h 00",
-      "place": "Théâtre Sébastopol",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/tu-metonnes-productions/events/45094777_philippine-delaire-5087446",
-      "source": "Ville de Lille",
-      "age": "Âge conseillé à vérifier",
-      "description": "Philippine Delaire en spectacle au Théâtre Sébastopol de Lille le 18 décembre 2026"
-    },
-    {
-      "title": "La Terre est bleue comme une orange",
-      "date": "ven. 18 décembre 2026 · 20 h 30",
-      "place": "L'Hybride",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/la-culture-en-continu/events/87575149_la-terre-est-bleue-comme-une-orange",
-      "source": "Ville de Lille",
-      "age": "Âge indiqué : 11–99 ans",
-      "description": "Un programme de 8 courts métrages pour explorer notre planète !"
-    },
-    {
-      "title": "Le Jardin d'Automne 2026",
-      "date": "ven. 18 décembre 2026 · 22 h 00",
-      "place": "Le Grand Sud",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/ville-de-lille/events/14656519_le-jardin-dautomne-2026",
-      "source": "Ville de Lille",
-      "age": "Âge indiqué : 18–99 ans",
-      "description": "DEUX STYLES, DEUX NUITS, UNE ÉNERGIE"
-    },
-    {
-      "title": "Kilikili de Noël",
-      "date": "sam. 19 décembre 2026 · 16 h 30",
-      "place": "Médiathèque de Lille-Sud",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/bml/events/41234798_kilikili-de-noel",
-      "source": "Bibliothèque municipale de Lille",
-      "age": "Âge indiqué : 4–6 ans",
-      "description": "Noël, c'est presque demain.....Rien de tel que de venir écouter des histoires pour se mettre dans l'ambiance.  À venir savourer en famille !"
+      "description": "Le samedi 19 décembre sur le Marché de Flers Bourg venez profiter des animations de Noël !"
     },
     {
       "title": "Concert de Noël",
@@ -121,17 +22,6 @@
       "source": "Vieux-Lille",
       "age": "Âge conseillé à vérifier",
       "description": "Concert de Noël du Chœur Régional Hauts-de-France 🎄✨"
-    },
-    {
-      "title": "Les french Twins",
-      "date": "dim. 20 décembre 2026 · 18 h 00",
-      "place": "Casino Barrière de Lille",
-      "town": "Lille",
-      "kind": "baby",
-      "url": "https://openagenda.com/theatre-barriere-de-lille/events/76567693_les-french-twins-5839206",
-      "source": "Théâtre Barrière de Lille",
-      "age": "Âge indiqué : 0–99 ans",
-      "description": "Les French Twins : la magie 3.0 comme vous ne l’avez jamais vue !"
     },
     {
       "title": "Match d'Impro",
@@ -167,72 +57,6 @@
       "description": "K-Pop Forever : le phénomène mondial débarque en live sur scène !"
     },
     {
-      "title": "Atelier - Crée ton portrait de dino !",
-      "date": "mer. 23 décembre 2026 · 15 h 00",
-      "place": "Médiathèque Saint-Maurice Pellevoisin",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/mhn/events/97342696_atelier-cree-ton-portrait-de-dino-7665611",
-      "source": "Bibliothèque municipale de Lille",
-      "age": "Âge indiqué : 4–6 ans",
-      "description": "Viens expérimenter les encres de couleurs en créant le portrait du Mégalosaure !"
-    },
-    {
-      "title": "Les petits labos - Joue avec les couleurs !",
-      "date": "mar. 29 décembre 2026 · 15 h 00",
-      "place": "médiathèque Lille-Moulins",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/mhn/events/41990650_les-petits-labos-joue-avec-les-couleurs-5816055",
-      "source": "Bibliothèque municipale de Lille",
-      "age": "Âge indiqué : 7–99 ans",
-      "description": "Viens découvrir les couleurs avec les petits labos du Musée !"
-    },
-    {
-      "title": "Moodboard : imaginez 2027 !",
-      "date": "mer. 6 janvier 2027 · 15 h 00",
-      "place": "médiathèque Lille-Moulins",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/bml/events/4831327_moodboard-imaginez-2027",
-      "source": "Bibliothèque municipale de Lille",
-      "age": "Âge indiqué : 12–99 ans",
-      "description": "Un atelier pour projeter son année !"
-    },
-    {
-      "title": "Atelier \"Podcast\" chronique littéraire",
-      "date": "sam. 9 janvier 2027 · 10 h 30",
-      "place": "Médiathèque de Saint-Maurice Pellevoisin",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/bml/events/31147301_atelier-podcast-chronique-litteraire",
-      "source": "Bibliothèque municipale de Lille",
-      "age": "Âge indiqué : 18–99 ans",
-      "description": "La médiathèque propose des ateliers pour apprendre à enregistrer ses critiques littéraires"
-    },
-    {
-      "title": "Speed Booking spécial coup de cœur",
-      "date": "sam. 9 janvier 2027 · 11 h 00",
-      "place": "Médiathèque Vieux-Lille",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/bml/events/40683277_speed-booking-special-coup-de-coeur",
-      "source": "Bibliothèque municipale de Lille",
-      "age": "Âge indiqué : 15–99 ans",
-      "description": "Un rendez-vous pour découvrir vos bibliothécaires"
-    },
-    {
-      "title": "Monsieur Chasse",
-      "date": "dim. 10 janvier 2027 · 16 h 00",
-      "place": "Casino Barrière de Lille",
-      "town": "Lille",
-      "kind": "baby",
-      "url": "https://openagenda.com/theatre-barriere-de-lille/events/11660497_monsieur-chasse-5718873",
-      "source": "Théâtre Barrière de Lille",
-      "age": "Âge indiqué : 0–99 ans",
-      "description": "C'est bien à une partie de chasse, dans tous les sens du terme, que nous convie Feydeau dans ce vaudeville décapant."
-    },
-    {
       "title": "Encre chimérique !",
       "date": "mar. 12 janvier 2027 · 18 h 15",
       "place": "Musée de l'Hospice Comtesse",
@@ -242,17 +66,6 @@
       "source": "Vieux-Lille",
       "age": "Âge indiqué : 16–99 ans",
       "description": "Stage Adultes - session d'automne"
-    },
-    {
-      "title": "Atelier La forêt de papier",
-      "date": "mer. 13 janvier 2027 · 15 h 30",
-      "place": "Médiathèque de Fives",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/bml/events/71118623_atelier-la-foret-de-papier",
-      "source": "Bibliothèque municipale de Lille",
-      "age": "Âge indiqué : 5–8 ans",
-      "description": "Atelier créatif avec Elise Peyrache, autrice-illustratrice jeunesse"
     },
     {
       "title": "Cérémonie des vœux de Lille-Moulins",
@@ -299,17 +112,6 @@
       "description": "Club de lecture des 8-12 ans"
     },
     {
-      "title": "Felice Beato, pionnier de la photographie au Japon",
-      "date": "sam. 16 janvier 2027 · 15 h 00",
-      "place": "Médiathèque Jean-Lévy - Lille",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/bml/events/6639707_felice-beato-pionnier-de-la-photographie-au-japon-4355396",
-      "source": "Bibliothèque municipale de Lille",
-      "age": "Âge indiqué : 18–99 ans",
-      "description": "Une conférence autour de la photographie"
-    },
-    {
       "title": "Chambre à Part",
       "date": "dim. 17 janvier 2027 · 11 h 00",
       "place": "Auditorium du Conservatoire de Lille",
@@ -319,28 +121,6 @@
       "source": "Vieux-Lille",
       "age": "Âge conseillé à vérifier",
       "description": "Mythes et visions"
-    },
-    {
-      "title": "Kamel le magicien",
-      "date": "dim. 17 janvier 2027 · 17 h 00",
-      "place": "Casino Barrière de Lille",
-      "town": "Lille",
-      "kind": "baby",
-      "url": "https://openagenda.com/theatre-barriere-de-lille/events/13588262_kamel-le-magicien-2506473",
-      "source": "Théâtre Barrière de Lille",
-      "age": "Âge indiqué : 0–99 ans",
-      "description": "Kamel le Magicien est l’une des figures emblématiques de la magie moderne en France."
-    },
-    {
-      "title": "Exposition interactive par Élise Peyrache",
-      "date": "mar. 19 janvier 2027 · 14 h 00",
-      "place": "médiathèque Lille-Moulins",
-      "town": "Lille",
-      "kind": "baby",
-      "url": "https://openagenda.com/bml/events/5892334_exposition-interactive-par-elise-peyrache",
-      "source": "Bibliothèque municipale de Lille",
-      "age": "Âge indiqué : 3–99 ans",
-      "description": "Dans le cadre de sa résidence à Lille en 2026, elle invite les enfants et leurs familles à découvrir son univers à travers une exposition interactive et des ateliers créatifs en médiathèque."
     },
     {
       "title": "Concert de l'Orchestre Robert Lannoy",
@@ -363,28 +143,6 @@
       "source": "Le Colisée Théâtre de Roubaix",
       "age": "Âge conseillé à vérifier",
       "description": "Après son passage remarqué avec A Simple Space en 2024, la compagnie australienne de cirque contemporain Gravity & Other Myths revient au Colisée."
-    },
-    {
-      "title": "La médiathèque de Moulins fait sa braderie !",
-      "date": "mer. 20 janvier 2027 · 14 h 00",
-      "place": "médiathèque Lille-Moulins",
-      "town": "Lille",
-      "kind": "baby",
-      "url": "https://openagenda.com/bml/events/7626828_la-mediatheque-de-moulins-fait-sa-braderie",
-      "source": "Bibliothèque municipale de Lille",
-      "age": "Âge indiqué : 0–99 ans",
-      "description": "Nuits de la lecture 2027"
-    },
-    {
-      "title": "Atelier La maison des abeilles",
-      "date": "mer. 20 janvier 2027 · 15 h 30",
-      "place": "médiathèque Lille-Moulins",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/bml/events/10540047_atelier-ruche-623266",
-      "source": "Bibliothèque municipale de Lille",
-      "age": "Âge indiqué : 7–10 ans",
-      "description": "Atelier créatif avec Elise Peyrache, autrice-illustratrice jeunesse"
     },
     {
       "title": "Concert des chœurs Voc'à Lille et Atout Chœur",
@@ -431,39 +189,6 @@
       "description": "Chœurs d'enfants et adolescents"
     },
     {
-      "title": "Chilly Gonzales et La Rumeur",
-      "date": "jeu. 21 janvier 2027 · 20 h 00",
-      "place": "Casino Barrière de Lille",
-      "town": "Lille",
-      "kind": "baby",
-      "url": "https://openagenda.com/theatre-barriere-de-lille/events/80798865_chilly-gonzales-et-la-rumeur",
-      "source": "Théâtre Barrière de Lille",
-      "age": "Âge indiqué : 0–99 ans",
-      "description": "Chilly Gonzales et La Rumeur associent leurs univers pour une création inédite."
-    },
-    {
-      "title": "Lire à dos de dragon",
-      "date": "ven. 22 janvier 2027 · 14 h 00",
-      "place": "Médiathèque de Lille-Sud",
-      "town": "Lille",
-      "kind": "baby",
-      "url": "https://openagenda.com/bml/events/39668625_lire-a-dos-de-dragon",
-      "source": "Bibliothèque municipale de Lille",
-      "age": "Âge indiqué : 3–99 ans",
-      "description": "Une exposition d'Anna Griot"
-    },
-    {
-      "title": "Spectacle \"Les dessous de la littérature jeunesse\"",
-      "date": "ven. 22 janvier 2027 · 18 h 00",
-      "place": "Médiathèque Vieux-Lille",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/bml/events/19774554_spectacle-les-dessous-de-la-litterature-jeunesse",
-      "source": "Bibliothèque municipale de Lille",
-      "age": "Âge indiqué : 18–99 ans",
-      "description": "Nuits de la lecture 2027"
-    },
-    {
       "title": "Projets de création",
       "date": "ven. 22 janvier 2027 · 19 h 00",
       "place": "Maison Folie Moulins",
@@ -497,39 +222,6 @@
       "description": "Atelier Théâtre"
     },
     {
-      "title": "Atelier d'écriture \"Invente un héros d'enfance\"",
-      "date": "sam. 23 janvier 2027 · 10 h 30",
-      "place": "Médiathèque Vieux-Lille",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/bml/events/88620604_atelier-decriture-invente-un-heros-denfance",
-      "source": "Bibliothèque municipale de Lille",
-      "age": "Âge indiqué : 15–99 ans",
-      "description": "Nuits de la lecture 2027"
-    },
-    {
-      "title": "Paysage exploratoire",
-      "date": "sam. 23 janvier 2027 · 10 h 30",
-      "place": "Médiathèque des Bois-Blancs",
-      "town": "Lille",
-      "kind": "baby",
-      "url": "https://openagenda.com/bml/events/34992047_paysage-exploratoire-6098884",
-      "source": "Bibliothèque municipale de Lille",
-      "age": "Âge indiqué : 1–3 ans",
-      "description": "Nuits de la lecture 2027"
-    },
-    {
-      "title": "Kilikili et plus : les arts en histoires",
-      "date": "sam. 23 janvier 2027 · 14 h 30",
-      "place": "Médiathèque de Lille-Sud",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/bml/events/48926745_kilikili-et-plus-les-arts-en-histoires-2863504",
-      "source": "Bibliothèque municipale de Lille",
-      "age": "Âge indiqué : 6–99 ans",
-      "description": "Les cabanes et autres tentes et tipis permettent aux enfant de s'isoler, de créer une cachette secrète ou un véritable coin de lecture à soi !"
-    },
-    {
       "title": "Projets de création",
       "date": "sam. 23 janvier 2027 · 15 h 00",
       "place": "Maison Folie Moulins",
@@ -539,83 +231,6 @@
       "source": "Vieux-Lille",
       "age": "Âge conseillé à vérifier",
       "description": "Théâtre"
-    },
-    {
-      "title": "Lire et dire la poésie",
-      "date": "sam. 23 janvier 2027 · 15 h 00",
-      "place": "médiathèque Lille-Moulins",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/bml/events/30449185_lire-et-dire-la-poesie",
-      "source": "Bibliothèque municipale de Lille",
-      "age": "Âge indiqué : 6–99 ans",
-      "description": "Nuits de la lecture 2027"
-    },
-    {
-      "title": "Dessine tes peurs",
-      "date": "sam. 23 janvier 2027 · 15 h 00",
-      "place": "Médiathèque des Bois-Blancs",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/bml/events/57529300_dessine-tes-peurs",
-      "source": "Bibliothèque municipale de Lille",
-      "age": "Âge indiqué : 7–10 ans",
-      "description": "Nuits de la lecture 2027"
-    },
-    {
-      "title": "Contes pour enfants présenté par le griot \"Shabaaz Mystik\"",
-      "date": "sam. 23 janvier 2027 · 15 h 30",
-      "place": "Médiathèque de Saint-Maurice Pellevoisin",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/bml/events/1567089_contes-pour-enfants-presente-par-le-griot-shabaaz-mystik",
-      "source": "Bibliothèque municipale de Lille",
-      "age": "Âge indiqué : 7–99 ans",
-      "description": "Nuits de la lecture 2027"
-    },
-    {
-      "title": "Escape Game \"Tous contre Cornebidouille\"",
-      "date": "sam. 23 janvier 2027 · 15 h 30",
-      "place": "médiathèque Lille-Moulins",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/bml/events/38498446_escape-game-tous-contre-cornebidouille-3962324",
-      "source": "Bibliothèque municipale de Lille",
-      "age": "Âge indiqué : 4–6 ans",
-      "description": "Nuits de la lecture 2027"
-    },
-    {
-      "title": "\"Respirez (douze fois)\" : lecture musicale",
-      "date": "sam. 23 janvier 2027 · 16 h 00",
-      "place": "Médiathèque des Bois-Blancs",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/bml/events/53992953_respirez-douze-fois-lecture-musicale",
-      "source": "Bibliothèque municipale de Lille",
-      "age": "Âge indiqué : 7–10 ans",
-      "description": "Nuits de la lecture 2027"
-    },
-    {
-      "title": "\"Petits bouts\" par Culture et Liberté",
-      "date": "sam. 23 janvier 2027 · 17 h 00",
-      "place": "Médiathèque de Fives",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/bml/events/55030648_petits-bouts-par-culture-et-liberte",
-      "source": "Bibliothèque municipale de Lille",
-      "age": "Âge indiqué : 4–99 ans",
-      "description": "Nuits de la lecture 2027"
-    },
-    {
-      "title": "Corail Rouge, danse et conte",
-      "date": "sam. 23 janvier 2027 · 18 h 00",
-      "place": "Médiathèque Jean-Lévy - Lille",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/bml/events/54261688_corail-rouge-danse-et-conte",
-      "source": "Bibliothèque municipale de Lille",
-      "age": "Âge indiqué : 4–99 ans",
-      "description": "Nuits de la lecture 2027"
     },
     {
       "title": "Natasha St-Pier",
@@ -684,28 +299,6 @@
       "description": "Le Brussels Junior Ballet revisite Casse-Noisette avec modernité, transformant ce conte intemporel en un véritable rite de passage à l’âge adulte."
     },
     {
-      "title": "Kili...et + : une lecture suivie d'un atelier créatif",
-      "date": "sam. 30 janvier 2027 · 15 h 30",
-      "place": "Médiathèque Lille Wazemmes",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/bml/events/15666663_kiliet-une-lecture-suivie-dun-atelier-creatif-8218612",
-      "source": "Bibliothèque municipale de Lille",
-      "age": "Âge indiqué : 4–9 ans",
-      "description": "Une séance de lecture à voix haute sur une thématique, pour initier au plaisir de lire, suivie d’un atelier créatif."
-    },
-    {
-      "title": "Jean Smilowski et le cinéma",
-      "date": "mar. 2 février 2027 · 14 h 00",
-      "place": "Médiathèque Vieux-Lille",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/bml/events/96411512_jean-smilowski-et-le-cinema",
-      "source": "Bibliothèque municipale de Lille",
-      "age": "Âge conseillé à vérifier",
-      "description": "Une exposition sur l'art brut"
-    },
-    {
       "title": "Potiche",
       "date": "mer. 3 février 2027 · 20 h 00",
       "place": "Le Colisée",
@@ -717,17 +310,6 @@
       "description": "Ce grand classique du théâtre de boulevard, popularisé au cinéma par François Ozon, fait son retour sur les planches avec un esprit résolument contemporain."
     },
     {
-      "title": "Conférence sur Jean Smilowski",
-      "date": "ven. 5 février 2027 · 18 h 00",
-      "place": "Médiathèque Vieux-Lille",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/bml/events/81887900_conference-sur-jean-smilowski",
-      "source": "Bibliothèque municipale de Lille",
-      "age": "Âge indiqué : 15–99 ans",
-      "description": "L'association La Poterne présentera Jean Smilowski, artiste singulier qui a vécu 40 ans dans une cabane construite dans les anciens jardins ouvriers de la plaine de la Poterne, dans le Vieux-Lille"
-    },
-    {
       "title": "Inconstance",
       "date": "ven. 5 février 2027 · 20 h 00",
       "place": "Le Colisée",
@@ -737,17 +319,6 @@
       "source": "Le Colisée Théâtre de Roubaix",
       "age": "Âge conseillé à vérifier",
       "description": "Après des succès comme Pot-Pourri, Constance revient avec un seule-en-scène où son humour incisif et trash côtoie une vulnérabilité inédite et bouleversante."
-    },
-    {
-      "title": "« À voix haute » – atelier théâtre par le Conservatoire de Lille",
-      "date": "sam. 6 février 2027 · 14 h 00",
-      "place": "médiathèque Lille-Moulins",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/bml/events/49830440_a-voix-haute-atelier-theatre-par-le-conservatoire-de-lille",
-      "source": "Bibliothèque municipale de Lille",
-      "age": "Âge indiqué : 10–99 ans",
-      "description": "Atelier ouvert « À voix haute » – atelier théâtre"
     },
     {
       "title": "Lire à Voix haute",
@@ -794,28 +365,6 @@
       "description": "Le célèbre chorégraphe Hofesh Shechter confie cette création fiévreuse aux jeunes talents de 18 à 25 ans de son programme de développement professionnel, Shechter II."
     },
     {
-      "title": "Atelier dessin de chimères",
-      "date": "mer. 10 février 2027 · 15 h 00",
-      "place": "Médiathèque de Lille-Sud",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/bml/events/16529491_atelier-dessin-de-chimeres",
-      "source": "Bibliothèque municipale de Lille",
-      "age": "Âge indiqué : 5–8 ans",
-      "description": "Venez composer et dessiner vos propres chimères !"
-    },
-    {
-      "title": "Atelier La maison des abeilles",
-      "date": "mer. 10 février 2027 · 15 h 30",
-      "place": "Médiathèque Vieux-Lille",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/bml/events/63097632_atelier-la-maison-des-abeilles-6748418",
-      "source": "Bibliothèque municipale de Lille",
-      "age": "Âge indiqué : 6–10 ans",
-      "description": "Atelier créatif avec Elise Peyrache, autrice-illustratrice jeunesse"
-    },
-    {
       "title": "200 Voix pour Goldman",
       "date": "jeu. 11 février 2027 · 20 h 00",
       "place": "Le Colisée",
@@ -825,39 +374,6 @@
       "source": "Le Colisée Théâtre de Roubaix",
       "age": "Âge conseillé à vérifier",
       "description": "Plongez dans l’univers musical de Jean-Jacques Goldman ! Ses plus grandes chansons sont revisitées avec puissance par Florent Gallo et un chœur de 200 choristes amateurs."
-    },
-    {
-      "title": "Kilikili et plus : les arts en histoires",
-      "date": "sam. 13 février 2027 · 14 h 30",
-      "place": "Médiathèque Jean-Lévy - Lille",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/bml/events/47460043_kilikili-et-plus-les-arts-en-histoires",
-      "source": "Bibliothèque municipale de Lille",
-      "age": "Âge indiqué : 6–99 ans",
-      "description": "Les cabanes et autres tentes et tipis permettent aux enfant de s'isoler, de créer une cachette secrète ou un véritable coin de lecture à soi !"
-    },
-    {
-      "title": "Atelier caviardage brodé",
-      "date": "sam. 13 février 2027 · 15 h 30",
-      "place": "Médiathèque Vieux-Lille",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/bml/events/13342509_atelier-caviardage-brode",
-      "source": "Bibliothèque municipale de Lille",
-      "age": "Âge indiqué : 12–99 ans",
-      "description": "Un moment poétique à la médiathèque"
-    },
-    {
-      "title": "Atelier \"Forêt de papier\"",
-      "date": "sam. 13 février 2027 · 15 h 30",
-      "place": "Médiathèque de Saint-Maurice Pellevoisin",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/bml/events/31557730_atelier-foret-de-papier",
-      "source": "Bibliothèque municipale de Lille",
-      "age": "Âge indiqué : 7–10 ans",
-      "description": "Atelier créatif avec Elise Peyrache, autrice-illustratrice jeunesse"
     },
     {
       "title": "Toute la tendresse de mon cœur",
@@ -891,28 +407,6 @@
       "source": "Le Colisée Théâtre de Roubaix",
       "age": "Âge conseillé à vérifier",
       "description": "En 1972, le retentissant procès de Bobigny s'apprête à ébranler la France. Une jeune femme comparaît pour avoir avorté. À ses côtés, mères et complices font face à la justice."
-    },
-    {
-      "title": "Atelier \"Les Cabanes\"",
-      "date": "mer. 17 février 2027 · 15 h 00",
-      "place": "Médiathèque des Bois-Blancs",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/bml/events/92927302_atelier-les-cabanes",
-      "source": "Bibliothèque municipale de Lille",
-      "age": "Âge indiqué : 7–10 ans",
-      "description": "Atelier créatif avec Elise Peyrache, autrice-illustratrice jeunesse"
-    },
-    {
-      "title": "\"La maison des contes\"",
-      "date": "mer. 17 février 2027 · 15 h 30",
-      "place": "Médiathèque de Saint-Maurice Pellevoisin",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/bml/events/45661727_la-maison-des-contes",
-      "source": "Bibliothèque municipale de Lille",
-      "age": "Âge indiqué : 7–10 ans",
-      "description": "Un atelier pour créé une maison féérique"
     },
     {
       "title": "Jam Session",
@@ -959,39 +453,6 @@
       "description": "Junior Ballet, #14"
     },
     {
-      "title": "\" Il était une fois...Dans la cabane\"",
-      "date": "sam. 20 février 2027 · 15 h 30",
-      "place": "Médiathèque de Saint-Maurice Pellevoisin",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/bml/events/82054086_il-etait-une-foisdans-la-cabane",
-      "source": "Bibliothèque municipale de Lille",
-      "age": "Âge indiqué : 4–6 ans",
-      "description": "Une lecture féérique"
-    },
-    {
-      "title": "La (trop) bonne éducation de Monsieur Loup",
-      "date": "sam. 20 février 2027 · 16 h 00",
-      "place": "Médiathèque de Lille-Sud",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/bml/events/91996560_la-trop-bonne-education-de-monsieur-loup",
-      "source": "Bibliothèque municipale de Lille",
-      "age": "Âge indiqué : 4–7 ans",
-      "description": "Rien ne va plus dans la forêt, le jeune loup est tellement bien élevé qu’il en oublie de…. se restaurer !"
-    },
-    {
-      "title": "\" Il était une fois...Dans la cabane\"",
-      "date": "sam. 20 février 2027 · 16 h 30",
-      "place": "Médiathèque de Saint-Maurice Pellevoisin",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/bml/events/34924648_il-etait-une-foisdans-la-cabane-9187132",
-      "source": "Bibliothèque municipale de Lille",
-      "age": "Âge indiqué : 7–10 ans",
-      "description": "Une lecture féérique"
-    },
-    {
       "title": "Chambre à part",
       "date": "dim. 21 février 2027 · 11 h 00",
       "place": "Auditorium du Conservatoire de Lille",
@@ -1003,83 +464,6 @@
       "description": "Le clavecin du roi"
     },
     {
-      "title": "Jeux de société autour de l’accessibilité",
-      "date": "mar. 23 février 2027 · 14 h 00",
-      "place": "médiathèque Lille-Moulins",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/bml/events/7632289_jeux-de-societe-autour-de-laccessibilite",
-      "source": "Bibliothèque municipale de Lille",
-      "age": "Âge indiqué : 6–99 ans",
-      "description": "Des jeux de société à la médiathèque !"
-    },
-    {
-      "title": "Atelier livre fleur - Les poétesses",
-      "date": "sam. 6 mars 2027 · 10 h 30",
-      "place": "Médiathèque Vieux-Lille",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/bml/events/70557568_atelier-livre-fleur-les-poetesses",
-      "source": "Bibliothèque municipale de Lille",
-      "age": "Âge indiqué : 15–99 ans",
-      "description": "Un atelier pour fabriquer votre recueil"
-    },
-    {
-      "title": "\"Craquage !\" par Le Collectif des Baltringues",
-      "date": "sam. 6 mars 2027 · 16 h 00",
-      "place": "Médiathèque des Bois-Blancs",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/bml/events/7478749_craquage-par-le-collectif-des-baltringues-3917657",
-      "source": "Bibliothèque municipale de Lille",
-      "age": "Âge indiqué : 16–99 ans",
-      "description": "Un spectacle entre humour et émotion, suivi d’un temps d’échange avec l’équipe artistique."
-    },
-    {
-      "title": "Exposition interactive par Élise Peyrache",
-      "date": "mer. 10 mars 2027 · 10 h 00",
-      "place": "Médiathèque de Lille-Sud",
-      "town": "Lille",
-      "kind": "baby",
-      "url": "https://openagenda.com/bml/events/72728592_exposition-interactive-par-elise-peyrache-6851065",
-      "source": "Bibliothèque municipale de Lille",
-      "age": "Âge indiqué : 3–99 ans",
-      "description": "Dans le cadre de sa résidence à Lille en 2026, elle invite les enfants et leurs familles à découvrir son univers à travers une exposition interactive et des ateliers créatifs en médiathèque."
-    },
-    {
-      "title": "Atelier livre fleur - poésie jeunesse",
-      "date": "mer. 10 mars 2027 · 10 h 00",
-      "place": "Médiathèque Vieux-Lille",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/bml/events/80558960_atelier-livre-fleur-poesie-jeunesse",
-      "source": "Bibliothèque municipale de Lille",
-      "age": "Âge indiqué : 4–7 ans",
-      "description": "Un atelier pour fabriquer votre recueil"
-    },
-    {
-      "title": "Atelier Cabane dans l'arbre",
-      "date": "mer. 10 mars 2027 · 15 h 30",
-      "place": "Médiathèque de Lille-Sud",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/bml/events/99080657_atelier-cabane-dans-larbre",
-      "source": "Bibliothèque municipale de Lille",
-      "age": "Âge indiqué : 5–8 ans",
-      "description": "Atelier créatif avec Elise Peyrache, autrice-illustratrice jeunesse"
-    },
-    {
-      "title": "Kilikili et plus : les arts en histoires",
-      "date": "sam. 13 mars 2027 · 14 h 30",
-      "place": "Médiathèque de Fives",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/bml/events/70765600_kilikili-et-plus-les-arts-en-histoires-5769222",
-      "source": "Bibliothèque municipale de Lille",
-      "age": "Âge indiqué : 6–99 ans",
-      "description": "Les cabanes et autres tentes et tipis permettent aux enfant de s'isoler, de créer une cachette secrète ou un véritable coin de lecture à soi !"
-    },
-    {
       "title": "Gang des dévoreurs",
       "date": "sam. 13 mars 2027 · 15 h 00",
       "place": "Médiathèque La Corderie",
@@ -1089,61 +473,6 @@
       "source": "La Corderie",
       "age": "Âge indiqué : 8–12 ans",
       "description": "Club de lecture des 8-12 ans"
-    },
-    {
-      "title": "Atelier La maison des abeilles",
-      "date": "sam. 13 mars 2027 · 15 h 30",
-      "place": "Médiathèque Lille Wazemmes",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/bml/events/880105_atelier-la-maison-des-abeilles",
-      "source": "Bibliothèque municipale de Lille",
-      "age": "Âge indiqué : 5–8 ans",
-      "description": "Atelier créatif avec Elise Peyrache, autrice-illustratrice jeunesse"
-    },
-    {
-      "title": "Tapis nature",
-      "date": "sam. 13 mars 2027 · 15 h 30",
-      "place": "médiathèque Lille-Moulins",
-      "town": "Lille",
-      "kind": "baby",
-      "url": "https://openagenda.com/bml/events/72800412_tapis-nature",
-      "source": "Bibliothèque municipale de Lille",
-      "age": "Âge indiqué : 3–6 ans",
-      "description": "Des histoires pour fêter le printemps"
-    },
-    {
-      "title": "Soirée jeux sur le thème des séries TV",
-      "date": "sam. 13 mars 2027 · 18 h 15",
-      "place": "Médiathèque de Saint-Maurice Pellevoisin",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/bml/events/32266222_soiree-jeux-sur-le-theme-des-series-tv",
-      "source": "Bibliothèque municipale de Lille",
-      "age": "Âge indiqué : 18–99 ans",
-      "description": "Soirée à l'occasion du Festival Série Mania"
-    },
-    {
-      "title": "Paysage Exploratoire : l'univers d'Élise Peyrache",
-      "date": "mer. 17 mars 2027 · 10 h 30",
-      "place": "Médiathèque Lille Wazemmes",
-      "town": "Lille",
-      "kind": "baby",
-      "url": "https://openagenda.com/bml/events/78516665_paysage-exploratoire-lunivers-delise-peyrache",
-      "source": "Bibliothèque municipale de Lille",
-      "age": "Âge indiqué : 0–3 ans",
-      "description": "Un temps de découverte pour les petits"
-    },
-    {
-      "title": "Où est passée Gligli ?",
-      "date": "mer. 17 mars 2027 · 15 h 00",
-      "place": "médiathèque Lille-Moulins",
-      "town": "Lille",
-      "kind": "baby",
-      "url": "https://openagenda.com/bml/events/67198476_ou-est-passee-gligli",
-      "source": "Bibliothèque municipale de Lille",
-      "age": "Âge indiqué : 3–6 ans",
-      "description": "Le périple de l’hirondelle en chansons par Zina Medjkoune de l'association Lyrica"
     },
     {
       "title": "Jam Session",
@@ -1163,7 +492,7 @@
       "town": "Lille",
       "kind": "baby",
       "url": "https://openagenda.com/bml/events/80138285_eveil-musical-par-afriskaspora-9844418",
-      "source": "Bibliothèque municipale de Lille",
+      "source": "Lille-Moulins",
       "age": "Âge indiqué : 3–6 ans",
       "description": "Atelier autour des instruments du monde pour les petits (3-6 ans)"
     },
@@ -1174,7 +503,7 @@
       "town": "Lille",
       "kind": "culture",
       "url": "https://openagenda.com/bml/events/54587927_musique-des-mots-poemes-parles-poemes-chantes",
-      "source": "Bibliothèque municipale de Lille",
+      "source": "Lille-Moulins",
       "age": "Âge indiqué : 10–99 ans",
       "description": "Une lecture du Plan Musique"
     },
@@ -1185,53 +514,9 @@
       "town": "Lille",
       "kind": "culture",
       "url": "https://openagenda.com/bml/events/40827295_battements-poetiques-7174310",
-      "source": "Bibliothèque municipale de Lille",
+      "source": "Lille-Moulins",
       "age": "Âge indiqué : 10–99 ans",
       "description": "Une restitution artistique des élèves du Conservatoire"
-    },
-    {
-      "title": "Sensible",
-      "date": "mer. 31 mars 2027 · 11 h 15",
-      "place": "Médiathèque des Bois-Blancs",
-      "town": "Lille",
-      "kind": "baby",
-      "url": "https://openagenda.com/bml/events/68108677_sensible-4858334",
-      "source": "Bibliothèque municipale de Lille",
-      "age": "Âge indiqué : 2–7 ans",
-      "description": "Une lecture autour du spectacle"
-    },
-    {
-      "title": "Soirée Quiz",
-      "date": "sam. 3 avril 2027 · 18 h 00",
-      "place": "Médiathèque de Saint-Maurice Pellevoisin",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/bml/events/56284537_soiree-quizz-4840257",
-      "source": "Bibliothèque municipale de Lille",
-      "age": "Âge indiqué : 18–99 ans",
-      "description": "Soirée Quiz spéciale fans de Queen !"
-    },
-    {
-      "title": "Kilikili et plus : les arts en histoires",
-      "date": "sam. 10 avril 2027 · 14 h 30",
-      "place": "Médiathèque Lille Wazemmes",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/bml/events/89475692_kilikili-et-plus-les-arts-en-histoires-3815907",
-      "source": "Bibliothèque municipale de Lille",
-      "age": "Âge indiqué : 6–99 ans",
-      "description": "Les cabanes et autres tentes et tipis permettent aux enfant de s'isoler, de créer une cachette secrète ou un véritable coin de lecture à soi !"
-    },
-    {
-      "title": "Exposition interactive par Élise Peyrache",
-      "date": "lun. 12 avril 2027 · 14 h 00",
-      "place": "Médiathèque Jean-Lévy - Lille",
-      "town": "Lille",
-      "kind": "baby",
-      "url": "https://openagenda.com/bml/events/31377314_exposition-interactive-par-elise-peyrache-9395065",
-      "source": "Bibliothèque municipale de Lille",
-      "age": "Âge indiqué : 3–99 ans",
-      "description": "Dans le cadre de sa résidence à Lille en 2026, elle invite les enfants et leurs familles à découvrir son univers à travers une exposition interactive et des ateliers créatifs en médiathèque."
     },
     {
       "title": "Jam Session",
@@ -1245,17 +530,6 @@
       "description": "Les jam sessions du Conservatoire sont de retour à la malterie !"
     },
     {
-      "title": "Voyage illustré à travers l'univers d'un auteur illustrateur jeunesse Edouard Manceau",
-      "date": "mer. 21 avril 2027 · 15 h 30",
-      "place": "médiathèque Lille-Moulins",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/bml/events/28891559_voyage-illustre-a-travers-lunivers-dun-auteur-illustrateur-jeunesse-edouard-manceau",
-      "source": "Bibliothèque municipale de Lille",
-      "age": "Âge indiqué : 4–6 ans",
-      "description": "Kili...et +, une histoire et un atelier créatif"
-    },
-    {
       "title": "Jam Session",
       "date": "mer. 12 mai 2027 · 20 h 30",
       "place": "La malterie",
@@ -1265,17 +539,6 @@
       "source": "Vieux-Lille",
       "age": "Âge conseillé à vérifier",
       "description": "Les jam sessions du Conservatoire sont de retour à la malterie !"
-    },
-    {
-      "title": "Kilikili et plus : les arts en histoires",
-      "date": "sam. 22 mai 2027 · 14 h 30",
-      "place": "Médiathèque des Bois-Blancs",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/bml/events/84403065_kilikili-et-plus-les-arts-en-histoires-124779",
-      "source": "Bibliothèque municipale de Lille",
-      "age": "Âge indiqué : 6–99 ans",
-      "description": "Les cabanes et autres tentes et tipis permettent aux enfant de s'isoler, de créer une cachette secrète ou un véritable coin de lecture à soi !"
     }
   ]
 }
