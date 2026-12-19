@@ -1,16 +1,137 @@
 {
-  "updatedAt": "2026-12-18T21:13:51.980875+00:00",
+  "updatedAt": "2026-12-19T10:51:13.099138+00:00",
   "events": [
     {
-      "title": "Animations de Noël, Marché Flers Bourg - Samedi 19 décembre",
-      "date": "sam. 19 décembre 2026 · 09 h 00",
-      "place": "Marché de Flers-Bourg",
+      "title": "Atelier - Confection de kits d’observation des oiseaux",
+      "date": "sam. 19 décembre 2026 · 14 h 00",
+      "place": "Château de Flers",
       "town": "Villeneuve-d'Ascq",
       "kind": "culture",
-      "url": "https://openagenda.com/ville-de-villeneuve-dascq/events/29347426_animations-de-noel-marche-flers-bourg-samedi-19-decembre",
+      "url": "https://openagenda.com/ateliers-du-developpement-durable/events/22945182_atelier-confection-de-kits-dobservation-des-oiseaux-9512787",
       "source": "Métropole Européenne de Lille",
       "age": "Âge conseillé à vérifier",
-      "description": "Le samedi 19 décembre sur le Marché de Flers Bourg venez profiter des animations de Noël !"
+      "description": "Venez confectionner votre kit d'observation des oiseaux le samedi 19 décembre au Château de Flers. Trois horaires possibles : 14h, 15h, 16h."
+    },
+    {
+      "title": "Atelier vitrail d'hiver",
+      "date": "sam. 19 décembre 2026 · 14 h 00",
+      "place": "Médiathèque Till L'Espiègle",
+      "town": "Villeneuve-d'Ascq",
+      "kind": "culture",
+      "url": "https://openagenda.com/mediatheque-de-villeneuve-dascq/events/34497740_atelier-vitrail-dhiver",
+      "source": "Le réseau des bibliothèques et médiathèques de la MEL",
+      "age": "Âge indiqué : 6–99 ans",
+      "description": "Rendez-vous le samedi 19 décembre de 14h à 17h à la médiathèque pour un atelier créatif !"
+    },
+    {
+      "title": "Petite lumière, grande villa",
+      "date": "sam. 19 décembre 2026 · 14 h 30",
+      "place": "Villa Cavrois",
+      "town": "Croix",
+      "kind": "culture",
+      "url": "https://openagenda.com/villa-cavrois/events/54918287_petite-lumiere-grande-villa",
+      "source": "Wattrelos Tourisme",
+      "age": "Âge conseillé à vérifier",
+      "description": "Contes et histoires - Atelier photophore"
+    },
+    {
+      "title": "La langue arabe en Europe | Tarek Abouelgamal",
+      "date": "sam. 19 décembre 2026 · 15 h 00",
+      "place": "Institut du monde arabe-Tourcoing",
+      "town": "Tourcoing",
+      "kind": "culture",
+      "url": "https://openagenda.com/institut-du-monde-arabe-tourcoing/events/74626928_la-langue-arabe-en-europe-or-tarek-abouelgamal",
+      "source": "Tourcoing Tourisme",
+      "age": "Âge conseillé à vérifier",
+      "description": "À l’occasion de la journée de la langue arabe, célébrée chaque année à l’initiative de l’UNESCO, l’IMA-Tourcoing invite un grand spécialiste, Tarek Abouelgamal."
+    },
+    {
+      "title": "Projection : film mystère de Noël",
+      "date": "sam. 19 décembre 2026 · 15 h 00",
+      "place": "Médiathèque Andrée Chedid",
+      "town": "Tourcoing",
+      "kind": "baby",
+      "url": "https://openagenda.com/reseau-des-idees-mediatheques-de-tourcoing/events/33044996_projection-film-mystere-de-noel",
+      "source": "Le réseau des bibliothèques et médiathèques de la MEL",
+      "age": "Âge indiqué : 3–99 ans",
+      "description": "À l'occasion des fêtes de fin d'année, la médiathèque Andrée Chedid vous propose de découvrir en famille un film d'animation pour plonger dans la magie de Noël."
+    },
+    {
+      "title": "Racontines",
+      "date": "sam. 19 décembre 2026 · 15 h 30",
+      "place": "Ludomédiathèque Colette",
+      "town": "Tourcoing",
+      "kind": "baby",
+      "url": "https://openagenda.com/reseau-des-idees-mediatheques-de-tourcoing/events/12294745_racontines-5440708",
+      "source": "Le réseau des bibliothèques et médiathèques de la MEL",
+      "age": "Âge indiqué : 4–7 ans",
+      "description": "Une heure du conte pour les enfants. De belles histoires, mises en image, en couleur et en lumière par nos conteuses."
+    },
+    {
+      "title": "Heure du conte pour les petits",
+      "date": "sam. 19 décembre 2026 · 16 h 00",
+      "place": "Auditorium Cric Crac",
+      "town": "Villeneuve-d'Ascq",
+      "kind": "baby",
+      "url": "https://openagenda.com/mediatheque-de-villeneuve-dascq/events/97773566_story-time-for-the-little-ones-at-the-media-library",
+      "source": "Le réseau des bibliothèques et médiathèques de la MEL",
+      "age": "Âge indiqué : 0–4 ans",
+      "description": "Rendez-vous samedi 19 décembre à 16h à Cric Crac pour une heure du conte pour les 0-4 ans avec la médiathèque !"
+    },
+    {
+      "title": "Viste flash : la salle des fêtes de Fives",
+      "date": "sam. 19 décembre 2026 · 16 h 00",
+      "place": "Salle des Fêtes de Fives",
+      "town": "Lille",
+      "kind": "culture",
+      "url": "https://openagenda.com/ville-dart-et-dhistoire-de-lille/events/14207493_viste-flash-la-salle-des-fetes-de-fives",
+      "source": "Wattrelos Tourisme",
+      "age": "Âge conseillé à vérifier",
+      "description": "Béton armé, stucs et style Art déco : la salle des fêtes de Fives, cache bien des surprises..."
+    },
+    {
+      "title": "Kilikili de Noël",
+      "date": "sam. 19 décembre 2026 · 16 h 30",
+      "place": "Médiathèque de Lille-Sud",
+      "town": "Lille",
+      "kind": "culture",
+      "url": "https://openagenda.com/bml/events/41234798_kilikili-de-noel",
+      "source": "Le réseau des bibliothèques et médiathèques de la MEL",
+      "age": "Âge indiqué : 4–6 ans",
+      "description": "Noël, c'est presque demain.....Rien de tel que de venir écouter des histoires pour se mettre dans l'ambiance.  À venir savourer en famille !"
+    },
+    {
+      "title": "Cours d'initiation à la langue arabe | Tarek Abouelgamal",
+      "date": "sam. 19 décembre 2026 · 16 h 30",
+      "place": "Institut du monde arabe-Tourcoing",
+      "town": "Tourcoing",
+      "kind": "baby",
+      "url": "https://openagenda.com/institut-du-monde-arabe-tourcoing/events/5654038_cours-dinitiation-a-la-langue-arabe-or-tarek-abouelgamal",
+      "source": "Tourcoing Tourisme",
+      "age": "Âge indiqué : 0–99 ans",
+      "description": "Lors de ce cours d’intitiation, Tarek Abouelgamal propose de vous donner quelques bases de conversation et les principes généraux qui régissent la langue arabe."
+    },
+    {
+      "title": "Ciné-club à la médiathèque !",
+      "date": "sam. 19 décembre 2026 · 17 h 00",
+      "place": "Villeneuve d'Ascq/Médiathèque Till L'espiègle",
+      "town": "Villeneuve-d'Ascq",
+      "kind": "culture",
+      "url": "https://openagenda.com/mediatheque-de-villeneuve-dascq/events/32473242_cine-club-at-the-media-library",
+      "source": "Le réseau des bibliothèques et médiathèques de la MEL",
+      "age": "Âge indiqué : 15–99 ans",
+      "description": "Rendez-vous le samedi 19 décembre à 17h à la médiathèque pour le prochain ciné-club !"
+    },
+    {
+      "title": "Ciné-club à la médiathèque",
+      "date": "sam. 19 décembre 2026 · 17 h 00",
+      "place": "Médiathèque Till L'Espiègle",
+      "town": "Villeneuve-d'Ascq",
+      "kind": "culture",
+      "url": "https://openagenda.com/mediatheque-de-villeneuve-dascq/events/88450552_cine-club-a-la-mediatheque-1003791",
+      "source": "Le réseau des bibliothèques et médiathèques de la MEL",
+      "age": "Âge indiqué : 15–99 ans",
+      "description": "Rendez-vous samedi 19 décembre à 17h pour un ciné-club à la médiathèque !"
     },
     {
       "title": "Concert de Noël",
@@ -35,6 +156,17 @@
       "description": "Match Impro Marcq / Conservatoire"
     },
     {
+      "title": "Goûters numériques : créez une tasse unique pour les fêtes",
+      "date": "mar. 22 décembre 2026 · 14 h 00",
+      "place": "Numérithèque de Tourcoing",
+      "town": "Tourcoing",
+      "kind": "culture",
+      "url": "https://openagenda.com/reseau-des-idees-mediatheques-de-tourcoing/events/1691659_gouters-numeriques-creez-une-tasse-unique-pour-les-fetes",
+      "source": "Tourcoing Tourisme",
+      "age": "Âge indiqué : 10–99 ans",
+      "description": "Personnalisez un mug aux couleurs de Noël et réalisez une création unique à offrir ou à conserver pour accompagner les fêtes de fin d’année."
+    },
+    {
       "title": "Le cinéma doc'",
       "date": "mar. 22 décembre 2026 · 15 h 00",
       "place": "La Corderie",
@@ -57,6 +189,17 @@
       "description": "K-Pop Forever : le phénomène mondial débarque en live sur scène !"
     },
     {
+      "title": "Café lecture",
+      "date": "sam. 9 janvier 2027 · 10 h 30",
+      "place": "Médiathèque André Malraux",
+      "town": "Tourcoing",
+      "kind": "culture",
+      "url": "https://openagenda.com/reseau-des-idees-mediatheques-de-tourcoing/events/87898158_cafe-lecture-5787471",
+      "source": "Programmation culturelle du réseau des médiathèques de Tourcoing",
+      "age": "Âge indiqué : 16–99 ans",
+      "description": "Découvrez le nouveau rendez-vous de la médiathèque André Malraux et venez partager vos coups de cœur littéraires autour d'un café dans une ambiance conviviale."
+    },
+    {
       "title": "Encre chimérique !",
       "date": "mar. 12 janvier 2027 · 18 h 15",
       "place": "Musée de l'Hospice Comtesse",
@@ -66,17 +209,6 @@
       "source": "Vieux-Lille",
       "age": "Âge indiqué : 16–99 ans",
       "description": "Stage Adultes - session d'automne"
-    },
-    {
-      "title": "Cérémonie des vœux de Lille-Moulins",
-      "date": "mer. 13 janvier 2027 · 18 h 30",
-      "place": "FLOW",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/lille-moulins/events/49802209_ceremonie-des-voeux-130373",
-      "source": "Lille-Moulins",
-      "age": "Âge conseillé à vérifier",
-      "description": "Temps fort de ce début d’année, la traditionnelle cérémonie des vœux vous invite à se retrouver pour célébrer ensemble la nouvelle année."
     },
     {
       "title": "Melting Sax and Friends !",
@@ -484,39 +616,6 @@
       "source": "Vieux-Lille",
       "age": "Âge conseillé à vérifier",
       "description": "Les jam sessions du Conservatoire sont de retour à la malterie !"
-    },
-    {
-      "title": "Eveil musical par Afriskaspora",
-      "date": "sam. 20 mars 2027 · 15 h 00",
-      "place": "Médiathèque de Lille-Moulins",
-      "town": "Lille",
-      "kind": "baby",
-      "url": "https://openagenda.com/bml/events/80138285_eveil-musical-par-afriskaspora-9844418",
-      "source": "Lille-Moulins",
-      "age": "Âge indiqué : 3–6 ans",
-      "description": "Atelier autour des instruments du monde pour les petits (3-6 ans)"
-    },
-    {
-      "title": "Musique des mots - Poèmes parlés, poèmes chantés",
-      "date": "jeu. 25 mars 2027 · 17 h 30",
-      "place": "Médiathèque de Lille-Moulins",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/bml/events/54587927_musique-des-mots-poemes-parles-poemes-chantes",
-      "source": "Lille-Moulins",
-      "age": "Âge indiqué : 10–99 ans",
-      "description": "Une lecture du Plan Musique"
-    },
-    {
-      "title": "Battements poétiques",
-      "date": "sam. 27 mars 2027 · 15 h 00",
-      "place": "Médiathèque de Lille-Moulins",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/bml/events/40827295_battements-poetiques-7174310",
-      "source": "Lille-Moulins",
-      "age": "Âge indiqué : 10–99 ans",
-      "description": "Une restitution artistique des élèves du Conservatoire"
     },
     {
       "title": "Jam Session",
