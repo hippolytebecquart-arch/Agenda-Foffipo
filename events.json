@@ -1,61 +1,6 @@
 {
-  "updatedAt": "2026-12-20T10:54:46.449905+00:00",
+  "updatedAt": "2026-12-20T20:36:42.228016+00:00",
   "events": [
-    {
-      "title": "Atelier - Pâtes de fruits et tisanes de Noël",
-      "date": "dim. 20 décembre 2026 · 14 h 00",
-      "place": "Château de Flers",
-      "town": "Villeneuve-d'Ascq",
-      "kind": "culture",
-      "url": "https://openagenda.com/ateliers-du-developpement-durable/events/58046882_atelier-pates-de-fruits-et-tisanes-de-noel",
-      "source": "Métropole Européenne de Lille",
-      "age": "Âge conseillé à vérifier",
-      "description": "Venez goûter des tisanes et des pâtes de fruits de Noël, le dimanche 20 décembre, de 14h à 17h, au Château de Flers."
-    },
-    {
-      "title": "La villa sous la neige",
-      "date": "dim. 20 décembre 2026 · 14 h 30",
-      "place": "Villa Cavrois",
-      "town": "Croix",
-      "kind": "culture",
-      "url": "https://openagenda.com/villa-cavrois/events/1951022_la-villa-sous-la-neige",
-      "source": "Wattrelos Tourisme",
-      "age": "Âge conseillé à vérifier",
-      "description": "Contes et histoires - Atelier Boule à neige"
-    },
-    {
-      "title": "En 2 films – Journée internationale des migrants",
-      "date": "dim. 20 décembre 2026 · 15 h 00",
-      "place": "Gare Saint Sauveur",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/gare-saint-sauveur/events/62741023_en-2-films-journee-internationale-des-migrants",
-      "source": "Ville de Lille",
-      "age": "Âge conseillé à vérifier",
-      "description": "Dans l’esprit d’un Noël solidaire, Lille Cinéphile vous propose deux films autour de l’exil, de l’accueil et des parcours migratoires : « Le Chemin de l’espérance » et « Un paese di resistenza »."
-    },
-    {
-      "title": "Chansons frisquettes - 20/12",
-      "date": "dim. 20 décembre 2026 · 16 h 00",
-      "place": "Kursaal Hellemmes",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/hellemmes/events/12079231_chansons-frisquettes-2012",
-      "source": "Métropole Européenne de Lille",
-      "age": "Âge conseillé à vérifier",
-      "description": "Rendez-vous au Kursaal pour découvrir Chansons Frisquettes, un spectacle musical solo qui vous invite à savourer des chansons pleines de douceur et de fraîcheur."
-    },
-    {
-      "title": "Les french Twins",
-      "date": "dim. 20 décembre 2026 · 18 h 00",
-      "place": "Casino Barrière de Lille",
-      "town": "Lille",
-      "kind": "baby",
-      "url": "https://openagenda.com/theatre-barriere-de-lille/events/76567693_les-french-twins-5839206",
-      "source": "Ville de Lille",
-      "age": "Âge indiqué : 0–99 ans",
-      "description": "Les French Twins : la magie 3.0 comme vous ne l’avez jamais vue !"
-    },
     {
       "title": "Veillée de noël en ch'ti 2026",
       "date": "lun. 21 décembre 2026 · 18 h 30",
@@ -77,6 +22,17 @@
       "source": "Ville de Lille",
       "age": "Âge conseillé à vérifier",
       "description": "Match Impro Marcq / Conservatoire"
+    },
+    {
+      "title": "Le Jardin de Chlorophylle fête Noël",
+      "date": "mar. 22 décembre 2026 · 10 h 00",
+      "place": "Jardin de Chlorophylle",
+      "town": "Roubaix",
+      "kind": "baby",
+      "url": "https://openagenda.com/roubaix/events/41095688_le-jardin-de-chlorophylle-fete-noel",
+      "source": "Office de Tourisme de Roubaix",
+      "age": "Âge indiqué : 0–12 ans",
+      "description": "Fête de Noël au Jardin de Chlorophylle"
     },
     {
       "title": "Goûters numériques : créez une tasse unique pour les fêtes",
