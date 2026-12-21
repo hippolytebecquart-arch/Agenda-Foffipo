@@ -1,28 +1,6 @@
 {
-  "updatedAt": "2026-12-21T13:09:23.497040+00:00",
+  "updatedAt": "2026-12-21T23:38:40.407698+00:00",
   "events": [
-    {
-      "title": "Veillée de noël en ch'ti 2026",
-      "date": "lun. 21 décembre 2026 · 18 h 30",
-      "place": "Eglise St Benoît Labre",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/ville-de-lille/events/85562815_veillee-de-noel-en-chti-2026",
-      "source": "Ville de Lille",
-      "age": "Âge conseillé à vérifier",
-      "description": "6ème veillée de noël en chti"
-    },
-    {
-      "title": "Match d'Impro",
-      "date": "lun. 21 décembre 2026 · 20 h 00",
-      "place": "Théâtre Charcot",
-      "town": "Marcq-en-Barœul",
-      "kind": "culture",
-      "url": "https://openagenda.com/conservatoiredelille/events/32891171_match-dimpro-2167334",
-      "source": "Ville de Lille",
-      "age": "Âge conseillé à vérifier",
-      "description": "Match Impro Marcq / Conservatoire"
-    },
     {
       "title": "Le Jardin de Chlorophylle fête Noël",
       "date": "mar. 22 décembre 2026 · 10 h 00",
@@ -121,17 +99,6 @@
       "source": "Le Colisée Théâtre de Roubaix",
       "age": "Âge conseillé à vérifier",
       "description": "À la tête du Ballet national de Marseille, le célèbre collectif (LA)HORDE bouscule les codes en mêlant danse contemporaine, culture pop et identité numérique."
-    },
-    {
-      "title": "Permanences roubaisiennes - janvier 2027",
-      "date": "sam. 16 janvier 2027 · 09 h 00",
-      "place": "Hotel de ville de Roubaix",
-      "town": "Roubaix",
-      "kind": "culture",
-      "url": "https://openagenda.com/roubaix/events/12843319_permanences-roubaisiennes-janvier-2027",
-      "source": "Ville de Roubaix",
-      "age": "Âge conseillé à vérifier",
-      "description": "Une question, une difficulté ou une demande concernant votre quotidien à Roubaix ? Venez échanger avec Monsieur le Maire, les élus et les services de la Ville lors des Permanences roubaisiennes."
     },
     {
       "title": "Gang des dévoreurs",
