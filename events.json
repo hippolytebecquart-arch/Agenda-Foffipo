@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T20:36:42.228016+00:00",
+  "updatedAt": "2026-12-21T13:09:23.497040+00:00",
   "events": [
     {
       "title": "Veillée de noël en ch'ti 2026",
@@ -68,15 +68,15 @@
       "description": "K-Pop Forever : le phénomène mondial débarque en live sur scène !"
     },
     {
-      "title": "Café lecture",
-      "date": "sam. 9 janvier 2027 · 10 h 30",
-      "place": "Médiathèque André Malraux",
-      "town": "Tourcoing",
+      "title": "De l’hôpital médiéval au musée d’art et d’histoire de Lille",
+      "date": "sam. 9 janvier 2027 · 15 h 00",
+      "place": "Musée de l'Hospice Comtesse",
+      "town": "Lille",
       "kind": "culture",
-      "url": "https://openagenda.com/reseau-des-idees-mediatheques-de-tourcoing/events/87898158_cafe-lecture-5787471",
-      "source": "Programmation culturelle du réseau des médiathèques de Tourcoing",
-      "age": "Âge indiqué : 16–99 ans",
-      "description": "Découvrez le nouveau rendez-vous de la médiathèque André Malraux et venez partager vos coups de cœur littéraires autour d'un café dans une ambiance conviviale."
+      "url": "https://openagenda.com/hospice-comtesse/events/81965920_de-lhopital-medieval-au-musee-dart-et-dhistoire-de-lille-7468676",
+      "source": "Vieux-Lille",
+      "age": "Âge indiqué : 10–99 ans",
+      "description": "Laissez-vous conter l’histoire singulière de ce musée chargé d’histoire(s)"
     },
     {
       "title": "Encre chimérique !",
@@ -88,6 +88,17 @@
       "source": "Vieux-Lille",
       "age": "Âge indiqué : 16–99 ans",
       "description": "Stage Adultes - session d'automne"
+    },
+    {
+      "title": "De l’hôpital médiéval au musée d’art et d’histoire de Lille",
+      "date": "mer. 13 janvier 2027 · 15 h 00",
+      "place": "Musée de l'Hospice Comtesse",
+      "town": "Lille",
+      "kind": "culture",
+      "url": "https://openagenda.com/hospice-comtesse/events/20300021_de-lhopital-medieval-au-musee-dart-et-dhistoire-de-lille-7717183",
+      "source": "Vieux-Lille",
+      "age": "Âge conseillé à vérifier",
+      "description": "Une visite à destination des enseignant·es"
     },
     {
       "title": "Melting Sax and Friends !",
@@ -110,6 +121,17 @@
       "source": "Le Colisée Théâtre de Roubaix",
       "age": "Âge conseillé à vérifier",
       "description": "À la tête du Ballet national de Marseille, le célèbre collectif (LA)HORDE bouscule les codes en mêlant danse contemporaine, culture pop et identité numérique."
+    },
+    {
+      "title": "Permanences roubaisiennes - janvier 2027",
+      "date": "sam. 16 janvier 2027 · 09 h 00",
+      "place": "Hotel de ville de Roubaix",
+      "town": "Roubaix",
+      "kind": "culture",
+      "url": "https://openagenda.com/roubaix/events/12843319_permanences-roubaisiennes-janvier-2027",
+      "source": "Ville de Roubaix",
+      "age": "Âge conseillé à vérifier",
+      "description": "Une question, une difficulté ou une demande concernant votre quotidien à Roubaix ? Venez échanger avec Monsieur le Maire, les élus et les services de la Ville lors des Permanences roubaisiennes."
     },
     {
       "title": "Gang des dévoreurs",
@@ -154,6 +176,17 @@
       "source": "Le Colisée Théâtre de Roubaix",
       "age": "Âge conseillé à vérifier",
       "description": "Après son passage remarqué avec A Simple Space en 2024, la compagnie australienne de cirque contemporain Gravity & Other Myths revient au Colisée."
+    },
+    {
+      "title": "Une énigme, un objet, une histoire",
+      "date": "mer. 20 janvier 2027 · 15 h 00",
+      "place": "Musée de l'Hospice Comtesse",
+      "town": "Lille",
+      "kind": "culture",
+      "url": "https://openagenda.com/hospice-comtesse/events/13556011_une-enigme-un-objet-une-histoire",
+      "source": "Vieux-Lille",
+      "age": "Âge indiqué : 7–12 ans",
+      "description": "Un « Destination musée », enquête d'art au musée !"
     },
     {
       "title": "Concert des chœurs Voc'à Lille et Atout Chœur",
@@ -387,6 +420,17 @@
       "description": "Plongez dans l’univers musical de Jean-Jacques Goldman ! Ses plus grandes chansons sont revisitées avec puissance par Florent Gallo et un chœur de 200 choristes amateurs."
     },
     {
+      "title": "De l’hôpital médiéval au musée d’art et d’histoire de Lille",
+      "date": "sam. 13 février 2027 · 15 h 00",
+      "place": "Musée de l'Hospice Comtesse",
+      "town": "Lille",
+      "kind": "culture",
+      "url": "https://openagenda.com/hospice-comtesse/events/23145137_de-lhopital-medieval-au-musee-dart-et-dhistoire-de-lille-6317555",
+      "source": "Vieux-Lille",
+      "age": "Âge indiqué : 10–99 ans",
+      "description": "Laissez-vous conter l’histoire singulière de ce musée chargé d’histoire(s)"
+    },
+    {
       "title": "Toute la tendresse de mon cœur",
       "date": "sam. 13 février 2027 · 19 h 00",
       "place": "Auditorium du Conservatoire de Lille",
@@ -473,6 +517,28 @@
       "source": "Vieux-Lille",
       "age": "Âge conseillé à vérifier",
       "description": "Le clavecin du roi"
+    },
+    {
+      "title": "Le gang des potiches",
+      "date": "dim. 21 février 2027 · 15 h 30",
+      "place": "Musée de l'Hospice Comtesse",
+      "town": "Lille",
+      "kind": "culture",
+      "url": "https://openagenda.com/hospice-comtesse/events/93513804_le-gang-des-potiches",
+      "source": "Vieux-Lille",
+      "age": "Âge indiqué : 7–99 ans",
+      "description": "Un dimanche en famille"
+    },
+    {
+      "title": "Figure imposée !",
+      "date": "mer. 24 février 2027 · 14 h 30",
+      "place": "Musée de l'Hospice Comtesse",
+      "town": "Lille",
+      "kind": "culture",
+      "url": "https://openagenda.com/hospice-comtesse/events/65697612_figure-imposee",
+      "source": "Vieux-Lille",
+      "age": "Âge indiqué : 6–12 ans",
+      "description": "Un \"Destination musée\", en tête à tête"
     },
     {
       "title": "Gang des dévoreurs",
