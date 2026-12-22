@@ -1,17 +1,6 @@
 {
-  "updatedAt": "2026-12-21T23:38:40.407698+00:00",
+  "updatedAt": "2026-12-22T12:47:10.900893+00:00",
   "events": [
-    {
-      "title": "Le Jardin de Chlorophylle fête Noël",
-      "date": "mar. 22 décembre 2026 · 10 h 00",
-      "place": "Jardin de Chlorophylle",
-      "town": "Roubaix",
-      "kind": "baby",
-      "url": "https://openagenda.com/roubaix/events/41095688_le-jardin-de-chlorophylle-fete-noel",
-      "source": "Office de Tourisme de Roubaix",
-      "age": "Âge indiqué : 0–12 ans",
-      "description": "Fête de Noël au Jardin de Chlorophylle"
-    },
     {
       "title": "Goûters numériques : créez une tasse unique pour les fêtes",
       "date": "mar. 22 décembre 2026 · 14 h 00",
@@ -30,7 +19,7 @@
       "town": "Marcq-en-Barœul",
       "kind": "culture",
       "url": "https://openagenda.com/reseau-des-bibliotheques-et-mediatheques-de-la-mel/events/65397225_le-cinema-doc-4778213",
-      "source": "La Corderie",
+      "source": "Le réseau des bibliothèques et médiathèques de la MEL",
       "age": "Âge indiqué : 8–99 ans",
       "description": "Entre patience et émerveillement, une aventure humaine et sauvage aux confins du visible."
     },
