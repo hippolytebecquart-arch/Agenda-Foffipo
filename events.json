@@ -1,38 +1,60 @@
 {
-  "updatedAt": "2026-12-22T12:47:10.900893+00:00",
+  "updatedAt": "2026-12-22T22:08:05.828767+00:00",
   "events": [
     {
-      "title": "Goûters numériques : créez une tasse unique pour les fêtes",
-      "date": "mar. 22 décembre 2026 · 14 h 00",
-      "place": "Numérithèque de Tourcoing",
-      "town": "Tourcoing",
+      "title": "Animations de Noël, Marché Annappes - Mercredi 23 décembre",
+      "date": "mer. 23 décembre 2026 · 09 h 00",
+      "place": "Marché d'Ascq",
+      "town": "Villeneuve-d'Ascq",
       "kind": "culture",
-      "url": "https://openagenda.com/reseau-des-idees-mediatheques-de-tourcoing/events/1691659_gouters-numeriques-creez-une-tasse-unique-pour-les-fetes",
-      "source": "Tourcoing Tourisme",
-      "age": "Âge indiqué : 10–99 ans",
-      "description": "Personnalisez un mug aux couleurs de Noël et réalisez une création unique à offrir ou à conserver pour accompagner les fêtes de fin d’année."
+      "url": "https://openagenda.com/ville-de-villeneuve-dascq/events/90050669_animations-de-noel-marche-annappes-mercredi-23-decembre",
+      "source": "Métropole Européenne de Lille",
+      "age": "Âge conseillé à vérifier",
+      "description": "Le mercredi 23 décembre, sur le Marché d'Annapes venez profiter des animations de Noël !"
     },
     {
-      "title": "Le cinéma doc'",
-      "date": "mar. 22 décembre 2026 · 15 h 00",
-      "place": "La Corderie",
-      "town": "Marcq-en-Barœul",
-      "kind": "culture",
-      "url": "https://openagenda.com/reseau-des-bibliotheques-et-mediatheques-de-la-mel/events/65397225_le-cinema-doc-4778213",
-      "source": "Le réseau des bibliothèques et médiathèques de la MEL",
-      "age": "Âge indiqué : 8–99 ans",
-      "description": "Entre patience et émerveillement, une aventure humaine et sauvage aux confins du visible."
-    },
-    {
-      "title": "K-POP Forever !",
-      "date": "mar. 22 décembre 2026 · 19 h 30",
-      "place": "Zénith de Lille",
+      "title": "Projection",
+      "date": "mer. 23 décembre 2026 · 14 h 30",
+      "place": "Palais des Beaux-Arts - Auditorium",
       "town": "Lille",
       "kind": "culture",
-      "url": "https://openagenda.com/ville-de-lille/events/73147277_k-pop-forever-6732950",
-      "source": "Unidivers Oui sortir, vos deux agendas !",
-      "age": "Âge indiqué : 7–99 ans",
-      "description": "K-Pop Forever : le phénomène mondial débarque en live sur scène !"
+      "url": "https://openagenda.com/vdl-palais-des-beaux-arts/events/44693566_projection-7089150",
+      "source": "Office de Tourisme de la Métropole Européenne de Lille",
+      "age": "Âge indiqué : 8–99 ans",
+      "description": "Le chant des forêts de Vincent Munier"
+    },
+    {
+      "title": "Atelier - Crée ton portrait de dino !",
+      "date": "mer. 23 décembre 2026 · 15 h 00",
+      "place": "Médiathèque Saint-Maurice Pellevoisin",
+      "town": "Lille",
+      "kind": "culture",
+      "url": "https://openagenda.com/mhn/events/97342696_atelier-cree-ton-portrait-de-dino-7665611",
+      "source": "Office de Tourisme de la Métropole Européenne de Lille",
+      "age": "Âge indiqué : 4–6 ans",
+      "description": "Viens expérimenter les encres de couleurs en créant le portrait du Mégalosaure !"
+    },
+    {
+      "title": "Autour de... la rue Royale",
+      "date": "sam. 26 décembre 2026 · 14 h 30",
+      "place": "Devant l'Office de Tourisme, Palais Rihour, place Rihour",
+      "town": "Lille",
+      "kind": "culture",
+      "url": "https://openagenda.com/hello-lille-destination/events/35403390_autour-de-la-rue-royale",
+      "source": "Wattrelos Tourisme",
+      "age": "Âge conseillé à vérifier",
+      "description": "Explorez le quartier royal de Lille, entre trésors architecturaux et héritage de Louis XIV."
+    },
+    {
+      "title": "Ateliers Nou Parlach'",
+      "date": "jeu. 7 janvier 2027 · 14 h 30",
+      "place": "Centre Socio-Éducatif",
+      "town": "Wattrelos",
+      "kind": "culture",
+      "url": "https://openagenda.com/ville-de-wattrelos/events/36942752_ateliers-nou-parlach-1404630",
+      "source": "Ville de Wattrelos",
+      "age": "Âge conseillé à vérifier",
+      "description": "au centre socio-éducatif"
     },
     {
       "title": "De l’hôpital médiéval au musée d’art et d’histoire de Lille",
@@ -68,6 +90,17 @@
       "description": "Une visite à destination des enseignant·es"
     },
     {
+      "title": "Cérémonie des vœux de Lille-Moulins",
+      "date": "mer. 13 janvier 2027 · 18 h 30",
+      "place": "FLOW",
+      "town": "Lille",
+      "kind": "culture",
+      "url": "https://openagenda.com/lille-moulins/events/49802209_ceremonie-des-voeux-130373",
+      "source": "Lille-Moulins",
+      "age": "Âge conseillé à vérifier",
+      "description": "Temps fort de ce début d’année, la traditionnelle cérémonie des vœux vous invite à se retrouver pour célébrer ensemble la nouvelle année."
+    },
+    {
       "title": "Melting Sax and Friends !",
       "date": "jeu. 14 janvier 2027 · 19 h 00",
       "place": "Auditorium du Conservatoire de Lille",
@@ -77,6 +110,17 @@
       "source": "Vieux-Lille",
       "age": "Âge conseillé à vérifier",
       "description": "La danse sous toutes ses formes !"
+    },
+    {
+      "title": "Bus de Département France Services",
+      "date": "ven. 15 janvier 2027 · 09 h 00",
+      "place": "Place François Mittérand à Wattrelos",
+      "town": "Wattrelos",
+      "kind": "culture",
+      "url": "https://openagenda.com/ville-de-wattrelos/events/92155777_bus-de-departement-france-services",
+      "source": "Ville de Wattrelos",
+      "age": "Âge conseillé à vérifier",
+      "description": "Rendez-vous pour vos démarches administratives !"
     },
     {
       "title": "Age of Content",
@@ -110,6 +154,17 @@
       "source": "Vieux-Lille",
       "age": "Âge conseillé à vérifier",
       "description": "Mythes et visions"
+    },
+    {
+      "title": "\"22, vlà m'finme\"",
+      "date": "dim. 17 janvier 2027 · 16 h 00",
+      "place": "Centre Socio-Éducatif",
+      "town": "Wattrelos",
+      "kind": "culture",
+      "url": "https://openagenda.com/ville-de-wattrelos/events/14692758_22-vla-mfinme",
+      "source": "Ville de Wattrelos",
+      "age": "Âge conseillé à vérifier",
+      "description": "théâtre wallon mouscronnois"
     },
     {
       "title": "Concert de l'Orchestre Robert Lannoy",
@@ -517,6 +572,39 @@
       "source": "Vieux-Lille",
       "age": "Âge conseillé à vérifier",
       "description": "Les jam sessions du Conservatoire sont de retour à la malterie !"
+    },
+    {
+      "title": "Eveil musical par Afriskaspora",
+      "date": "sam. 20 mars 2027 · 15 h 00",
+      "place": "Médiathèque de Lille-Moulins",
+      "town": "Lille",
+      "kind": "baby",
+      "url": "https://openagenda.com/bml/events/80138285_eveil-musical-par-afriskaspora-9844418",
+      "source": "Lille-Moulins",
+      "age": "Âge indiqué : 3–6 ans",
+      "description": "Atelier autour des instruments du monde pour les petits (3-6 ans)"
+    },
+    {
+      "title": "Musique des mots - Poèmes parlés, poèmes chantés",
+      "date": "jeu. 25 mars 2027 · 17 h 30",
+      "place": "Médiathèque de Lille-Moulins",
+      "town": "Lille",
+      "kind": "culture",
+      "url": "https://openagenda.com/bml/events/54587927_musique-des-mots-poemes-parles-poemes-chantes",
+      "source": "Lille-Moulins",
+      "age": "Âge indiqué : 10–99 ans",
+      "description": "Une lecture du Plan Musique"
+    },
+    {
+      "title": "Battements poétiques",
+      "date": "sam. 27 mars 2027 · 15 h 00",
+      "place": "Médiathèque de Lille-Moulins",
+      "town": "Lille",
+      "kind": "culture",
+      "url": "https://openagenda.com/bml/events/40827295_battements-poetiques-7174310",
+      "source": "Lille-Moulins",
+      "age": "Âge indiqué : 10–99 ans",
+      "description": "Une restitution artistique des élèves du Conservatoire"
     },
     {
       "title": "Jam Session",
