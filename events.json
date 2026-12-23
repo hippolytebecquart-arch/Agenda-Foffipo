@@ -1,16 +1,27 @@
 {
-  "updatedAt": "2026-12-22T22:08:05.828767+00:00",
+  "updatedAt": "2026-12-23T12:26:25.192788+00:00",
   "events": [
     {
-      "title": "Animations de Noël, Marché Annappes - Mercredi 23 décembre",
-      "date": "mer. 23 décembre 2026 · 09 h 00",
-      "place": "Marché d'Ascq",
+      "title": "Goûter de Noël à la piscine du Triolo",
+      "date": "mer. 23 décembre 2026 · 14 h 00",
+      "place": "Piscine du Triolo",
       "town": "Villeneuve-d'Ascq",
       "kind": "culture",
-      "url": "https://openagenda.com/ville-de-villeneuve-dascq/events/90050669_animations-de-noel-marche-annappes-mercredi-23-decembre",
+      "url": "https://openagenda.com/ville-de-villeneuve-dascq/events/12653613_gouter-de-noel-a-la-piscine-du-triolo",
       "source": "Métropole Européenne de Lille",
       "age": "Âge conseillé à vérifier",
-      "description": "Le mercredi 23 décembre, sur le Marché d'Annapes venez profiter des animations de Noël !"
+      "description": "Mercredi 23 décembre de 14h à 17h, animations et goûter de Noël à la piscine du Triolo."
+    },
+    {
+      "title": "Atelier décos de Noël en 3D",
+      "date": "mer. 23 décembre 2026 · 14 h 00",
+      "place": "Médiathèque Till L'Espiègle",
+      "town": "Villeneuve-d'Ascq",
+      "kind": "culture",
+      "url": "https://openagenda.com/mediatheque-de-villeneuve-dascq/events/71911994_atelier-decos-de-noel-en-3d",
+      "source": "Métropole Européenne de Lille",
+      "age": "Âge indiqué : 6–99 ans",
+      "description": "Rendez-vous mercredi 23 décembre de 14h à 17h à la médiathèque pour un atelier créatif !"
     },
     {
       "title": "Projection",
@@ -44,17 +55,6 @@
       "source": "Wattrelos Tourisme",
       "age": "Âge conseillé à vérifier",
       "description": "Explorez le quartier royal de Lille, entre trésors architecturaux et héritage de Louis XIV."
-    },
-    {
-      "title": "Ateliers Nou Parlach'",
-      "date": "jeu. 7 janvier 2027 · 14 h 30",
-      "place": "Centre Socio-Éducatif",
-      "town": "Wattrelos",
-      "kind": "culture",
-      "url": "https://openagenda.com/ville-de-wattrelos/events/36942752_ateliers-nou-parlach-1404630",
-      "source": "Ville de Wattrelos",
-      "age": "Âge conseillé à vérifier",
-      "description": "au centre socio-éducatif"
     },
     {
       "title": "De l’hôpital médiéval au musée d’art et d’histoire de Lille",
@@ -112,17 +112,6 @@
       "description": "La danse sous toutes ses formes !"
     },
     {
-      "title": "Bus de Département France Services",
-      "date": "ven. 15 janvier 2027 · 09 h 00",
-      "place": "Place François Mittérand à Wattrelos",
-      "town": "Wattrelos",
-      "kind": "culture",
-      "url": "https://openagenda.com/ville-de-wattrelos/events/92155777_bus-de-departement-france-services",
-      "source": "Ville de Wattrelos",
-      "age": "Âge conseillé à vérifier",
-      "description": "Rendez-vous pour vos démarches administratives !"
-    },
-    {
       "title": "Age of Content",
       "date": "ven. 15 janvier 2027 · 20 h 00",
       "place": "Le Colisée",
@@ -154,17 +143,6 @@
       "source": "Vieux-Lille",
       "age": "Âge conseillé à vérifier",
       "description": "Mythes et visions"
-    },
-    {
-      "title": "\"22, vlà m'finme\"",
-      "date": "dim. 17 janvier 2027 · 16 h 00",
-      "place": "Centre Socio-Éducatif",
-      "town": "Wattrelos",
-      "kind": "culture",
-      "url": "https://openagenda.com/ville-de-wattrelos/events/14692758_22-vla-mfinme",
-      "source": "Ville de Wattrelos",
-      "age": "Âge conseillé à vérifier",
-      "description": "théâtre wallon mouscronnois"
     },
     {
       "title": "Concert de l'Orchestre Robert Lannoy",
