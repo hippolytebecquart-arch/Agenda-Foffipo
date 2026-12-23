@@ -1,49 +1,16 @@
 {
-  "updatedAt": "2026-12-23T12:26:25.192788+00:00",
+  "updatedAt": "2026-12-23T21:59:06.335511+00:00",
   "events": [
     {
-      "title": "Goûter de Noël à la piscine du Triolo",
-      "date": "mer. 23 décembre 2026 · 14 h 00",
-      "place": "Piscine du Triolo",
-      "town": "Villeneuve-d'Ascq",
-      "kind": "culture",
-      "url": "https://openagenda.com/ville-de-villeneuve-dascq/events/12653613_gouter-de-noel-a-la-piscine-du-triolo",
-      "source": "Métropole Européenne de Lille",
-      "age": "Âge conseillé à vérifier",
-      "description": "Mercredi 23 décembre de 14h à 17h, animations et goûter de Noël à la piscine du Triolo."
-    },
-    {
-      "title": "Atelier décos de Noël en 3D",
-      "date": "mer. 23 décembre 2026 · 14 h 00",
-      "place": "Médiathèque Till L'Espiègle",
-      "town": "Villeneuve-d'Ascq",
-      "kind": "culture",
-      "url": "https://openagenda.com/mediatheque-de-villeneuve-dascq/events/71911994_atelier-decos-de-noel-en-3d",
-      "source": "Métropole Européenne de Lille",
-      "age": "Âge indiqué : 6–99 ans",
-      "description": "Rendez-vous mercredi 23 décembre de 14h à 17h à la médiathèque pour un atelier créatif !"
-    },
-    {
-      "title": "Projection",
-      "date": "mer. 23 décembre 2026 · 14 h 30",
-      "place": "Palais des Beaux-Arts - Auditorium",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/vdl-palais-des-beaux-arts/events/44693566_projection-7089150",
-      "source": "Office de Tourisme de la Métropole Européenne de Lille",
-      "age": "Âge indiqué : 8–99 ans",
-      "description": "Le chant des forêts de Vincent Munier"
-    },
-    {
-      "title": "Atelier - Crée ton portrait de dino !",
-      "date": "mer. 23 décembre 2026 · 15 h 00",
-      "place": "Médiathèque Saint-Maurice Pellevoisin",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/mhn/events/97342696_atelier-cree-ton-portrait-de-dino-7665611",
-      "source": "Office de Tourisme de la Métropole Européenne de Lille",
-      "age": "Âge indiqué : 4–6 ans",
-      "description": "Viens expérimenter les encres de couleurs en créant le portrait du Mégalosaure !"
+      "title": "V.I.B. Very Important Baby",
+      "date": "jeu. 24 décembre 2026 · 10 h 00",
+      "place": "Médiathèque André Malraux",
+      "town": "Tourcoing",
+      "kind": "baby",
+      "url": "https://openagenda.com/reseau-des-idees-mediatheques-de-tourcoing/events/37796212_vib-very-important-baby-1594975",
+      "source": "Le réseau des bibliothèques et médiathèques de la MEL",
+      "age": "Âge indiqué : 0–3 ans",
+      "description": "Des jeux, des livres, une musique douce et une bibliothécaire aux petits soins auprès des plus jeunes et de leurs parents. Tous les jeudis, de 10h à 11h30."
     },
     {
       "title": "Autour de... la rue Royale",
@@ -528,6 +495,17 @@
       "source": "Vieux-Lille",
       "age": "Âge indiqué : 6–12 ans",
       "description": "Un \"Destination musée\", en tête à tête"
+    },
+    {
+      "title": "Sortie à Lille Neige",
+      "date": "dim. 28 février 2027 · 13 h 00",
+      "place": "Mairie de Quartier Vieux-Lille",
+      "town": "Lille",
+      "kind": "baby",
+      "url": "https://openagenda.com/vieux-lille/events/43851153_sortie-a-lille-neige-4494830",
+      "source": "Vieux-Lille",
+      "age": "Âge indiqué : 0–99 ans",
+      "description": "Spectacle, loto des parents, goûter et accès aux animations intérieures et extérieures, ... une belle après-midi s'offre à vous !"
     },
     {
       "title": "Gang des dévoreurs",
