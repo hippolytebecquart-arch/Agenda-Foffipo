@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-23T21:59:06.335511+00:00",
+  "updatedAt": "2026-12-24T12:35:04.308420+00:00",
   "events": [
     {
-      "title": "V.I.B. Very Important Baby",
-      "date": "jeu. 24 décembre 2026 · 10 h 00",
-      "place": "Médiathèque André Malraux",
-      "town": "Tourcoing",
+      "title": "Réveillon de noël solidaire du Bus Magique",
+      "date": "jeu. 24 décembre 2026 · 18 h 00",
+      "place": "Bus magique avenue Cuvier ,59800 Lille",
+      "town": "Lille",
       "kind": "baby",
-      "url": "https://openagenda.com/reseau-des-idees-mediatheques-de-tourcoing/events/37796212_vib-very-important-baby-1594975",
-      "source": "Le réseau des bibliothèques et médiathèques de la MEL",
-      "age": "Âge indiqué : 0–3 ans",
-      "description": "Des jeux, des livres, une musique douce et une bibliothécaire aux petits soins auprès des plus jeunes et de leurs parents. Tous les jeudis, de 10h à 11h30."
+      "url": "https://openagenda.com/vauban-esquermes/events/2309850_reveillon-de-noel-solidaire-du-bus-magique",
+      "source": "Ville de Lille",
+      "age": "Âge indiqué : 0–99 ans",
+      "description": "Joyeux Noël"
     },
     {
       "title": "Autour de... la rue Royale",
