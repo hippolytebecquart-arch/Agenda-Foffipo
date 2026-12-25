@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T22:01:58.352057+00:00",
+  "updatedAt": "2026-12-25T12:21:02.969768+00:00",
   "events": [
     {
       "title": "Autour de... la rue Royale",
@@ -11,6 +11,17 @@
       "source": "Wattrelos Tourisme",
       "age": "Âge conseillé à vérifier",
       "description": "Explorez le quartier royal de Lille, entre trésors architecturaux et héritage de Louis XIV."
+    },
+    {
+      "title": "Ateliers Nou Parlach'",
+      "date": "jeu. 7 janvier 2027 · 14 h 30",
+      "place": "Centre Socio-Éducatif",
+      "town": "Wattrelos",
+      "kind": "culture",
+      "url": "https://openagenda.com/ville-de-wattrelos/events/36942752_ateliers-nou-parlach-1404630",
+      "source": "Ville de Wattrelos",
+      "age": "Âge conseillé à vérifier",
+      "description": "au centre socio-éducatif"
     },
     {
       "title": "De l’hôpital médiéval au musée d’art et d’histoire de Lille",
