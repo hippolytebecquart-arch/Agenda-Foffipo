@@ -1,61 +1,6 @@
 {
-  "updatedAt": "2026-12-27T11:53:00.425961+00:00",
+  "updatedAt": "2026-12-27T21:29:09.308451+00:00",
   "events": [
-    {
-      "title": "Ciné-famille | Le Noël d’Ernest et Célestine",
-      "date": "dim. 27 décembre 2026 · 15 h 00",
-      "place": "Le Fresnoy, Studio National des Arts Contemporains",
-      "town": "Tourcoing",
-      "kind": "culture",
-      "url": "https://openagenda.com/le-fresnoy-studio-national-des-arts-contemporains/events/75586742_cine-famille-or-le-noel-dernest-et-celestine",
-      "source": "Métropole Européenne de Lille",
-      "age": "Âge conseillé à vérifier",
-      "description": "Les séances Cinéfamille proposent une projection suivie d’un goûter."
-    },
-    {
-      "title": "Visite de la brasserie Fives Cail \"La halle qui trinque\"",
-      "date": "dim. 27 décembre 2026 · 16 h 00",
-      "place": "Brasserie Fives cail",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/hello-lille-destination/events/70578808_visite-de-la-brasserie-fives-cail-la-halle-qui-trinque",
-      "source": "Wattrelos Tourisme",
-      "age": "Âge indiqué : 14–99 ans",
-      "description": "Visite - dégustation de la brasserie artisanale Fives-Cail"
-    },
-    {
-      "title": "The Music of Harry Potter – A Symphonic Experience",
-      "date": "dim. 27 décembre 2026 · 16 h 00",
-      "place": "Théâtre Sébastopol",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/ville-de-lille/events/89324819_the-music-of-harry-potter-a-symphonic-experience-5681970",
-      "source": "Ville de Lille",
-      "age": "Âge conseillé à vérifier",
-      "description": "25 ans de magie : le European Symphonic Orchestra & Choir porte sur scène les partitions des films Harry Potter, avec un invité spécial issu des films."
-    },
-    {
-      "title": "The Lord of the Rings & The Hobbit – A Symphonic Experience",
-      "date": "dim. 27 décembre 2026 · 17 h 00",
-      "place": "Théâtre Sébastopol",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/ville-de-lille/events/70724792_the-lord-of-the-rings-and-the-hobbit-a-symphonic-experience-460333",
-      "source": "Ville de Lille",
-      "age": "Âge conseillé à vérifier",
-      "description": "Le European Symphonic Orchestra & Choir fait revivre la musique d'Howard Shore pour Le Seigneur des Anneaux et Le Hobbit, avec un invité spécial issu des films."
-    },
-    {
-      "title": "The Music of Hans Zimmer – A Symphonic Experience",
-      "date": "dim. 27 décembre 2026 · 20 h 00",
-      "place": "Théâtre Sébastopol",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/ville-de-lille/events/20063858_the-music-of-hans-zimmer-a-symphonic-experience-8723100",
-      "source": "Ville de Lille",
-      "age": "Âge conseillé à vérifier",
-      "description": "L'European Symphonic Orchestra & Choir rend hommage au compositeur deux fois oscarisé : Dune, Gladiator, Interstellar, Inception… avec un invité spécial des films."
-    },
     {
       "title": "Les petits labos - Joue avec les couleurs !",
       "date": "mar. 29 décembre 2026 · 15 h 00",
