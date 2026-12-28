@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T21:29:09.308451+00:00",
+  "updatedAt": "2026-12-28T14:29:26.643896+00:00",
   "events": [
     {
       "title": "Les petits labos - Joue avec les couleurs !",
@@ -13,15 +13,15 @@
       "description": "Viens découvrir les couleurs avec les petits labos du Musée !"
     },
     {
-      "title": "Ateliers Nou Parlach'",
-      "date": "jeu. 7 janvier 2027 · 14 h 30",
-      "place": "Centre Socio-Éducatif",
-      "town": "Wattrelos",
-      "kind": "culture",
-      "url": "https://openagenda.com/ville-de-wattrelos/events/36942752_ateliers-nou-parlach-1404630",
-      "source": "Ville de Wattrelos",
-      "age": "Âge conseillé à vérifier",
-      "description": "au centre socio-éducatif"
+      "title": "Sortie à Lille Neige",
+      "date": "mar. 5 janvier 2027 · 09 h 00",
+      "place": "Mairie de Quartier Vieux-Lille",
+      "town": "Lille",
+      "kind": "baby",
+      "url": "https://openagenda.com/vieux-lille/events/43851153_sortie-a-lille-neige-4494830",
+      "source": "Vieux-Lille",
+      "age": "Âge indiqué : 0–99 ans",
+      "description": "Spectacle, loto des parents, goûter et accès aux animations intérieures et extérieures, ... une belle après-midi s'offre à vous !"
     },
     {
       "title": "De l’hôpital médiéval au musée d’art et d’histoire de Lille",
@@ -495,17 +495,6 @@
       "source": "Vieux-Lille",
       "age": "Âge indiqué : 6–12 ans",
       "description": "Un \"Destination musée\", en tête à tête"
-    },
-    {
-      "title": "Sortie à Lille Neige",
-      "date": "dim. 28 février 2027 · 13 h 00",
-      "place": "Mairie de Quartier Vieux-Lille",
-      "town": "Lille",
-      "kind": "baby",
-      "url": "https://openagenda.com/vieux-lille/events/43851153_sortie-a-lille-neige-4494830",
-      "source": "Vieux-Lille",
-      "age": "Âge indiqué : 0–99 ans",
-      "description": "Spectacle, loto des parents, goûter et accès aux animations intérieures et extérieures, ... une belle après-midi s'offre à vous !"
     },
     {
       "title": "Gang des dévoreurs",
