@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T22:44:37.931285+00:00",
+  "updatedAt": "2026-12-30T12:56:16.789429+00:00",
   "events": [
     {
       "title": "Sortie à Lille Neige",
@@ -11,6 +11,17 @@
       "source": "Vieux-Lille",
       "age": "Âge indiqué : 0–99 ans",
       "description": "Spectacle, loto des parents, goûter et accès aux animations intérieures et extérieures, ... une belle après-midi s'offre à vous !"
+    },
+    {
+      "title": "Ateliers Nou Parlach'",
+      "date": "jeu. 7 janvier 2027 · 14 h 30",
+      "place": "Centre Socio-Éducatif",
+      "town": "Wattrelos",
+      "kind": "culture",
+      "url": "https://openagenda.com/ville-de-wattrelos/events/36942752_ateliers-nou-parlach-1404630",
+      "source": "Ville de Wattrelos",
+      "age": "Âge conseillé à vérifier",
+      "description": "au centre socio-éducatif"
     },
     {
       "title": "De l’hôpital médiéval au musée d’art et d’histoire de Lille",
@@ -209,6 +220,17 @@
       "source": "Vieux-Lille",
       "age": "Âge conseillé à vérifier",
       "description": "Atelier Théâtre"
+    },
+    {
+      "title": "Cérémonie des vœux de Lille-Centre",
+      "date": "sam. 23 janvier 2027 · 10 h 30",
+      "place": "Palais des Sports Saint-Sauveur",
+      "town": "Lille",
+      "kind": "sport",
+      "url": "https://openagenda.com/lille-centre/events/62928407_ceremonie-des-voeux-de-lille-centre",
+      "source": "Lille-Centre",
+      "age": "Âge conseillé à vérifier",
+      "description": "Temps fort de ce début d’année, la traditionnelle cérémonie des vœux vous invite à se retrouver pour célébrer ensemble la nouvelle année."
     },
     {
       "title": "Projets de création",
