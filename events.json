@@ -1,6 +1,39 @@
 {
-  "updatedAt": "2026-12-30T12:56:16.789429+00:00",
+  "updatedAt": "2026-12-30T22:48:24.921507+00:00",
   "events": [
+    {
+      "title": "V.I.B. Very Important Baby",
+      "date": "jeu. 31 décembre 2026 · 10 h 00",
+      "place": "Médiathèque André Malraux",
+      "town": "Tourcoing",
+      "kind": "baby",
+      "url": "https://openagenda.com/reseau-des-idees-mediatheques-de-tourcoing/events/80133941_vib-very-important-baby-5516924",
+      "source": "Le réseau des bibliothèques et médiathèques de la MEL",
+      "age": "Âge indiqué : 0–3 ans",
+      "description": "Des jeux, des livres, une musique douce et une bibliothécaire aux petits soins auprès des plus jeunes et de leurs parents. Tous les jeudis, de 10h à 11h30."
+    },
+    {
+      "title": "Biscuits d'hiver",
+      "date": "jeu. 31 décembre 2026 · 14 h 30",
+      "place": "Ferme Pédagogique Marcel Dhénin",
+      "town": "Lille",
+      "kind": "culture",
+      "url": "https://openagenda.com/nature-lille/events/12462925_biscuits-dhiver-8709811",
+      "source": "Ville de Lille",
+      "age": "Âge indiqué : 5–99 ans",
+      "description": "Bien se nourrir"
+    },
+    {
+      "title": "Le Pere Noel est une ordure",
+      "date": "jeu. 31 décembre 2026 · 20 h 00",
+      "place": "Théâtre Sébastopol",
+      "town": "Lille",
+      "kind": "culture",
+      "url": "https://openagenda.com/la-culture-en-continu/events/86356827_le-pere-noel-est-une-ordure-4484366",
+      "source": "Ville de Lille",
+      "age": "Âge conseillé à vérifier",
+      "description": "Le Pere Noel est une ordure au Théâtre Sébastopol !"
+    },
     {
       "title": "Sortie à Lille Neige",
       "date": "mar. 5 janvier 2027 · 09 h 00",
@@ -11,17 +44,6 @@
       "source": "Vieux-Lille",
       "age": "Âge indiqué : 0–99 ans",
       "description": "Spectacle, loto des parents, goûter et accès aux animations intérieures et extérieures, ... une belle après-midi s'offre à vous !"
-    },
-    {
-      "title": "Ateliers Nou Parlach'",
-      "date": "jeu. 7 janvier 2027 · 14 h 30",
-      "place": "Centre Socio-Éducatif",
-      "town": "Wattrelos",
-      "kind": "culture",
-      "url": "https://openagenda.com/ville-de-wattrelos/events/36942752_ateliers-nou-parlach-1404630",
-      "source": "Ville de Wattrelos",
-      "age": "Âge conseillé à vérifier",
-      "description": "au centre socio-éducatif"
     },
     {
       "title": "De l’hôpital médiéval au musée d’art et d’histoire de Lille",
@@ -167,6 +189,17 @@
       "description": "Les jam sessions du Conservatoire sont de retour à la malterie !"
     },
     {
+      "title": "Le cinéma doc'",
+      "date": "jeu. 21 janvier 2027 · 15 h 00",
+      "place": "La Corderie",
+      "town": "Marcq-en-Barœul",
+      "kind": "culture",
+      "url": "https://openagenda.com/reseau-des-bibliotheques-et-mediatheques-de-la-mel/events/12332632_le-cinema-doc-8631748",
+      "source": "La Corderie",
+      "age": "Âge indiqué : 12–99 ans",
+      "description": "À Marseille des écoles, situées dans des quartiers populaires, sont laissées à l’abandon."
+    },
+    {
       "title": "Concert du chœur de la CHAM Diderot",
       "date": "jeu. 21 janvier 2027 · 18 h 00",
       "place": "Auditorium du Conservatoire de Lille",
@@ -220,17 +253,6 @@
       "source": "Vieux-Lille",
       "age": "Âge conseillé à vérifier",
       "description": "Atelier Théâtre"
-    },
-    {
-      "title": "Cérémonie des vœux de Lille-Centre",
-      "date": "sam. 23 janvier 2027 · 10 h 30",
-      "place": "Palais des Sports Saint-Sauveur",
-      "town": "Lille",
-      "kind": "sport",
-      "url": "https://openagenda.com/lille-centre/events/62928407_ceremonie-des-voeux-de-lille-centre",
-      "source": "Lille-Centre",
-      "age": "Âge conseillé à vérifier",
-      "description": "Temps fort de ce début d’année, la traditionnelle cérémonie des vœux vous invite à se retrouver pour célébrer ensemble la nouvelle année."
     },
     {
       "title": "Projets de création",
@@ -506,6 +528,28 @@
       "source": "Vieux-Lille",
       "age": "Âge indiqué : 6–12 ans",
       "description": "Un \"Destination musée\", en tête à tête"
+    },
+    {
+      "title": "Le cinéma doc'",
+      "date": "jeu. 25 février 2027 · 15 h 00",
+      "place": "Mediathèque la Corderie",
+      "town": "Marcq-en-Barœul",
+      "kind": "culture",
+      "url": "https://openagenda.com/la-corderie/events/63106624_le-cinema-doc-4846484",
+      "source": "La Corderie",
+      "age": "Âge indiqué : 4–99 ans",
+      "description": "Il y a 12 000 ans, l'Europe est encore couverte de glace et peuplée de mammouths, de rennes et de rhinocéros laineux !"
+    },
+    {
+      "title": "Le cinéma doc'",
+      "date": "jeu. 11 mars 2027 · 15 h 00",
+      "place": "Médiathèque La Corderie",
+      "town": "Marcq-en-Barœul",
+      "kind": "culture",
+      "url": "https://openagenda.com/reseau-des-bibliotheques-et-mediatheques-de-la-mel/events/3732820_le-cinema-doc-7915586",
+      "source": "La Corderie",
+      "age": "Âge indiqué : 13–99 ans",
+      "description": "60 ans après l'acquistion de leurs droits, les femmes continuent de subir les inégalités au travail et à la retraite."
     },
     {
       "title": "Gang des dévoreurs",
