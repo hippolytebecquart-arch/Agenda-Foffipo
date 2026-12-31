@@ -1,28 +1,6 @@
 {
-  "updatedAt": "2026-12-31T13:14:23.559305+00:00",
+  "updatedAt": "2026-12-31T22:42:35.397750+00:00",
   "events": [
-    {
-      "title": "Biscuits d'hiver",
-      "date": "jeu. 31 décembre 2026 · 14 h 30",
-      "place": "Ferme Pédagogique Marcel Dhénin",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/nature-lille/events/12462925_biscuits-dhiver-8709811",
-      "source": "Ville de Lille",
-      "age": "Âge indiqué : 5–99 ans",
-      "description": "Bien se nourrir"
-    },
-    {
-      "title": "Le Pere Noel est une ordure",
-      "date": "jeu. 31 décembre 2026 · 20 h 00",
-      "place": "Théâtre Sébastopol",
-      "town": "Lille",
-      "kind": "culture",
-      "url": "https://openagenda.com/la-culture-en-continu/events/86356827_le-pere-noel-est-une-ordure-4484366",
-      "source": "Ville de Lille",
-      "age": "Âge conseillé à vérifier",
-      "description": "Le Pere Noel est une ordure au Théâtre Sébastopol !"
-    },
     {
       "title": "Sortie à Lille Neige",
       "date": "mar. 5 janvier 2027 · 09 h 00",
@@ -33,6 +11,17 @@
       "source": "Vieux-Lille",
       "age": "Âge indiqué : 0–99 ans",
       "description": "Spectacle, loto des parents, goûter et accès aux animations intérieures et extérieures, ... une belle après-midi s'offre à vous !"
+    },
+    {
+      "title": "Café lecture",
+      "date": "sam. 9 janvier 2027 · 10 h 30",
+      "place": "Médiathèque André Malraux",
+      "town": "Tourcoing",
+      "kind": "culture",
+      "url": "https://openagenda.com/reseau-des-idees-mediatheques-de-tourcoing/events/87898158_cafe-lecture-5787471",
+      "source": "Programmation culturelle du réseau des médiathèques de Tourcoing",
+      "age": "Âge indiqué : 16–99 ans",
+      "description": "Découvrez le nouveau rendez-vous de la médiathèque André Malraux et venez partager vos coups de cœur littéraires autour d'un café dans une ambiance conviviale."
     },
     {
       "title": "De l’hôpital médiéval au musée d’art et d’histoire de Lille",
